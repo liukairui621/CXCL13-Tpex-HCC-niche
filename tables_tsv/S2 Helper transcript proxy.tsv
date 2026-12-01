@@ -1,0 +1,4 @@
+Helper proxy	Cells	Donors	Cells with CXCL13 at least 1 UMI	Cells with CXCL13 at least 2 UMIs	Cells with CXCR5 at least 1 UMI	Cells with CXCR5 at least 2 UMIs	Cells with CXCL13 and CXCR5 at least 1 UMI	Total CXCL13 UMIs	CXCL13 detection fraction at least 1 UMI	CXCR5 detection fraction at least 1 UMI	CXCL13 detection fraction at least 2 UMIs	Share positive in this table
+Other T NK	25064	10	938	647	104	4	4	10617	0.0374241940631982	0.004149377593361	0.0258139163740823	0.987368421052632
+CXCR5 undetected proxy	64	10	12	11	0	0	0	208	0.1875	0	0.171875	0.0126315789473684
+CXCR5 pos proxy	1	1	0	0	1	0	0	0	0	1	0	0

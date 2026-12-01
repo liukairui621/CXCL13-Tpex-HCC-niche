@@ -1,0 +1,4 @@
+"score","threshold_type","threshold","derivation_n","derivation_events"
+"tpex_score","median_in_final_main_cohort",-0.00274689265769856,355,129
+"cxcl13_score","median_in_final_main_cohort",-0.153274027049791,355,129
+"combined_additive_score","median_in_final_main_cohort",-0.147756341472556,355,129

@@ -1,0 +1,155 @@
+Section	Adjusted	Score	Moran i
+HCC1R	Yes	Tpex-like	0.0292029146235
+HCC1R	Yes	CXCL13-associated exhaustion	0.0305176799706
+HCC1R	Yes	TLS-related	0.115985790134
+HCC1R	Yes	Tpex-like, shared genes removed	0.0103933848822
+HCC1R	Yes	CXCL13-associated exhaustion, shared genes removed	0.00793026552869
+HCC1R	Yes	TLS-related, shared genes removed	0.119948357812
+HCC1R	Yes	T-cell transcript proxy	NA
+HCC1R	Yes	B-cell transcript proxy	NA
+HCC1R	Yes	Leukocyte transcript proxy	NA
+HCC1R	Yes	SPP1/TAM-related	0.079498825292
+HCC1R	Yes	CXCL13	0.0339935527142
+HCC1R	No	Tpex-like	0.0606140926227
+HCC1R	No	CXCL13-associated exhaustion	0.102525993783
+HCC1R	No	TLS-related	0.463393973688
+HCC1R	No	Tpex-like, shared genes removed	0.0343054751467
+HCC1R	No	CXCL13-associated exhaustion, shared genes removed	0.0383848935281
+HCC1R	No	TLS-related, shared genes removed	0.453472498705
+HCC1R	No	T-cell transcript proxy	0.162297563076
+HCC1R	No	B-cell transcript proxy	0.11742166538
+HCC1R	No	Leukocyte transcript proxy	0.30289011701
+HCC1R	No	SPP1/TAM-related	0.418577373635
+HCC1R	No	CXCL13	0.0638805788488
+HCC2R	Yes	Tpex-like	0.059660471384
+HCC2R	Yes	CXCL13-associated exhaustion	0.0432819060364
+HCC2R	Yes	TLS-related	0.095332927113
+HCC2R	Yes	Tpex-like, shared genes removed	0.0509851865792
+HCC2R	Yes	CXCL13-associated exhaustion, shared genes removed	0.0246948055847
+HCC2R	Yes	TLS-related, shared genes removed	0.0969712952103
+HCC2R	Yes	T-cell transcript proxy	NA
+HCC2R	Yes	B-cell transcript proxy	NA
+HCC2R	Yes	Leukocyte transcript proxy	NA
+HCC2R	Yes	SPP1/TAM-related	0.119696617211
+HCC2R	Yes	CXCL13	0.0322007488303
+HCC2R	No	Tpex-like	0.0966943425947
+HCC2R	No	CXCL13-associated exhaustion	0.150830874467
+HCC2R	No	TLS-related	0.352226670878
+HCC2R	No	Tpex-like, shared genes removed	0.0999853561016
+HCC2R	No	CXCL13-associated exhaustion, shared genes removed	0.084923903341
+HCC2R	No	TLS-related, shared genes removed	0.345474909273
+HCC2R	No	T-cell transcript proxy	0.261177050262
+HCC2R	No	B-cell transcript proxy	0.264755024107
+HCC2R	No	Leukocyte transcript proxy	0.311873193983
+HCC2R	No	SPP1/TAM-related	0.340365208672
+HCC2R	No	CXCL13	0.0500402231461
+HCC3R	Yes	Tpex-like	-0.0139717603993
+HCC3R	Yes	CXCL13-associated exhaustion	0.0340843176419
+HCC3R	Yes	TLS-related	0.0631686750454
+HCC3R	Yes	Tpex-like, shared genes removed	0.0144319351943
+HCC3R	Yes	CXCL13-associated exhaustion, shared genes removed	0.0284289057389
+HCC3R	Yes	TLS-related, shared genes removed	0.0752594750516
+HCC3R	Yes	T-cell transcript proxy	NA
+HCC3R	Yes	B-cell transcript proxy	NA
+HCC3R	Yes	Leukocyte transcript proxy	NA
+HCC3R	Yes	SPP1/TAM-related	0.029211559048
+HCC3R	Yes	CXCL13	0.0580097199243
+HCC3R	No	Tpex-like	-0.00304361951557
+HCC3R	No	CXCL13-associated exhaustion	0.195873095906
+HCC3R	No	TLS-related	0.249880933311
+HCC3R	No	Tpex-like, shared genes removed	0.0610154956108
+HCC3R	No	CXCL13-associated exhaustion, shared genes removed	0.0776588578821
+HCC3R	No	TLS-related, shared genes removed	0.197084416102
+HCC3R	No	T-cell transcript proxy	0.182002194837
+HCC3R	No	B-cell transcript proxy	0.0177874845733
+HCC3R	No	Leukocyte transcript proxy	0.307651827006
+HCC3R	No	SPP1/TAM-related	0.493151584954
+HCC3R	No	CXCL13	0.146737161987
+HCC4R	Yes	Tpex-like	0.0109829728689
+HCC4R	Yes	CXCL13-associated exhaustion	0.0358099237617
+HCC4R	Yes	TLS-related	0.0940201274138
+HCC4R	Yes	Tpex-like, shared genes removed	0.020895531878
+HCC4R	Yes	CXCL13-associated exhaustion, shared genes removed	0.033009511694
+HCC4R	Yes	TLS-related, shared genes removed	0.0990366235684
+HCC4R	Yes	T-cell transcript proxy	NA
+HCC4R	Yes	B-cell transcript proxy	NA
+HCC4R	Yes	Leukocyte transcript proxy	NA
+HCC4R	Yes	SPP1/TAM-related	0.038144568753
+HCC4R	Yes	CXCL13	0.0507614653565
+HCC4R	No	Tpex-like	0.0672199019044
+HCC4R	No	CXCL13-associated exhaustion	0.168212516572
+HCC4R	No	TLS-related	0.403487671052
+HCC4R	No	Tpex-like, shared genes removed	0.0638394682081
+HCC4R	No	CXCL13-associated exhaustion, shared genes removed	0.122548493905
+HCC4R	No	TLS-related, shared genes removed	0.387246556869
+HCC4R	No	T-cell transcript proxy	0.312589587303
+HCC4R	No	B-cell transcript proxy	0.186182670896
+HCC4R	No	Leukocyte transcript proxy	0.420480851719
+HCC4R	No	SPP1/TAM-related	0.51976983691
+HCC4R	No	CXCL13	0.0904264305785
+HCC5NR	Yes	Tpex-like	0.00464220636071
+HCC5NR	Yes	CXCL13-associated exhaustion	0.00392089119553
+HCC5NR	Yes	TLS-related	0.0014655538553
+HCC5NR	Yes	Tpex-like, shared genes removed	0.0219082704401
+HCC5NR	Yes	CXCL13-associated exhaustion, shared genes removed	-0.0106680990865
+HCC5NR	Yes	TLS-related, shared genes removed	0.00781684566575
+HCC5NR	Yes	T-cell transcript proxy	NA
+HCC5NR	Yes	B-cell transcript proxy	NA
+HCC5NR	Yes	Leukocyte transcript proxy	NA
+HCC5NR	Yes	SPP1/TAM-related	0.0331750806884
+HCC5NR	Yes	CXCL13	-0.0132827277224
+HCC5NR	No	Tpex-like	0.00830758814926
+HCC5NR	No	CXCL13-associated exhaustion	0.017291589505
+HCC5NR	No	TLS-related	0.0119120694079
+HCC5NR	No	Tpex-like, shared genes removed	0.0264122434447
+HCC5NR	No	CXCL13-associated exhaustion, shared genes removed	-0.000449213210931
+HCC5NR	No	TLS-related, shared genes removed	0.0132887715382
+HCC5NR	No	T-cell transcript proxy	0.00416577868604
+HCC5NR	No	B-cell transcript proxy	0.0153945224879
+HCC5NR	No	Leukocyte transcript proxy	0.0485339343837
+HCC5NR	No	SPP1/TAM-related	0.141513236081
+HCC5NR	No	CXCL13	-0.0103706219487
+HCC6NR	Yes	Tpex-like	0.00132122699488
+HCC6NR	Yes	CXCL13-associated exhaustion	-0.00400096521085
+HCC6NR	Yes	TLS-related	0.0456649954424
+HCC6NR	Yes	Tpex-like, shared genes removed	0.000109126562326
+HCC6NR	Yes	CXCL13-associated exhaustion, shared genes removed	-0.0105752030187
+HCC6NR	Yes	TLS-related, shared genes removed	0.0510132815261
+HCC6NR	Yes	T-cell transcript proxy	NA
+HCC6NR	Yes	B-cell transcript proxy	NA
+HCC6NR	Yes	Leukocyte transcript proxy	NA
+HCC6NR	Yes	SPP1/TAM-related	0.0656727740834
+HCC6NR	Yes	CXCL13	-0.00134110645223
+HCC6NR	No	Tpex-like	0.00689484169726
+HCC6NR	No	CXCL13-associated exhaustion	0.00899183523933
+HCC6NR	No	TLS-related	0.0541478786428
+HCC6NR	No	Tpex-like, shared genes removed	0.0148015416693
+HCC6NR	No	CXCL13-associated exhaustion, shared genes removed	0.00135321169505
+HCC6NR	No	TLS-related, shared genes removed	0.0587948802662
+HCC6NR	No	T-cell transcript proxy	0.0575982939311
+HCC6NR	No	B-cell transcript proxy	0.0109821000843
+HCC6NR	No	Leukocyte transcript proxy	0.0743438041304
+HCC6NR	No	SPP1/TAM-related	0.148739988697
+HCC6NR	No	CXCL13	-0.00178874195946
+HCC7NR	Yes	Tpex-like	-0.0220022414085
+HCC7NR	Yes	CXCL13-associated exhaustion	0.0121100462594
+HCC7NR	Yes	TLS-related	0.0186455464541
+HCC7NR	Yes	Tpex-like, shared genes removed	-0.0173547622798
+HCC7NR	Yes	CXCL13-associated exhaustion, shared genes removed	0.0122389324543
+HCC7NR	Yes	TLS-related, shared genes removed	0.0156868893394
+HCC7NR	Yes	T-cell transcript proxy	NA
+HCC7NR	Yes	B-cell transcript proxy	NA
+HCC7NR	Yes	Leukocyte transcript proxy	NA
+HCC7NR	Yes	SPP1/TAM-related	0.0498532947761
+HCC7NR	Yes	CXCL13	-0.0017348726566
+HCC7NR	No	Tpex-like	-0.0138643009918
+HCC7NR	No	CXCL13-associated exhaustion	0.016490343456
+HCC7NR	No	TLS-related	0.0200966235286
+HCC7NR	No	Tpex-like, shared genes removed	-0.0114938973124
+HCC7NR	No	CXCL13-associated exhaustion, shared genes removed	0.0181324261288
+HCC7NR	No	TLS-related, shared genes removed	0.0167810585838
+HCC7NR	No	T-cell transcript proxy	-0.000594848294916
+HCC7NR	No	B-cell transcript proxy	0.00687096220426
+HCC7NR	No	Leukocyte transcript proxy	0.00304764676205
+HCC7NR	No	SPP1/TAM-related	0.0724607562463
+HCC7NR	No	CXCL13	-0.00150819199375

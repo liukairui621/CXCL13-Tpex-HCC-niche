@@ -1,0 +1,29 @@
+Analysis population	Depositor cluster	Published label	T/NK cells in depositor cluster	Cells annotated as Tpex-like	Overlapping cells	Percent of Tpex-like annotated cells	Percent of depositor cluster assigned Tpex-like
+All sampled sites, aggregated by donor	1	CTL	3721	2728	214	7.84457478006	5.75114216608
+All sampled sites, aggregated by donor	2	MAIT	3288	2728	322	11.8035190616	9.79318734793
+All sampled sites, aggregated by donor	8	UNMAPPED	2124	2728	52	1.90615835777	2.44821092279
+All sampled sites, aggregated by donor	9	UNMAPPED	2087	2728	146	5.35190615836	6.99568758984
+All sampled sites, aggregated by donor	11	T Int (intermediate)	2023	2728	161	5.90175953079	7.95847750865
+All sampled sites, aggregated by donor	13	CD8+ effector memory T	2006	2728	43	1.57624633431	2.14356929212
+All sampled sites, aggregated by donor	14	CD8+ tissue-resident memory T	1881	2728	805	29.508797654	42.7963849016
+All sampled sites, aggregated by donor	18	UNMAPPED	1590	2728	214	7.84457478006	13.4591194969
+All sampled sites, aggregated by donor	20	UNMAPPED	1616	2728	48	1.75953079179	2.9702970297
+All sampled sites, aggregated by donor	25	UNMAPPED	1373	2728	422	15.4692082111	30.7356154406
+All sampled sites, aggregated by donor	28	UNMAPPED	1242	2728	68	2.4926686217	5.47504025765
+All sampled sites, aggregated by donor	32	UNMAPPED	993	2728	0	0	0
+All sampled sites, aggregated by donor	35	CD4+ central memory T (TLS-associated)	1055	2728	233	8.54105571848	22.0853080569
+All sampled sites, aggregated by donor	51	UNMAPPED	130	2728	0	0	0
+primary tumor	1	CTL	642	1271	118	9.28402832415	18.3800623053
+primary tumor	2	MAIT	428	1271	60	4.72069236821	14.0186915888
+primary tumor	8	UNMAPPED	228	1271	23	1.80959874115	10.0877192982
+primary tumor	9	UNMAPPED	1359	1271	106	8.33988985051	7.79985283297
+primary tumor	11	T Int (intermediate)	330	1271	77	6.05822187254	23.3333333333
+primary tumor	13	CD8+ effector memory T	149	1271	11	0.865460267506	7.38255033557
+primary tumor	14	CD8+ tissue-resident memory T	472	1271	256	20.141620771	54.2372881356
+primary tumor	18	UNMAPPED	485	1271	58	4.56333595594	11.9587628866
+primary tumor	20	UNMAPPED	88	1271	23	1.80959874115	26.1363636364
+primary tumor	25	UNMAPPED	741	1271	337	26.5145554681	45.4790823212
+primary tumor	28	UNMAPPED	328	1271	21	1.65224232887	6.40243902439
+primary tumor	32	UNMAPPED	525	1271	0	0	0
+primary tumor	35	CD4+ central memory T (TLS-associated)	674	1271	181	14.2407553108	26.8545994065
+primary tumor	51	UNMAPPED	125	1271	0	0	0

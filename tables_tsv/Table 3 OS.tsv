@@ -1,0 +1,5 @@
+Analysis population	Model	Model term	N	Deaths	Hazard ratio per SD	Lower 95% limit	Upper 95% limit	Nominal P	BH q within analysis family	BH q across all score tests
+Complete cases for age, sex and stage	Clinical variables plus CD8A/CD8B	CD8A/CD8B per SD	331	115	0.784728734283197	0.644328888239591	0.955721833444672	0.0159417600658291	0.0657597602715	0.125704698224
+Complete cases for age, sex and stage	Clinical variables plus Tpex-like	Tpex-like per SD	331	115	0.933197573729933	0.781335245653177	1.11457625450829	0.445496246292049	0.507526305767	0.681943185533
+Complete cases for age, sex and stage	Clinical variables, CD8A/CD8B and CD8-depleted Tpex-like	Tpex-like, CD8A and CD8B removed per SD	331	115	0.912508047079242	0.751373762718927	1.10819804643066	0.355690685056841	0.507526305767	0.6431938898
+Eligible primary classic HCC patients	Unadjusted Tpex-like	Tpex-like per SD	355	129	0.834524070001208	0.709710436583056	0.981288124723639	0.0286340109488411	0.0941331435452	0.198450000223

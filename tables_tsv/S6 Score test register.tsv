@@ -1,0 +1,516 @@
+Module	Multiple-testing family	Comparison	Nominal P	BH q within analysis family	BH q across all score tests
+spatial	Spatial association sensitivity analyses	Shared genes removed, covariate-adjusted / Tpex-like, shared genes removed / CXCL13-associated exhaustion, shared genes removed / Within-spot association / Two-sided exact patient direction test	0.125	0.198170731707	0.362335216572
+spatial	Spatial association sensitivity analyses	Shared genes removed, covariate-adjusted / Tpex-like, shared genes removed / CXCL13-associated exhaustion, shared genes removed / Within-spot association / Equal-patient mean conditional spatial randomization	0.1168	0.198170731707	0.362335216572
+spatial	Three patient-level spatial direction tests	Shared genes removed, covariate-adjusted / Tpex-like, shared genes removed / CXCL13-associated exhaustion, shared genes removed / Immediate-neighbor association / Two-sided exact patient direction test	1	1	1
+spatial	Spatial association sensitivity analyses	Shared genes removed, covariate-adjusted / Tpex-like, shared genes removed / CXCL13-associated exhaustion, shared genes removed / Immediate-neighbor association / Equal-patient mean conditional spatial randomization	0.4301	0.545428240741	0.681943185533
+spatial	Spatial association sensitivity analyses	Shared genes removed, covariate-adjusted / Tpex-like, shared genes removed / TLS-related, shared genes removed / Within-spot association / Two-sided exact patient direction test	0.125	0.198170731707	0.362335216572
+spatial	Spatial association sensitivity analyses	Shared genes removed, covariate-adjusted / Tpex-like, shared genes removed / TLS-related, shared genes removed / Within-spot association / Equal-patient mean conditional spatial randomization	0.077	0.15640625	0.362335216572
+spatial	Three patient-level spatial direction tests	Shared genes removed, covariate-adjusted / Tpex-like, shared genes removed / TLS-related, shared genes removed / Immediate-neighbor association / Two-sided exact patient direction test	0.125	0.375	0.362335216572
+spatial	Spatial association sensitivity analyses	Shared genes removed, covariate-adjusted / Tpex-like, shared genes removed / TLS-related, shared genes removed / Immediate-neighbor association / Equal-patient mean conditional spatial randomization	0.0002	0.000764705882353	0.00458095238095
+spatial	Spatial association sensitivity analyses	Shared genes removed, covariate-adjusted / CXCL13-associated exhaustion, shared genes removed / TLS-related, shared genes removed / Within-spot association / Two-sided exact patient direction test	0.453125	0.545428240741	0.681943185533
+spatial	Spatial association sensitivity analyses	Shared genes removed, covariate-adjusted / CXCL13-associated exhaustion, shared genes removed / TLS-related, shared genes removed / Within-spot association / Equal-patient mean conditional spatial randomization	0.012	0.0338541666667	0.12025
+spatial	Three patient-level spatial direction tests	Shared genes removed, covariate-adjusted / CXCL13-associated exhaustion, shared genes removed / TLS-related, shared genes removed / Immediate-neighbor association / Two-sided exact patient direction test	1	1	1
+spatial	Spatial association sensitivity analyses	Shared genes removed, covariate-adjusted / CXCL13-associated exhaustion, shared genes removed / TLS-related, shared genes removed / Immediate-neighbor association / Equal-patient mean conditional spatial randomization	0.0057	0.0176428571429	0.07215
+spatial	Spatial association sensitivity analyses	Full programs, covariate-adjusted / Tpex-like / CXCL13-associated exhaustion / Within-spot association / Two-sided exact patient direction test	0.015625	0.0338541666667	0.125260416667
+spatial	Spatial association sensitivity analyses	Full programs, covariate-adjusted / Tpex-like / CXCL13-associated exhaustion / Within-spot association / Equal-patient mean conditional spatial randomization	0.0001	0.00040625	0.002405
+spatial	Spatial association sensitivity analyses	Full programs, covariate-adjusted / Tpex-like / CXCL13-associated exhaustion / Immediate-neighbor association / Two-sided exact patient direction test	1	1	1
+spatial	Spatial association sensitivity analyses	Full programs, covariate-adjusted / Tpex-like / CXCL13-associated exhaustion / Immediate-neighbor association / Equal-patient mean conditional spatial randomization	0.5605	0.656267857143	0.770287142857
+spatial	Spatial association sensitivity analyses	Full programs, covariate-adjusted / Tpex-like / TLS-related / Within-spot association / Two-sided exact patient direction test	0.015625	0.0338541666667	0.125260416667
+spatial	Spatial association sensitivity analyses	Full programs, covariate-adjusted / Tpex-like / TLS-related / Within-spot association / Equal-patient mean conditional spatial randomization	0.0001	0.00040625	0.002405
+spatial	Spatial association sensitivity analyses	Full programs, covariate-adjusted / Tpex-like / TLS-related / Immediate-neighbor association / Two-sided exact patient direction test	0.453125	0.545428240741	0.681943185533
+spatial	Spatial association sensitivity analyses	Full programs, covariate-adjusted / Tpex-like / TLS-related / Immediate-neighbor association / Equal-patient mean conditional spatial randomization	0.0009	0.00325	0.0154607142857
+spatial	Spatial association sensitivity analyses	Full programs, covariate-adjusted / CXCL13-associated exhaustion / TLS-related / Within-spot association / Two-sided exact patient direction test	0.015625	0.0338541666667	0.125260416667
+spatial	Spatial association sensitivity analyses	Full programs, covariate-adjusted / CXCL13-associated exhaustion / TLS-related / Within-spot association / Equal-patient mean conditional spatial randomization	0.0001	0.00040625	0.002405
+spatial	Spatial association sensitivity analyses	Full programs, covariate-adjusted / CXCL13-associated exhaustion / TLS-related / Immediate-neighbor association / Two-sided exact patient direction test	0.125	0.198170731707	0.362335216572
+spatial	Spatial association sensitivity analyses	Full programs, covariate-adjusted / CXCL13-associated exhaustion / TLS-related / Immediate-neighbor association / Equal-patient mean conditional spatial randomization	0.0001	0.00040625	0.002405
+spatial	Spatial association sensitivity analyses	Comparator, covariate-adjusted / Tpex-like, shared genes removed / CXCL13 / Within-spot association / Two-sided exact patient direction test	1	1	1
+spatial	Spatial association sensitivity analyses	Comparator, covariate-adjusted / Tpex-like, shared genes removed / CXCL13 / Within-spot association / Equal-patient mean conditional spatial randomization	0.5817	0.663342105263	0.792628045326
+spatial	Spatial association sensitivity analyses	Comparator, covariate-adjusted / Tpex-like, shared genes removed / CXCL13 / Immediate-neighbor association / Two-sided exact patient direction test	0.453125	0.545428240741	0.681943185533
+spatial	Spatial association sensitivity analyses	Comparator, covariate-adjusted / Tpex-like, shared genes removed / CXCL13 / Immediate-neighbor association / Equal-patient mean conditional spatial randomization	0.1828	0.282904761905	0.44184321608
+spatial	Spatial association sensitivity analyses	Comparator, covariate-adjusted / TLS-related, shared genes removed / CXCL13 / Within-spot association / Two-sided exact patient direction test	1	1	1
+spatial	Spatial association sensitivity analyses	Comparator, covariate-adjusted / TLS-related, shared genes removed / CXCL13 / Within-spot association / Equal-patient mean conditional spatial randomization	0.2838	0.409933333333	0.535324705882
+spatial	Spatial association sensitivity analyses	Comparator, covariate-adjusted / TLS-related, shared genes removed / CXCL13 / Immediate-neighbor association / Two-sided exact patient direction test	0.453125	0.545428240741	0.681943185533
+spatial	Spatial association sensitivity analyses	Comparator, covariate-adjusted / TLS-related, shared genes removed / CXCL13 / Immediate-neighbor association / Equal-patient mean conditional spatial randomization	0.5654	0.656267857143	0.774807407407
+spatial	Spatial association sensitivity analyses	Comparator, covariate-adjusted / Tpex-like, shared genes removed / SPP1/TAM-related / Within-spot association / Two-sided exact patient direction test	1	1	1
+spatial	Spatial association sensitivity analyses	Comparator, covariate-adjusted / Tpex-like, shared genes removed / SPP1/TAM-related / Within-spot association / Equal-patient mean conditional spatial randomization	0.002	0.00684210526316	0.0274857142857
+spatial	Spatial association sensitivity analyses	Comparator, covariate-adjusted / Tpex-like, shared genes removed / SPP1/TAM-related / Immediate-neighbor association / Two-sided exact patient direction test	1	1	1
+spatial	Spatial association sensitivity analyses	Comparator, covariate-adjusted / Tpex-like, shared genes removed / SPP1/TAM-related / Immediate-neighbor association / Equal-patient mean conditional spatial randomization	0.6152	0.689448275862	0.826567597765
+spatial	Spatial association sensitivity analyses	Comparator, covariate-adjusted / CXCL13-associated exhaustion, shared genes removed / SPP1/TAM-related / Within-spot association / Two-sided exact patient direction test	0.453125	0.545428240741	0.681943185533
+spatial	Spatial association sensitivity analyses	Comparator, covariate-adjusted / CXCL13-associated exhaustion, shared genes removed / SPP1/TAM-related / Within-spot association / Equal-patient mean conditional spatial randomization	0.003	0.00975	0.0400833333333
+spatial	Spatial association sensitivity analyses	Comparator, covariate-adjusted / CXCL13-associated exhaustion, shared genes removed / SPP1/TAM-related / Immediate-neighbor association / Two-sided exact patient direction test	1	1	1
+spatial	Spatial association sensitivity analyses	Comparator, covariate-adjusted / CXCL13-associated exhaustion, shared genes removed / SPP1/TAM-related / Immediate-neighbor association / Equal-patient mean conditional spatial randomization	0.2455	0.362670454545	0.498962655602
+spatial	Spatial association sensitivity analyses	Comparator, covariate-adjusted / TLS-related, shared genes removed / SPP1/TAM-related / Within-spot association / Two-sided exact patient direction test	0.453125	0.545428240741	0.681943185533
+spatial	Spatial association sensitivity analyses	Comparator, covariate-adjusted / TLS-related, shared genes removed / SPP1/TAM-related / Within-spot association / Equal-patient mean conditional spatial randomization	0.2117	0.320011627907	0.473617209302
+spatial	Spatial association sensitivity analyses	Comparator, covariate-adjusted / TLS-related, shared genes removed / SPP1/TAM-related / Immediate-neighbor association / Two-sided exact patient direction test	1	1	1
+spatial	Spatial association sensitivity analyses	Comparator, covariate-adjusted / TLS-related, shared genes removed / SPP1/TAM-related / Immediate-neighbor association / Equal-patient mean conditional spatial randomization	0.0207	0.0434032258065	0.150859090909
+spatial	Spatial association sensitivity analyses	Shared genes removed, unadjusted / Tpex-like, shared genes removed / CXCL13-associated exhaustion, shared genes removed / Within-spot association / Two-sided exact patient direction test	0.125	0.198170731707	0.362335216572
+spatial	Spatial association sensitivity analyses	Shared genes removed, unadjusted / Tpex-like, shared genes removed / CXCL13-associated exhaustion, shared genes removed / Within-spot association / Equal-patient mean conditional spatial randomization	0.0001	0.00040625	0.002405
+spatial	Spatial association sensitivity analyses	Shared genes removed, unadjusted / Tpex-like, shared genes removed / CXCL13-associated exhaustion, shared genes removed / Immediate-neighbor association / Two-sided exact patient direction test	0.453125	0.545428240741	0.681943185533
+spatial	Spatial association sensitivity analyses	Shared genes removed, unadjusted / Tpex-like, shared genes removed / CXCL13-associated exhaustion, shared genes removed / Immediate-neighbor association / Equal-patient mean conditional spatial randomization	0.0001	0.00040625	0.002405
+spatial	Spatial association sensitivity analyses	Shared genes removed, unadjusted / Tpex-like, shared genes removed / TLS-related, shared genes removed / Within-spot association / Two-sided exact patient direction test	0.125	0.198170731707	0.362335216572
+spatial	Spatial association sensitivity analyses	Shared genes removed, unadjusted / Tpex-like, shared genes removed / TLS-related, shared genes removed / Within-spot association / Equal-patient mean conditional spatial randomization	0.0001	0.00040625	0.002405
+spatial	Spatial association sensitivity analyses	Shared genes removed, unadjusted / Tpex-like, shared genes removed / TLS-related, shared genes removed / Immediate-neighbor association / Two-sided exact patient direction test	0.125	0.198170731707	0.362335216572
+spatial	Spatial association sensitivity analyses	Shared genes removed, unadjusted / Tpex-like, shared genes removed / TLS-related, shared genes removed / Immediate-neighbor association / Equal-patient mean conditional spatial randomization	0.0001	0.00040625	0.002405
+spatial	Spatial association sensitivity analyses	Shared genes removed, unadjusted / CXCL13-associated exhaustion, shared genes removed / TLS-related, shared genes removed / Within-spot association / Two-sided exact patient direction test	0.453125	0.545428240741	0.681943185533
+spatial	Spatial association sensitivity analyses	Shared genes removed, unadjusted / CXCL13-associated exhaustion, shared genes removed / TLS-related, shared genes removed / Within-spot association / Equal-patient mean conditional spatial randomization	0.0001	0.00040625	0.002405
+spatial	Spatial association sensitivity analyses	Shared genes removed, unadjusted / CXCL13-associated exhaustion, shared genes removed / TLS-related, shared genes removed / Immediate-neighbor association / Two-sided exact patient direction test	0.125	0.198170731707	0.362335216572
+spatial	Spatial association sensitivity analyses	Shared genes removed, unadjusted / CXCL13-associated exhaustion, shared genes removed / TLS-related, shared genes removed / Immediate-neighbor association / Equal-patient mean conditional spatial randomization	0.0001	0.00040625	0.002405
+spatial	Spatial association sensitivity analyses	Full programs, unadjusted / Tpex-like / CXCL13-associated exhaustion / Within-spot association / Two-sided exact patient direction test	0.015625	0.0338541666667	0.125260416667
+spatial	Spatial association sensitivity analyses	Full programs, unadjusted / Tpex-like / CXCL13-associated exhaustion / Within-spot association / Equal-patient mean conditional spatial randomization	0.0001	0.00040625	0.002405
+spatial	Spatial association sensitivity analyses	Full programs, unadjusted / Tpex-like / CXCL13-associated exhaustion / Immediate-neighbor association / Two-sided exact patient direction test	0.015625	0.0338541666667	0.125260416667
+spatial	Spatial association sensitivity analyses	Full programs, unadjusted / Tpex-like / CXCL13-associated exhaustion / Immediate-neighbor association / Equal-patient mean conditional spatial randomization	0.0001	0.00040625	0.002405
+spatial	Spatial association sensitivity analyses	Full programs, unadjusted / Tpex-like / TLS-related / Within-spot association / Two-sided exact patient direction test	0.015625	0.0338541666667	0.125260416667
+spatial	Spatial association sensitivity analyses	Full programs, unadjusted / Tpex-like / TLS-related / Within-spot association / Equal-patient mean conditional spatial randomization	0.0001	0.00040625	0.002405
+spatial	Spatial association sensitivity analyses	Full programs, unadjusted / Tpex-like / TLS-related / Immediate-neighbor association / Two-sided exact patient direction test	0.125	0.198170731707	0.362335216572
+spatial	Spatial association sensitivity analyses	Full programs, unadjusted / Tpex-like / TLS-related / Immediate-neighbor association / Equal-patient mean conditional spatial randomization	0.0001	0.00040625	0.002405
+spatial	Spatial association sensitivity analyses	Full programs, unadjusted / CXCL13-associated exhaustion / TLS-related / Within-spot association / Two-sided exact patient direction test	0.015625	0.0338541666667	0.125260416667
+spatial	Spatial association sensitivity analyses	Full programs, unadjusted / CXCL13-associated exhaustion / TLS-related / Within-spot association / Equal-patient mean conditional spatial randomization	0.0001	0.00040625	0.002405
+spatial	Spatial association sensitivity analyses	Full programs, unadjusted / CXCL13-associated exhaustion / TLS-related / Immediate-neighbor association / Two-sided exact patient direction test	0.015625	0.0338541666667	0.125260416667
+spatial	Spatial association sensitivity analyses	Full programs, unadjusted / CXCL13-associated exhaustion / TLS-related / Immediate-neighbor association / Equal-patient mean conditional spatial randomization	0.0001	0.00040625	0.002405
+spatial	Pathological response and leave-one-patient-out analyses	omit None / Tpex-like	0.857142857143	0.950495049505	0.962563388348
+spatial	Pathological response and leave-one-patient-out analyses	omit None / CXCL13-associated exhaustion	0.114285714286	0.261988304093	0.362335216572
+spatial	Pathological response and leave-one-patient-out analyses	omit None / TLS-related	0.0571428571429	0.261988304093	0.335191637631
+spatial	Pathological response and leave-one-patient-out analyses	omit None / Tpex-like, shared genes removed	0.857142857143	0.950495049505	0.962563388348
+spatial	Pathological response and leave-one-patient-out analyses	omit None / CXCL13-associated exhaustion, shared genes removed	0.857142857143	0.950495049505	0.962563388348
+spatial	Pathological response and leave-one-patient-out analyses	omit None / TLS-related, shared genes removed	0.0571428571429	0.261988304093	0.335191637631
+spatial	Pathological response and leave-one-patient-out analyses	omit None / T-cell transcript proxy	0.0571428571429	0.261988304093	0.335191637631
+spatial	Pathological response and leave-one-patient-out analyses	omit None / B-cell transcript proxy	0.114285714286	0.261988304093	0.362335216572
+spatial	Pathological response and leave-one-patient-out analyses	omit None / Leukocyte transcript proxy	0.0571428571429	0.261988304093	0.335191637631
+spatial	Pathological response and leave-one-patient-out analyses	omit None / SPP1/TAM-related	0.857142857143	0.950495049505	0.962563388348
+spatial	Pathological response and leave-one-patient-out analyses	omit None / CXCL13	0.0571428571429	0.261988304093	0.335191637631
+spatial	Pathological response and leave-one-patient-out analyses	omit None / Sum of full programs	0.0571428571429	0.261988304093	0.335191637631
+spatial	Pathological response and leave-one-patient-out analyses	omit None / Sum of programs after removing shared genes	0.114285714286	0.261988304093	0.362335216572
+spatial	Pathological response and leave-one-patient-out analyses	omit None / Mean of standardized component scores	0.4	0.567088607595	0.675087719298
+spatial	Pathological response and leave-one-patient-out analyses	omit HCC1R / Tpex-like	1	1	1
+spatial	Pathological response and leave-one-patient-out analyses	omit HCC1R / CXCL13-associated exhaustion	0.2	0.334328358209	0.44953271028
+spatial	Pathological response and leave-one-patient-out analyses	omit HCC1R / TLS-related	0.1	0.261988304093	0.362335216572
+spatial	Pathological response and leave-one-patient-out analyses	omit HCC1R / Tpex-like, shared genes removed	0.7	0.890909090909	0.895478723404
+spatial	Pathological response and leave-one-patient-out analyses	omit HCC1R / CXCL13-associated exhaustion, shared genes removed	1	1	1
+spatial	Pathological response and leave-one-patient-out analyses	omit HCC1R / TLS-related, shared genes removed	0.1	0.261988304093	0.362335216572
+spatial	Pathological response and leave-one-patient-out analyses	omit HCC1R / T-cell transcript proxy	0.1	0.261988304093	0.362335216572
+spatial	Pathological response and leave-one-patient-out analyses	omit HCC1R / B-cell transcript proxy	0.2	0.334328358209	0.44953271028
+spatial	Pathological response and leave-one-patient-out analyses	omit HCC1R / Leukocyte transcript proxy	0.1	0.261988304093	0.362335216572
+spatial	Pathological response and leave-one-patient-out analyses	omit HCC1R / SPP1/TAM-related	1	1	1
+spatial	Pathological response and leave-one-patient-out analyses	omit HCC1R / CXCL13	0.1	0.261988304093	0.362335216572
+spatial	Pathological response and leave-one-patient-out analyses	omit HCC1R / Sum of full programs	0.1	0.261988304093	0.362335216572
+spatial	Pathological response and leave-one-patient-out analyses	omit HCC1R / Sum of programs after removing shared genes	0.2	0.334328358209	0.44953271028
+spatial	Pathological response and leave-one-patient-out analyses	omit HCC1R / Mean of standardized component scores	0.4	0.567088607595	0.675087719298
+spatial	Pathological response and leave-one-patient-out analyses	omit HCC2R / Tpex-like	0.7	0.890909090909	0.895478723404
+spatial	Pathological response and leave-one-patient-out analyses	omit HCC2R / CXCL13-associated exhaustion	0.1	0.261988304093	0.362335216572
+spatial	Pathological response and leave-one-patient-out analyses	omit HCC2R / TLS-related	0.1	0.261988304093	0.362335216572
+spatial	Pathological response and leave-one-patient-out analyses	omit HCC2R / Tpex-like, shared genes removed	1	1	1
+spatial	Pathological response and leave-one-patient-out analyses	omit HCC2R / CXCL13-associated exhaustion, shared genes removed	0.7	0.890909090909	0.895478723404
+spatial	Pathological response and leave-one-patient-out analyses	omit HCC2R / TLS-related, shared genes removed	0.1	0.261988304093	0.362335216572
+spatial	Pathological response and leave-one-patient-out analyses	omit HCC2R / T-cell transcript proxy	0.1	0.261988304093	0.362335216572
+spatial	Pathological response and leave-one-patient-out analyses	omit HCC2R / B-cell transcript proxy	0.2	0.334328358209	0.44953271028
+spatial	Pathological response and leave-one-patient-out analyses	omit HCC2R / Leukocyte transcript proxy	0.1	0.261988304093	0.362335216572
+spatial	Pathological response and leave-one-patient-out analyses	omit HCC2R / SPP1/TAM-related	0.7	0.890909090909	0.895478723404
+spatial	Pathological response and leave-one-patient-out analyses	omit HCC2R / CXCL13	0.1	0.261988304093	0.362335216572
+spatial	Pathological response and leave-one-patient-out analyses	omit HCC2R / Sum of full programs	0.1	0.261988304093	0.362335216572
+spatial	Pathological response and leave-one-patient-out analyses	omit HCC2R / Sum of programs after removing shared genes	0.2	0.334328358209	0.44953271028
+spatial	Pathological response and leave-one-patient-out analyses	omit HCC2R / Mean of standardized component scores	0.4	0.567088607595	0.675087719298
+spatial	Pathological response and leave-one-patient-out analyses	omit HCC3R / Tpex-like	0.4	0.567088607595	0.675087719298
+spatial	Pathological response and leave-one-patient-out analyses	omit HCC3R / CXCL13-associated exhaustion	0.2	0.334328358209	0.44953271028
+spatial	Pathological response and leave-one-patient-out analyses	omit HCC3R / TLS-related	0.1	0.261988304093	0.362335216572
+spatial	Pathological response and leave-one-patient-out analyses	omit HCC3R / Tpex-like, shared genes removed	1	1	1
+spatial	Pathological response and leave-one-patient-out analyses	omit HCC3R / CXCL13-associated exhaustion, shared genes removed	0.7	0.890909090909	0.895478723404
+spatial	Pathological response and leave-one-patient-out analyses	omit HCC3R / TLS-related, shared genes removed	0.1	0.261988304093	0.362335216572
+spatial	Pathological response and leave-one-patient-out analyses	omit HCC3R / T-cell transcript proxy	0.1	0.261988304093	0.362335216572
+spatial	Pathological response and leave-one-patient-out analyses	omit HCC3R / B-cell transcript proxy	0.1	0.261988304093	0.362335216572
+spatial	Pathological response and leave-one-patient-out analyses	omit HCC3R / Leukocyte transcript proxy	0.1	0.261988304093	0.362335216572
+spatial	Pathological response and leave-one-patient-out analyses	omit HCC3R / SPP1/TAM-related	0.7	0.890909090909	0.895478723404
+spatial	Pathological response and leave-one-patient-out analyses	omit HCC3R / CXCL13	0.1	0.261988304093	0.362335216572
+spatial	Pathological response and leave-one-patient-out analyses	omit HCC3R / Sum of full programs	0.1	0.261988304093	0.362335216572
+spatial	Pathological response and leave-one-patient-out analyses	omit HCC3R / Sum of programs after removing shared genes	0.1	0.261988304093	0.362335216572
+spatial	Pathological response and leave-one-patient-out analyses	omit HCC3R / Mean of standardized component scores	0.2	0.334328358209	0.44953271028
+spatial	Pathological response and leave-one-patient-out analyses	omit HCC4R / Tpex-like	1	1	1
+spatial	Pathological response and leave-one-patient-out analyses	omit HCC4R / CXCL13-associated exhaustion	0.2	0.334328358209	0.44953271028
+spatial	Pathological response and leave-one-patient-out analyses	omit HCC4R / TLS-related	0.1	0.261988304093	0.362335216572
+spatial	Pathological response and leave-one-patient-out analyses	omit HCC4R / Tpex-like, shared genes removed	0.4	0.567088607595	0.675087719298
+spatial	Pathological response and leave-one-patient-out analyses	omit HCC4R / CXCL13-associated exhaustion, shared genes removed	1	1	1
+spatial	Pathological response and leave-one-patient-out analyses	omit HCC4R / TLS-related, shared genes removed	0.1	0.261988304093	0.362335216572
+spatial	Pathological response and leave-one-patient-out analyses	omit HCC4R / T-cell transcript proxy	0.1	0.261988304093	0.362335216572
+spatial	Pathological response and leave-one-patient-out analyses	omit HCC4R / B-cell transcript proxy	0.2	0.334328358209	0.44953271028
+spatial	Pathological response and leave-one-patient-out analyses	omit HCC4R / Leukocyte transcript proxy	0.1	0.261988304093	0.362335216572
+spatial	Pathological response and leave-one-patient-out analyses	omit HCC4R / SPP1/TAM-related	1	1	1
+spatial	Pathological response and leave-one-patient-out analyses	omit HCC4R / CXCL13	0.1	0.261988304093	0.362335216572
+spatial	Pathological response and leave-one-patient-out analyses	omit HCC4R / Sum of full programs	0.1	0.261988304093	0.362335216572
+spatial	Pathological response and leave-one-patient-out analyses	omit HCC4R / Sum of programs after removing shared genes	0.2	0.334328358209	0.44953271028
+spatial	Pathological response and leave-one-patient-out analyses	omit HCC4R / Mean of standardized component scores	1	1	1
+spatial	Pathological response and leave-one-patient-out analyses	omit HCC5NR / Tpex-like	0.8	0.923711340206	0.962563388348
+spatial	Pathological response and leave-one-patient-out analyses	omit HCC5NR / CXCL13-associated exhaustion	0.266666666667	0.403603603604	0.513066666667
+spatial	Pathological response and leave-one-patient-out analyses	omit HCC5NR / TLS-related	0.133333333333	0.261988304093	0.362335216572
+spatial	Pathological response and leave-one-patient-out analyses	omit HCC5NR / Tpex-like, shared genes removed	0.8	0.923711340206	0.962563388348
+spatial	Pathological response and leave-one-patient-out analyses	omit HCC5NR / CXCL13-associated exhaustion, shared genes removed	0.8	0.923711340206	0.962563388348
+spatial	Pathological response and leave-one-patient-out analyses	omit HCC5NR / TLS-related, shared genes removed	0.133333333333	0.261988304093	0.362335216572
+spatial	Pathological response and leave-one-patient-out analyses	omit HCC5NR / T-cell transcript proxy	0.133333333333	0.261988304093	0.362335216572
+spatial	Pathological response and leave-one-patient-out analyses	omit HCC5NR / B-cell transcript proxy	0.266666666667	0.403603603604	0.513066666667
+spatial	Pathological response and leave-one-patient-out analyses	omit HCC5NR / Leukocyte transcript proxy	0.133333333333	0.261988304093	0.362335216572
+spatial	Pathological response and leave-one-patient-out analyses	omit HCC5NR / SPP1/TAM-related	0.8	0.923711340206	0.962563388348
+spatial	Pathological response and leave-one-patient-out analyses	omit HCC5NR / CXCL13	0.133333333333	0.261988304093	0.362335216572
+spatial	Pathological response and leave-one-patient-out analyses	omit HCC5NR / Sum of full programs	0.133333333333	0.261988304093	0.362335216572
+spatial	Pathological response and leave-one-patient-out analyses	omit HCC5NR / Sum of programs after removing shared genes	0.266666666667	0.403603603604	0.513066666667
+spatial	Pathological response and leave-one-patient-out analyses	omit HCC5NR / Mean of standardized component scores	0.533333333333	0.728455284552	0.7522971652
+spatial	Pathological response and leave-one-patient-out analyses	omit HCC6NR / Tpex-like	0.8	0.923711340206	0.962563388348
+spatial	Pathological response and leave-one-patient-out analyses	omit HCC6NR / CXCL13-associated exhaustion	0.133333333333	0.261988304093	0.362335216572
+spatial	Pathological response and leave-one-patient-out analyses	omit HCC6NR / TLS-related	0.133333333333	0.261988304093	0.362335216572
+spatial	Pathological response and leave-one-patient-out analyses	omit HCC6NR / Tpex-like, shared genes removed	1	1	1
+spatial	Pathological response and leave-one-patient-out analyses	omit HCC6NR / CXCL13-associated exhaustion, shared genes removed	0.533333333333	0.728455284552	0.7522971652
+spatial	Pathological response and leave-one-patient-out analyses	omit HCC6NR / TLS-related, shared genes removed	0.133333333333	0.261988304093	0.362335216572
+spatial	Pathological response and leave-one-patient-out analyses	omit HCC6NR / T-cell transcript proxy	0.133333333333	0.261988304093	0.362335216572
+spatial	Pathological response and leave-one-patient-out analyses	omit HCC6NR / B-cell transcript proxy	0.133333333333	0.261988304093	0.362335216572
+spatial	Pathological response and leave-one-patient-out analyses	omit HCC6NR / Leukocyte transcript proxy	0.133333333333	0.261988304093	0.362335216572
+spatial	Pathological response and leave-one-patient-out analyses	omit HCC6NR / SPP1/TAM-related	0.533333333333	0.728455284552	0.7522971652
+spatial	Pathological response and leave-one-patient-out analyses	omit HCC6NR / CXCL13	0.133333333333	0.261988304093	0.362335216572
+spatial	Pathological response and leave-one-patient-out analyses	omit HCC6NR / Sum of full programs	0.133333333333	0.261988304093	0.362335216572
+spatial	Pathological response and leave-one-patient-out analyses	omit HCC6NR / Sum of programs after removing shared genes	0.133333333333	0.261988304093	0.362335216572
+spatial	Pathological response and leave-one-patient-out analyses	omit HCC6NR / Mean of standardized component scores	0.266666666667	0.403603603604	0.513066666667
+spatial	Pathological response and leave-one-patient-out analyses	omit HCC7NR / Tpex-like	1	1	1
+spatial	Pathological response and leave-one-patient-out analyses	omit HCC7NR / CXCL13-associated exhaustion	0.266666666667	0.403603603604	0.513066666667
+spatial	Pathological response and leave-one-patient-out analyses	omit HCC7NR / TLS-related	0.133333333333	0.261988304093	0.362335216572
+spatial	Pathological response and leave-one-patient-out analyses	omit HCC7NR / Tpex-like, shared genes removed	0.8	0.923711340206	0.962563388348
+spatial	Pathological response and leave-one-patient-out analyses	omit HCC7NR / CXCL13-associated exhaustion, shared genes removed	0.8	0.923711340206	0.962563388348
+spatial	Pathological response and leave-one-patient-out analyses	omit HCC7NR / TLS-related, shared genes removed	0.133333333333	0.261988304093	0.362335216572
+spatial	Pathological response and leave-one-patient-out analyses	omit HCC7NR / T-cell transcript proxy	0.133333333333	0.261988304093	0.362335216572
+spatial	Pathological response and leave-one-patient-out analyses	omit HCC7NR / B-cell transcript proxy	0.266666666667	0.403603603604	0.513066666667
+spatial	Pathological response and leave-one-patient-out analyses	omit HCC7NR / Leukocyte transcript proxy	0.133333333333	0.261988304093	0.362335216572
+spatial	Pathological response and leave-one-patient-out analyses	omit HCC7NR / SPP1/TAM-related	0.8	0.923711340206	0.962563388348
+spatial	Pathological response and leave-one-patient-out analyses	omit HCC7NR / CXCL13	0.133333333333	0.261988304093	0.362335216572
+spatial	Pathological response and leave-one-patient-out analyses	omit HCC7NR / Sum of full programs	0.133333333333	0.261988304093	0.362335216572
+spatial	Pathological response and leave-one-patient-out analyses	omit HCC7NR / Sum of programs after removing shared genes	0.266666666667	0.403603603604	0.513066666667
+spatial	Pathological response and leave-one-patient-out analyses	omit HCC7NR / Mean of standardized component scores	0.8	0.923711340206	0.962563388348
+scRNA	Marker panel sensitivity analyses	Primary tumour donor pairs / Naive/central-memory-like / Progenitor marker panel	0.375	0.558139534884	0.648830935252
+scRNA	Marker panel sensitivity analyses	Primary tumour donor pairs / Naive/central-memory-like / Naive marker panel	0.25	0.48	0.498962655602
+scRNA	Marker panel sensitivity analyses	Primary tumour donor pairs / Naive/central-memory-like / Memory marker panel	0.25	0.48	0.498962655602
+scRNA	Marker panel sensitivity analyses	Primary tumour donor pairs / Naive/central-memory-like / Terminal-exhaustion marker panel	0.125	0.48	0.362335216572
+scRNA	Tumour donor-paired marker comparisons	Primary tumour donor pairs / Naive/central-memory-like / Progenitor panel with annotation markers removed	0.125	0.615384615385	0.362335216572
+scRNA	Tumour donor-paired marker comparisons	Primary tumour donor pairs / Naive/central-memory-like / Naive panel with annotation markers removed	0.625	0.714285714286	0.831892174478
+scRNA	Tumour donor-paired marker comparisons	Primary tumour donor pairs / Naive/central-memory-like / Memory panel with annotation markers removed	0.25	0.615384615385	0.498962655602
+scRNA	Tumour donor-paired marker comparisons	Primary tumour donor pairs / Naive/central-memory-like / Terminal-exhaustion panel with annotation markers removed	0.5	0.615384615385	0.713649851632
+scRNA	Marker panel sensitivity analyses	Primary tumour donor pairs / Central-memory-like / Progenitor marker panel	0.5	0.558139534884	0.713649851632
+scRNA	Marker panel sensitivity analyses	Primary tumour donor pairs / Central-memory-like / Naive marker panel	0.625	0.666666666667	0.831892174478
+scRNA	Marker panel sensitivity analyses	Primary tumour donor pairs / Central-memory-like / Memory marker panel	0.375	0.558139534884	0.648830935252
+scRNA	Marker panel sensitivity analyses	Primary tumour donor pairs / Central-memory-like / Terminal-exhaustion marker panel	0.5	0.558139534884	0.713649851632
+scRNA	Tumour donor-paired marker comparisons	Primary tumour donor pairs / Central-memory-like / Progenitor panel with annotation markers removed	0.25	0.615384615385	0.498962655602
+scRNA	Tumour donor-paired marker comparisons	Primary tumour donor pairs / Central-memory-like / Naive panel with annotation markers removed	0.375	0.615384615385	0.648830935252
+scRNA	Tumour donor-paired marker comparisons	Primary tumour donor pairs / Central-memory-like / Memory panel with annotation markers removed	0.375	0.615384615385	0.648830935252
+scRNA	Tumour donor-paired marker comparisons	Primary tumour donor pairs / Central-memory-like / Terminal-exhaustion panel with annotation markers removed	0.375	0.615384615385	0.648830935252
+scRNA	Marker panel sensitivity analyses	Primary tumour donor pairs / Early exhaustion / Progenitor marker panel	0.25	0.48	0.498962655602
+scRNA	Marker panel sensitivity analyses	Primary tumour donor pairs / Early exhaustion / Naive marker panel	0.25	0.48	0.498962655602
+scRNA	Marker panel sensitivity analyses	Primary tumour donor pairs / Early exhaustion / Memory marker panel	0.25	0.48	0.498962655602
+scRNA	Marker panel sensitivity analyses	Primary tumour donor pairs / Early exhaustion / Terminal-exhaustion marker panel	0.5	0.558139534884	0.713649851632
+scRNA	Tumour donor-paired marker comparisons	Primary tumour donor pairs / Early exhaustion / Progenitor panel with annotation markers removed	0.25	0.615384615385	0.498962655602
+scRNA	Tumour donor-paired marker comparisons	Primary tumour donor pairs / Early exhaustion / Naive panel with annotation markers removed	0.5	0.615384615385	0.713649851632
+scRNA	Tumour donor-paired marker comparisons	Primary tumour donor pairs / Early exhaustion / Memory panel with annotation markers removed	1	1	1
+scRNA	Tumour donor-paired marker comparisons	Primary tumour donor pairs / Early exhaustion / Terminal-exhaustion panel with annotation markers removed	0.5	0.615384615385	0.713649851632
+scRNA	Marker panel sensitivity analyses	Primary tumour donor pairs / Terminal exhaustion / Progenitor marker panel	0.375	0.558139534884	0.648830935252
+scRNA	Marker panel sensitivity analyses	Primary tumour donor pairs / Terminal exhaustion / Naive marker panel	0.125	0.48	0.362335216572
+scRNA	Marker panel sensitivity analyses	Primary tumour donor pairs / Terminal exhaustion / Memory marker panel	0.125	0.48	0.362335216572
+scRNA	Marker panel sensitivity analyses	Primary tumour donor pairs / Terminal exhaustion / Terminal-exhaustion marker panel	0.125	0.48	0.362335216572
+scRNA	Tumour donor-paired marker comparisons	Primary tumour donor pairs / Terminal exhaustion / Progenitor panel with annotation markers removed	0.5	0.615384615385	0.713649851632
+scRNA	Tumour donor-paired marker comparisons	Primary tumour donor pairs / Terminal exhaustion / Naive panel with annotation markers removed	0.375	0.615384615385	0.648830935252
+scRNA	Tumour donor-paired marker comparisons	Primary tumour donor pairs / Terminal exhaustion / Memory panel with annotation markers removed	0.125	0.615384615385	0.362335216572
+scRNA	Tumour donor-paired marker comparisons	Primary tumour donor pairs / Terminal exhaustion / Terminal-exhaustion panel with annotation markers removed	1	1	1
+scRNA	Marker panel sensitivity analyses	Primary tumour CD8-compatible subset / Naive/central-memory-like / Progenitor marker panel	NA	NA	NA
+scRNA	Marker panel sensitivity analyses	Primary tumour CD8-compatible subset / Naive/central-memory-like / Naive marker panel	NA	NA	NA
+scRNA	Marker panel sensitivity analyses	Primary tumour CD8-compatible subset / Naive/central-memory-like / Memory marker panel	NA	NA	NA
+scRNA	Marker panel sensitivity analyses	Primary tumour CD8-compatible subset / Naive/central-memory-like / Terminal-exhaustion marker panel	NA	NA	NA
+scRNA	Marker panel sensitivity analyses	Primary tumour CD8-compatible subset / Naive/central-memory-like / Progenitor panel with annotation markers removed	NA	NA	NA
+scRNA	Marker panel sensitivity analyses	Primary tumour CD8-compatible subset / Naive/central-memory-like / Naive panel with annotation markers removed	NA	NA	NA
+scRNA	Marker panel sensitivity analyses	Primary tumour CD8-compatible subset / Naive/central-memory-like / Memory panel with annotation markers removed	NA	NA	NA
+scRNA	Marker panel sensitivity analyses	Primary tumour CD8-compatible subset / Naive/central-memory-like / Terminal-exhaustion panel with annotation markers removed	NA	NA	NA
+scRNA	Marker panel sensitivity analyses	Primary tumour CD8-compatible subset / Central-memory-like / Progenitor marker panel	NA	NA	NA
+scRNA	Marker panel sensitivity analyses	Primary tumour CD8-compatible subset / Central-memory-like / Naive marker panel	NA	NA	NA
+scRNA	Marker panel sensitivity analyses	Primary tumour CD8-compatible subset / Central-memory-like / Memory marker panel	NA	NA	NA
+scRNA	Marker panel sensitivity analyses	Primary tumour CD8-compatible subset / Central-memory-like / Terminal-exhaustion marker panel	NA	NA	NA
+scRNA	Marker panel sensitivity analyses	Primary tumour CD8-compatible subset / Central-memory-like / Progenitor panel with annotation markers removed	NA	NA	NA
+scRNA	Marker panel sensitivity analyses	Primary tumour CD8-compatible subset / Central-memory-like / Naive panel with annotation markers removed	NA	NA	NA
+scRNA	Marker panel sensitivity analyses	Primary tumour CD8-compatible subset / Central-memory-like / Memory panel with annotation markers removed	NA	NA	NA
+scRNA	Marker panel sensitivity analyses	Primary tumour CD8-compatible subset / Central-memory-like / Terminal-exhaustion panel with annotation markers removed	NA	NA	NA
+scRNA	Marker panel sensitivity analyses	Primary tumour CD8-compatible subset / Early exhaustion / Progenitor marker panel	NA	NA	NA
+scRNA	Marker panel sensitivity analyses	Primary tumour CD8-compatible subset / Early exhaustion / Naive marker panel	NA	NA	NA
+scRNA	Marker panel sensitivity analyses	Primary tumour CD8-compatible subset / Early exhaustion / Memory marker panel	NA	NA	NA
+scRNA	Marker panel sensitivity analyses	Primary tumour CD8-compatible subset / Early exhaustion / Terminal-exhaustion marker panel	NA	NA	NA
+scRNA	Marker panel sensitivity analyses	Primary tumour CD8-compatible subset / Early exhaustion / Progenitor panel with annotation markers removed	NA	NA	NA
+scRNA	Marker panel sensitivity analyses	Primary tumour CD8-compatible subset / Early exhaustion / Naive panel with annotation markers removed	NA	NA	NA
+scRNA	Marker panel sensitivity analyses	Primary tumour CD8-compatible subset / Early exhaustion / Memory panel with annotation markers removed	NA	NA	NA
+scRNA	Marker panel sensitivity analyses	Primary tumour CD8-compatible subset / Early exhaustion / Terminal-exhaustion panel with annotation markers removed	NA	NA	NA
+scRNA	Marker panel sensitivity analyses	Primary tumour CD8-compatible subset / Terminal exhaustion / Progenitor marker panel	NA	NA	NA
+scRNA	Marker panel sensitivity analyses	Primary tumour CD8-compatible subset / Terminal exhaustion / Naive marker panel	NA	NA	NA
+scRNA	Marker panel sensitivity analyses	Primary tumour CD8-compatible subset / Terminal exhaustion / Memory marker panel	NA	NA	NA
+scRNA	Marker panel sensitivity analyses	Primary tumour CD8-compatible subset / Terminal exhaustion / Terminal-exhaustion marker panel	NA	NA	NA
+scRNA	Marker panel sensitivity analyses	Primary tumour CD8-compatible subset / Terminal exhaustion / Progenitor panel with annotation markers removed	NA	NA	NA
+scRNA	Marker panel sensitivity analyses	Primary tumour CD8-compatible subset / Terminal exhaustion / Naive panel with annotation markers removed	NA	NA	NA
+scRNA	Marker panel sensitivity analyses	Primary tumour CD8-compatible subset / Terminal exhaustion / Memory panel with annotation markers removed	NA	NA	NA
+scRNA	Marker panel sensitivity analyses	Primary tumour CD8-compatible subset / Terminal exhaustion / Terminal-exhaustion panel with annotation markers removed	NA	NA	NA
+scRNA	Marker panel sensitivity analyses	Primary tumour after candidate doublet exclusion / Naive/central-memory-like / Progenitor marker panel	0.25	0.48	0.498962655602
+scRNA	Marker panel sensitivity analyses	Primary tumour after candidate doublet exclusion / Naive/central-memory-like / Naive marker panel	0.25	0.48	0.498962655602
+scRNA	Marker panel sensitivity analyses	Primary tumour after candidate doublet exclusion / Naive/central-memory-like / Memory marker panel	0.25	0.48	0.498962655602
+scRNA	Marker panel sensitivity analyses	Primary tumour after candidate doublet exclusion / Naive/central-memory-like / Terminal-exhaustion marker panel	0.125	0.48	0.362335216572
+scRNA	Marker panel sensitivity analyses	Primary tumour after candidate doublet exclusion / Naive/central-memory-like / Progenitor panel with annotation markers removed	0.125	0.48	0.362335216572
+scRNA	Marker panel sensitivity analyses	Primary tumour after candidate doublet exclusion / Naive/central-memory-like / Naive panel with annotation markers removed	0.625	0.666666666667	0.831892174478
+scRNA	Marker panel sensitivity analyses	Primary tumour after candidate doublet exclusion / Naive/central-memory-like / Memory panel with annotation markers removed	0.25	0.48	0.498962655602
+scRNA	Marker panel sensitivity analyses	Primary tumour after candidate doublet exclusion / Naive/central-memory-like / Terminal-exhaustion panel with annotation markers removed	0.5	0.558139534884	0.713649851632
+scRNA	Marker panel sensitivity analyses	Primary tumour after candidate doublet exclusion / Central-memory-like / Progenitor marker panel	0.5	0.558139534884	0.713649851632
+scRNA	Marker panel sensitivity analyses	Primary tumour after candidate doublet exclusion / Central-memory-like / Naive marker panel	0.75	0.782608695652	0.949988112574
+scRNA	Marker panel sensitivity analyses	Primary tumour after candidate doublet exclusion / Central-memory-like / Memory marker panel	0.25	0.48	0.498962655602
+scRNA	Marker panel sensitivity analyses	Primary tumour after candidate doublet exclusion / Central-memory-like / Terminal-exhaustion marker panel	0.5	0.558139534884	0.713649851632
+scRNA	Marker panel sensitivity analyses	Primary tumour after candidate doublet exclusion / Central-memory-like / Progenitor panel with annotation markers removed	0.25	0.48	0.498962655602
+scRNA	Marker panel sensitivity analyses	Primary tumour after candidate doublet exclusion / Central-memory-like / Naive panel with annotation markers removed	0.5	0.558139534884	0.713649851632
+scRNA	Marker panel sensitivity analyses	Primary tumour after candidate doublet exclusion / Central-memory-like / Memory panel with annotation markers removed	0.375	0.558139534884	0.648830935252
+scRNA	Marker panel sensitivity analyses	Primary tumour after candidate doublet exclusion / Central-memory-like / Terminal-exhaustion panel with annotation markers removed	0.375	0.558139534884	0.648830935252
+scRNA	Marker panel sensitivity analyses	Primary tumour after candidate doublet exclusion / Early exhaustion / Progenitor marker panel	0.25	0.48	0.498962655602
+scRNA	Marker panel sensitivity analyses	Primary tumour after candidate doublet exclusion / Early exhaustion / Naive marker panel	0.25	0.48	0.498962655602
+scRNA	Marker panel sensitivity analyses	Primary tumour after candidate doublet exclusion / Early exhaustion / Memory marker panel	0.25	0.48	0.498962655602
+scRNA	Marker panel sensitivity analyses	Primary tumour after candidate doublet exclusion / Early exhaustion / Terminal-exhaustion marker panel	0.5	0.558139534884	0.713649851632
+scRNA	Marker panel sensitivity analyses	Primary tumour after candidate doublet exclusion / Early exhaustion / Progenitor panel with annotation markers removed	0.25	0.48	0.498962655602
+scRNA	Marker panel sensitivity analyses	Primary tumour after candidate doublet exclusion / Early exhaustion / Naive panel with annotation markers removed	0.5	0.558139534884	0.713649851632
+scRNA	Marker panel sensitivity analyses	Primary tumour after candidate doublet exclusion / Early exhaustion / Memory panel with annotation markers removed	1	1	1
+scRNA	Marker panel sensitivity analyses	Primary tumour after candidate doublet exclusion / Early exhaustion / Terminal-exhaustion panel with annotation markers removed	0.5	0.558139534884	0.713649851632
+scRNA	Marker panel sensitivity analyses	Primary tumour after candidate doublet exclusion / Terminal exhaustion / Progenitor marker panel	0.375	0.558139534884	0.648830935252
+scRNA	Marker panel sensitivity analyses	Primary tumour after candidate doublet exclusion / Terminal exhaustion / Naive marker panel	0.125	0.48	0.362335216572
+scRNA	Marker panel sensitivity analyses	Primary tumour after candidate doublet exclusion / Terminal exhaustion / Memory marker panel	0.125	0.48	0.362335216572
+scRNA	Marker panel sensitivity analyses	Primary tumour after candidate doublet exclusion / Terminal exhaustion / Terminal-exhaustion marker panel	0.125	0.48	0.362335216572
+scRNA	Marker panel sensitivity analyses	Primary tumour after candidate doublet exclusion / Terminal exhaustion / Progenitor panel with annotation markers removed	0.5	0.558139534884	0.713649851632
+scRNA	Marker panel sensitivity analyses	Primary tumour after candidate doublet exclusion / Terminal exhaustion / Naive panel with annotation markers removed	0.375	0.558139534884	0.648830935252
+scRNA	Marker panel sensitivity analyses	Primary tumour after candidate doublet exclusion / Terminal exhaustion / Memory panel with annotation markers removed	0.125	0.48	0.362335216572
+scRNA	Marker panel sensitivity analyses	Primary tumour after candidate doublet exclusion / Terminal exhaustion / Terminal-exhaustion panel with annotation markers removed	1	1	1
+tcga	Three primary nested Cox comparisons	Complete cases for age, sex and stage / Add CD8A/CD8B to clinical variables	0.0133033465954	0.0399100397862	0.125260416667
+tcga	Three primary nested Cox comparisons	Complete cases for age, sex and stage / Add linear Tpex-like to clinical variables	0.447076330063	0.447076330063	0.681943185533
+tcga	Three primary nested Cox comparisons	Complete cases for age, sex and stage / Add CD8-depleted Tpex-like to clinical variables and CD8A/CD8B	0.357032782904	0.447076330063	0.6431938898
+tcga	Cox model sensitivity comparisons	Complete cases for age, sex and stage / Add leukocyte proxy to clinical variables	0.438617613537	0.55846077154	0.681943185533
+tcga	Cox model sensitivity comparisons	Complete cases for age, sex and stage / Add CD8-depleted Tpex-like to clinical variables and leukocyte proxy	0.850157717114	0.863687378489	0.962563388348
+tcga	Cox model sensitivity comparisons	Complete cases for age, sex and stage / Tpex-like spline versus linear term	0.00804273999944	0.0384661903754	0.0899664637146
+tcga	Cox model sensitivity comparisons	Complete cases including grade / Add CD8A/CD8B to clinical variables	0.0115861629196	0.0384661903754	0.118573284347
+tcga	Cox model sensitivity comparisons	Complete cases including grade / Add linear Tpex-like to clinical variables	0.446768617232	0.55846077154	0.681943185533
+tcga	Cox model sensitivity comparisons	Complete cases including grade / Add CD8-depleted Tpex-like to clinical variables and CD8A/CD8B	0.356947166091	0.55846077154	0.6431938898
+tcga	Cox model sensitivity comparisons	Complete cases including grade / Add leukocyte proxy to clinical variables	0.44261960032	0.55846077154	0.681943185533
+tcga	Cox model sensitivity comparisons	Complete cases including grade / Add CD8-depleted Tpex-like to clinical variables and leukocyte proxy	0.863687378489	0.863687378489	0.963293746154
+tcga	Cox model sensitivity comparisons	Complete cases including grade / Tpex-like spline versus linear term	0.00623562138227	0.0384661903754	0.076905997048
+tcga	Cox model sensitivity comparisons	Complete cases with stage-stratified Cox model / Add CD8A/CD8B to clinical variables	0.0128220634585	0.0384661903754	0.125260416667
+tcga	Cox model sensitivity comparisons	Complete cases with stage-stratified Cox model / Add linear Tpex-like to clinical variables	0.340529973651	0.55846077154	0.622794362457
+tcga	Cox model sensitivity comparisons	Complete cases with stage-stratified Cox model / Add CD8-depleted Tpex-like to clinical variables and CD8A/CD8B	0.249415219769	0.55846077154	0.498962655602
+tcga	Cox model sensitivity comparisons	Complete cases with stage-stratified Cox model / Add leukocyte proxy to clinical variables	0.427500222719	0.55846077154	0.681943185533
+tcga	Cox model sensitivity comparisons	Complete cases with stage-stratified Cox model / Add CD8-depleted Tpex-like to clinical variables and leukocyte proxy	0.675789496086	0.779757110869	0.888127725731
+tcga	Cox model sensitivity comparisons	Complete cases with stage-stratified Cox model / Tpex-like spline versus linear term	0.00741028104416	0.0384661903754	0.089108629556
+tcga	Score-level Cox Wald tests	Complete cases for age, sex and stage / Clinical variables plus CD8A/CD8B / CD8A/CD8B per SD	0.0159417600658	0.0657597602715	0.125704698224
+tcga	Score-level Cox Wald tests	Complete cases for age, sex and stage / Clinical variables plus Tpex-like / Tpex-like per SD	0.445496246292	0.507526305767	0.681943185533
+tcga	Score-level Cox Wald tests	Complete cases for age, sex and stage / Clinical variables, CD8A/CD8B and CD8-depleted Tpex-like / CD8A/CD8B per SD	0.00979397858697	0.064640258674	0.102410950007
+tcga	Score-level Cox Wald tests	Complete cases for age, sex and stage / Clinical variables, CD8A/CD8B and CD8-depleted Tpex-like / Tpex-like, CD8A and CD8B removed per SD	0.355690685057	0.507526305767	0.6431938898
+tcga	Score-level Cox Wald tests	Complete cases for age, sex and stage / Clinical variables plus leukocyte transcript proxy / Leukocyte transcript proxy per SD	0.44214602089	0.507526305767	0.681943185533
+tcga	Score-level Cox Wald tests	Complete cases for age, sex and stage / Clinical variables, leukocyte proxy and CD8-depleted Tpex-like / Leukocyte transcript proxy per SD	0.430595630964	0.507526305767	0.681943185533
+tcga	Score-level Cox Wald tests	Complete cases for age, sex and stage / Clinical variables, leukocyte proxy and CD8-depleted Tpex-like / Tpex-like, CD8A and CD8B removed per SD	0.850076957935	0.863635117389	0.962563388348
+tcga	Score-level Cox Wald tests	Complete cases for age, sex and stage / Unadjusted Tpex-like / Tpex-like per SD	0.0288804574129	0.0941331435452	0.198450000223
+tcga	Score-level Cox Wald tests	Complete cases for age, sex and stage / Unadjusted CXCL13-associated exhaustion / CXCL13-associated exhaustion per SD	0.518044485837	0.569848934421	0.737217152923
+tcga	Score-level Cox Wald tests	Complete cases for age, sex and stage / Unadjusted CD8A/CD8B / CD8A/CD8B per SD	0.00930490176699	0.064640258674	0.0994590611094
+tcga	Score-level Cox Wald tests	Complete cases for age, sex and stage / Unadjusted Tpex-like, CD8A and CD8B removed / Tpex-like, CD8A and CD8B removed per SD	0.160332547419	0.377926718916	0.405894501624
+tcga	Score-level Cox Wald tests	Complete cases for age, sex and stage / Unadjusted Leukocyte transcript proxy / Leukocyte transcript proxy per SD	0.279195683523	0.507526305767	0.528713085727
+tcga	Score-level Cox Wald tests	Complete cases for age, sex and stage / Unadjusted Equal-weight sum / Mean of standardized component scores	0.0657655947973	0.180855385692	0.362335216572
+tcga	Score-level Cox Wald tests	Complete cases including grade / Clinical variables plus CD8A/CD8B / CD8A/CD8B per SD	0.014079150312	0.0657597602715	0.125260416667
+tcga	Score-level Cox Wald tests	Complete cases including grade / Clinical variables plus Tpex-like / Tpex-like per SD	0.445312242848	0.507526305767	0.681943185533
+tcga	Score-level Cox Wald tests	Complete cases including grade / Clinical variables, CD8A/CD8B and CD8-depleted Tpex-like / CD8A/CD8B per SD	0.00869530981508	0.064640258674	0.0950555459331
+tcga	Score-level Cox Wald tests	Complete cases including grade / Clinical variables, CD8A/CD8B and CD8-depleted Tpex-like / Tpex-like, CD8A and CD8B removed per SD	0.355692612116	0.507526305767	0.6431938898
+tcga	Score-level Cox Wald tests	Complete cases including grade / Clinical variables plus leukocyte transcript proxy / Leukocyte transcript proxy per SD	0.446007965674	0.507526305767	0.681943185533
+tcga	Score-level Cox Wald tests	Complete cases including grade / Clinical variables, leukocyte proxy and CD8-depleted Tpex-like / Leukocyte transcript proxy per SD	0.4379523329	0.507526305767	0.681943185533
+tcga	Score-level Cox Wald tests	Complete cases including grade / Clinical variables, leukocyte proxy and CD8-depleted Tpex-like / Tpex-like, CD8A and CD8B removed per SD	0.863635117389	0.863635117389	0.963293746154
+tcga	Score-level Cox Wald tests	Complete cases with stage-stratified Cox model / Clinical variables plus CD8A/CD8B / CD8A/CD8B per SD	0.015604022484	0.0657597602715	0.125260416667
+tcga	Score-level Cox Wald tests	Complete cases with stage-stratified Cox model / Clinical variables plus Tpex-like / Tpex-like per SD	0.338564842813	0.507526305767	0.621563699974
+tcga	Score-level Cox Wald tests	Complete cases with stage-stratified Cox model / Clinical variables, CD8A/CD8B and CD8-depleted Tpex-like / CD8A/CD8B per SD	0.00759869241201	0.064640258674	0.0891456353702
+tcga	Score-level Cox Wald tests	Complete cases with stage-stratified Cox model / Clinical variables, CD8A/CD8B and CD8-depleted Tpex-like / Tpex-like, CD8A and CD8B removed per SD	0.247800367889	0.507526305767	0.498962655602
+tcga	Score-level Cox Wald tests	Complete cases with stage-stratified Cox model / Clinical variables plus leukocyte transcript proxy / Leukocyte transcript proxy per SD	0.431148796243	0.507526305767	0.681943185533
+tcga	Score-level Cox Wald tests	Complete cases with stage-stratified Cox model / Clinical variables, leukocyte proxy and CD8-depleted Tpex-like / Leukocyte transcript proxy per SD	0.381604850894	0.507526305767	0.657892233979
+tcga	Score-level Cox Wald tests	Complete cases with stage-stratified Cox model / Clinical variables, leukocyte proxy and CD8-depleted Tpex-like / Tpex-like, CD8A and CD8B removed per SD	0.675433449626	0.719009801215	0.888127725731
+tcga	Score-level Cox Wald tests	Eligible primary classic HCC patients / Unadjusted Tpex-like / Tpex-like per SD	0.0286340109488	0.0941331435452	0.198450000223
+tcga	Score-level Cox Wald tests	Eligible primary classic HCC patients / Unadjusted CXCL13-associated exhaustion / CXCL13-associated exhaustion per SD	0.334097551617	0.507526305767	0.615712346083
+tcga	Score-level Cox Wald tests	Eligible primary classic HCC patients / Unadjusted CD8A/CD8B / CD8A/CD8B per SD	0.00510166942824	0.064640258674	0.0663217025671
+tcga	Score-level Cox Wald tests	Eligible primary classic HCC patients / Unadjusted Tpex-like, CD8A and CD8B removed / Tpex-like, CD8A and CD8B removed per SD	0.15808838054	0.377926718916	0.402330746242
+tcga	Score-level Cox Wald tests	Eligible primary classic HCC patients / Unadjusted Leukocyte transcript proxy / Leukocyte transcript proxy per SD	0.194617571223	0.42815865669	0.44953271028
+tcga	Score-level Cox Wald tests	Eligible primary classic HCC patients / Unadjusted Equal-weight sum / Mean of standardized component scores	0.0313777145151	0.0941331435452	0.209620565024
+ici	Two common-background scores in four response cohorts	GSE140901 / Common 695-gene background, primary processing / PR versus PD / Tpex-like	0.949716949717	1	1
+ici	Two common-background scores in four response cohorts	GSE140901 / Common 695-gene background, primary processing / PR versus PD / CXCL13-associated exhaustion	0.01998001998	0.15984015984	0.150859090909
+ici	Response score and comparator sensitivity analyses	GSE140901 / Common 695-gene background, primary processing / PR versus PD / Tpex-like, shared genes removed	0.228438228438	0.564750064749	0.498962655602
+ici	Response score and comparator sensitivity analyses	GSE140901 / Common 695-gene background, primary processing / PR versus PD / CXCL13-associated exhaustion, shared genes removed	0.141858141858	0.485591331745	0.370835686053
+ici	Response score and comparator sensitivity analyses	GSE140901 / Common 695-gene background, primary processing / PR versus PD / TLS-related	0.662004662005	0.981444705976	0.874791874792
+ici	Response score and comparator sensitivity analyses	GSE140901 / Common 695-gene background, primary processing / PR versus PD / TLS-related, shared genes removed	0.851814851815	0.981444705976	0.962563388348
+ici	Response score and comparator sensitivity analyses	GSE140901 / Common 695-gene background, primary processing / PR versus PD / Tpex-like, CD8A and CD8B removed	0.949716949717	1	1
+ici	Response score and comparator sensitivity analyses	GSE140901 / Common 695-gene background, primary processing / PR versus PD / CXCL13	0.000666000666001	0.0148185148185	0.0128138528139
+ici	Response score and comparator sensitivity analyses	GSE140901 / Common 695-gene background, primary processing / PR versus PD / CD8A/CD8B	0.851814851815	0.981444705976	0.962563388348
+ici	Response score and comparator sensitivity analyses	GSE140901 / Common 695-gene background, primary processing / PR versus PD / Equal-weight sum	0.413586413586	0.78813700919	0.681230292342
+ici	Response score and comparator sensitivity analyses	GSE140901 / Common 695-gene background, primary processing / PR versus PD / Sum of programs after removing shared genes	0.107892107892	0.471683160472	0.362335216572
+ici	Response score and comparator sensitivity analyses	GSE140901 / Common 695-gene background, primary processing / PR versus PD / Mean of standardized component scores	0.107892107892	0.471683160472	0.362335216572
+ici	Response score and comparator sensitivity analyses	GSE140901 / Common 695-gene background, primary processing / PR versus PD / LAG3	0.001332001332	0.0148185148185	0.0188439011968
+ici	Response score and comparator sensitivity analyses	GSE140901 / Common 695-gene background, primary processing / PR versus PD / PDCD1	0.851814851815	0.981444705976	0.962563388348
+ici	Response score and comparator sensitivity analyses	GSE140901 / Common 695-gene background, primary processing / PR versus SD or PD / Tpex-like	0.871170019911	0.981444705976	0.963293746154
+ici	Response score and comparator sensitivity analyses	GSE140901 / Common 695-gene background, primary processing / PR versus SD or PD / CXCL13-associated exhaustion	0.0272965021249	0.220853517192	0.193082610619
+ici	Response score and comparator sensitivity analyses	GSE140901 / Common 695-gene background, primary processing / PR versus SD or PD / Tpex-like, shared genes removed	0.31044013195	0.665763174543	0.574314244107
+ici	Response score and comparator sensitivity analyses	GSE140901 / Common 695-gene background, primary processing / PR versus SD or PD / CXCL13-associated exhaustion, shared genes removed	0.155636125888	0.499489795919	0.400326077819
+ici	Response score and comparator sensitivity analyses	GSE140901 / Common 695-gene background, primary processing / PR versus SD or PD / TLS-related	0.820410710571	0.981444705976	0.962563388348
+ici	Response score and comparator sensitivity analyses	GSE140901 / Common 695-gene background, primary processing / PR versus SD or PD / TLS-related, shared genes removed	1	1	1
+ici	Response score and comparator sensitivity analyses	GSE140901 / Common 695-gene background, primary processing / PR versus SD or PD / Tpex-like, CD8A and CD8B removed	0.770260631817	0.981444705976	0.949988112574
+ici	Response score and comparator sensitivity analyses	GSE140901 / Common 695-gene background, primary processing / PR versus SD or PD / CXCL13	0.000876697673036	0.0148185148185	0.0154607142857
+ici	Response score and comparator sensitivity analyses	GSE140901 / Common 695-gene background, primary processing / PR versus SD or PD / CD8A/CD8B	0.871170019911	0.981444705976	0.963293746154
+ici	Response score and comparator sensitivity analyses	GSE140901 / Common 695-gene background, primary processing / PR versus SD or PD / Equal-weight sum	0.721120984279	0.981444705976	0.920050910977
+ici	Response score and comparator sensitivity analyses	GSE140901 / Common 695-gene background, primary processing / PR versus SD or PD / Sum of programs after removing shared genes	0.136527088472	0.485591331745	0.366803784452
+ici	Response score and comparator sensitivity analyses	GSE140901 / Common 695-gene background, primary processing / PR versus SD or PD / Mean of standardized component scores	0.199352135279	0.52245263387	0.44953271028
+ici	Response score and comparator sensitivity analyses	GSE140901 / Common 695-gene background, primary processing / PR versus SD or PD / LAG3	5.94371303753e-05	0.0026449523017	0.002405
+ici	Response score and comparator sensitivity analyses	GSE140901 / Common 695-gene background, primary processing / PR versus SD or PD / PDCD1	0.414886029303	0.78813700919	0.681230292342
+ici	Response score and comparator sensitivity analyses	GSE140901 / Native background, primary processing / PR versus PD / Tpex-like	0.851814851815	0.981444705976	0.962563388348
+ici	Response score and comparator sensitivity analyses	GSE140901 / Native background, primary processing / PR versus PD / CXCL13-associated exhaustion	0.01998001998	0.183784450843	0.150859090909
+ici	Response score and comparator sensitivity analyses	GSE140901 / Native background, primary processing / PR versus PD / Tpex-like, shared genes removed	0.228438228438	0.564750064749	0.498962655602
+ici	Response score and comparator sensitivity analyses	GSE140901 / Native background, primary processing / PR versus PD / CXCL13-associated exhaustion, shared genes removed	0.107892107892	0.471683160472	0.362335216572
+ici	Response score and comparator sensitivity analyses	GSE140901 / Native background, primary processing / PR versus PD / TLS-related	0.662004662005	0.981444705976	0.874791874792
+ici	Response score and comparator sensitivity analyses	GSE140901 / Native background, primary processing / PR versus PD / TLS-related, shared genes removed	0.851814851815	0.981444705976	0.962563388348
+ici	Response score and comparator sensitivity analyses	GSE140901 / Native background, primary processing / PR versus PD / Tpex-like, CD8A and CD8B removed	1	1	1
+ici	Response score and comparator sensitivity analyses	GSE140901 / Native background, primary processing / PR versus PD / CXCL13	0.000666000666001	0.0148185148185	0.0128138528139
+ici	Response score and comparator sensitivity analyses	GSE140901 / Native background, primary processing / PR versus PD / CD8A/CD8B	0.851814851815	0.981444705976	0.962563388348
+ici	Response score and comparator sensitivity analyses	GSE140901 / Native background, primary processing / PR versus PD / Equal-weight sum	0.413586413586	0.78813700919	0.681230292342
+ici	Response score and comparator sensitivity analyses	GSE140901 / Native background, primary processing / PR versus PD / Sum of programs after removing shared genes	0.107892107892	0.471683160472	0.362335216572
+ici	Response score and comparator sensitivity analyses	GSE140901 / Native background, primary processing / PR versus PD / Mean of standardized component scores	0.0592740592741	0.363820087958	0.339414553701
+ici	Response score and comparator sensitivity analyses	GSE140901 / Native background, primary processing / PR versus PD / LAG3	0.001332001332	0.0148185148185	0.0188439011968
+ici	Response score and comparator sensitivity analyses	GSE140901 / Native background, primary processing / PR versus PD / PDCD1	0.851814851815	0.981444705976	0.962563388348
+ici	Response score and comparator sensitivity analyses	GSE140901 / Native background, primary processing / PR versus SD or PD / Tpex-like	0.820410710571	0.981444705976	0.962563388348
+ici	Response score and comparator sensitivity analyses	GSE140901 / Native background, primary processing / PR versus SD or PD / CXCL13-associated exhaustion	0.0272965021249	0.220853517192	0.193082610619
+ici	Response score and comparator sensitivity analyses	GSE140901 / Native background, primary processing / PR versus SD or PD / Tpex-like, shared genes removed	0.31044013195	0.665763174543	0.574314244107
+ici	Response score and comparator sensitivity analyses	GSE140901 / Native background, primary processing / PR versus SD or PD / CXCL13-associated exhaustion, shared genes removed	0.0895271776279	0.471683160472	0.362335216572
+ici	Response score and comparator sensitivity analyses	GSE140901 / Native background, primary processing / PR versus SD or PD / TLS-related	0.770260631817	0.981444705976	0.949988112574
+ici	Response score and comparator sensitivity analyses	GSE140901 / Native background, primary processing / PR versus SD or PD / TLS-related, shared genes removed	0.974100270439	1	1
+ici	Response score and comparator sensitivity analyses	GSE140901 / Native background, primary processing / PR versus SD or PD / Tpex-like, CD8A and CD8B removed	0.820410710571	0.981444705976	0.962563388348
+ici	Response score and comparator sensitivity analyses	GSE140901 / Native background, primary processing / PR versus SD or PD / CXCL13	0.000876697673036	0.0148185148185	0.0154607142857
+ici	Response score and comparator sensitivity analyses	GSE140901 / Native background, primary processing / PR versus SD or PD / CD8A/CD8B	0.8585024815	0.981444705976	0.962563388348
+ici	Response score and comparator sensitivity analyses	GSE140901 / Native background, primary processing / PR versus SD or PD / Equal-weight sum	0.626081012809	0.981444705976	0.831892174478
+ici	Response score and comparator sensitivity analyses	GSE140901 / Native background, primary processing / PR versus SD or PD / Sum of programs after removing shared genes	0.119245742816	0.471683160472	0.362335216572
+ici	Response score and comparator sensitivity analyses	GSE140901 / Native background, primary processing / PR versus SD or PD / Mean of standardized component scores	0.136527088472	0.485591331745	0.366803784452
+ici	Response score and comparator sensitivity analyses	GSE140901 / Native background, primary processing / PR versus SD or PD / LAG3	5.20074890784e-05	0.0026449523017	0.002405
+ici	Response score and comparator sensitivity analyses	GSE140901 / Native background, primary processing / PR versus SD or PD / PDCD1	0.453683616155	0.832532821398	0.681943185533
+ici	Response score and comparator sensitivity analyses	GSE140901 / Common background, log2 raw NanoString counts / PR versus PD / Tpex-like	0.851814851815	0.981444705976	0.962563388348
+ici	Response score and comparator sensitivity analyses	GSE140901 / Common background, log2 raw NanoString counts / PR versus PD / CXCL13-associated exhaustion	0.029304029304	0.226787705048	0.198524480214
+ici	Response score and comparator sensitivity analyses	GSE140901 / Common background, log2 raw NanoString counts / PR versus PD / Tpex-like, shared genes removed	0.228438228438	0.564750064749	0.498962655602
+ici	Response score and comparator sensitivity analyses	GSE140901 / Common background, log2 raw NanoString counts / PR versus PD / CXCL13-associated exhaustion, shared genes removed	0.181152181152	0.503829503829	0.440071712799
+ici	Response score and comparator sensitivity analyses	GSE140901 / Common background, log2 raw NanoString counts / PR versus PD / TLS-related	0.754578754579	0.981444705976	0.949988112574
+ici	Response score and comparator sensitivity analyses	GSE140901 / Common background, log2 raw NanoString counts / PR versus PD / TLS-related, shared genes removed	0.851814851815	0.981444705976	0.962563388348
+ici	Response score and comparator sensitivity analyses	GSE140901 / Common background, log2 raw NanoString counts / PR versus PD / Tpex-like, CD8A and CD8B removed	0.949716949717	1	1
+ici	Response score and comparator sensitivity analyses	GSE140901 / Common background, log2 raw NanoString counts / PR versus PD / CXCL13	0.000666000666001	0.0148185148185	0.0128138528139
+ici	Response score and comparator sensitivity analyses	GSE140901 / Common background, log2 raw NanoString counts / PR versus PD / CD8A/CD8B	0.851814851815	0.981444705976	0.962563388348
+ici	Response score and comparator sensitivity analyses	GSE140901 / Common background, log2 raw NanoString counts / PR versus PD / Equal-weight sum	0.413586413586	0.78813700919	0.681230292342
+ici	Response score and comparator sensitivity analyses	GSE140901 / Common background, log2 raw NanoString counts / PR versus PD / Sum of programs after removing shared genes	0.181152181152	0.503829503829	0.440071712799
+ici	Response score and comparator sensitivity analyses	GSE140901 / Common background, log2 raw NanoString counts / PR versus PD / Mean of standardized component scores	0.141858141858	0.485591331745	0.370835686053
+ici	Response score and comparator sensitivity analyses	GSE140901 / Common background, log2 raw NanoString counts / PR versus PD / LAG3	0.001332001332	0.0148185148185	0.0188439011968
+ici	Response score and comparator sensitivity analyses	GSE140901 / Common background, log2 raw NanoString counts / PR versus PD / PDCD1	0.851814851815	0.981444705976	0.962563388348
+ici	Response score and comparator sensitivity analyses	GSE140901 / Common background, log2 raw NanoString counts / PR versus SD or PD / Tpex-like	0.820410710571	0.981444705976	0.962563388348
+ici	Response score and comparator sensitivity analyses	GSE140901 / Common background, log2 raw NanoString counts / PR versus SD or PD / CXCL13-associated exhaustion	0.0330024666409	0.244768294253	0.217454608963
+ici	Response score and comparator sensitivity analyses	GSE140901 / Common background, log2 raw NanoString counts / PR versus SD or PD / Tpex-like, shared genes removed	0.31044013195	0.665763174543	0.574314244107
+ici	Response score and comparator sensitivity analyses	GSE140901 / Common background, log2 raw NanoString counts / PR versus SD or PD / CXCL13-associated exhaustion, shared genes removed	0.176513417932	0.503829503829	0.435399764232
+ici	Response score and comparator sensitivity analyses	GSE140901 / Common background, log2 raw NanoString counts / PR versus SD or PD / TLS-related	0.871170019911	0.981444705976	0.963293746154
+ici	Response score and comparator sensitivity analyses	GSE140901 / Common background, log2 raw NanoString counts / PR versus SD or PD / TLS-related, shared genes removed	0.974100270439	1	1
+ici	Response score and comparator sensitivity analyses	GSE140901 / Common background, log2 raw NanoString counts / PR versus SD or PD / Tpex-like, CD8A and CD8B removed	0.770260631817	0.981444705976	0.949988112574
+ici	Response score and comparator sensitivity analyses	GSE140901 / Common background, log2 raw NanoString counts / PR versus SD or PD / CXCL13	0.00128532794437	0.0148185148185	0.0188439011968
+ici	Response score and comparator sensitivity analyses	GSE140901 / Common background, log2 raw NanoString counts / PR versus SD or PD / CD8A/CD8B	0.871170019911	0.981444705976	0.963293746154
+ici	Response score and comparator sensitivity analyses	GSE140901 / Common background, log2 raw NanoString counts / PR versus SD or PD / Equal-weight sum	0.770260631817	0.981444705976	0.949988112574
+ici	Response score and comparator sensitivity analyses	GSE140901 / Common background, log2 raw NanoString counts / PR versus SD or PD / Sum of programs after removing shared genes	0.176513417932	0.503829503829	0.435399764232
+ici	Response score and comparator sensitivity analyses	GSE140901 / Common background, log2 raw NanoString counts / PR versus SD or PD / Mean of standardized component scores	0.199352135279	0.52245263387	0.44953271028
+ici	Response score and comparator sensitivity analyses	GSE140901 / Common background, log2 raw NanoString counts / PR versus SD or PD / LAG3	5.94371303753e-05	0.0026449523017	0.002405
+ici	Response score and comparator sensitivity analyses	GSE140901 / Common background, log2 raw NanoString counts / PR versus SD or PD / PDCD1	0.414886029303	0.78813700919	0.681230292342
+ici	Response score and comparator sensitivity analyses	GSE140901 / Native background, log2 raw NanoString counts / PR versus PD / Tpex-like	0.754578754579	0.981444705976	0.949988112574
+ici	Response score and comparator sensitivity analyses	GSE140901 / Native background, log2 raw NanoString counts / PR versus PD / CXCL13-associated exhaustion	0.042624042624	0.291810753349	0.273362193362
+ici	Response score and comparator sensitivity analyses	GSE140901 / Native background, log2 raw NanoString counts / PR versus PD / Tpex-like, shared genes removed	0.228438228438	0.564750064749	0.498962655602
+ici	Response score and comparator sensitivity analyses	GSE140901 / Native background, log2 raw NanoString counts / PR versus PD / CXCL13-associated exhaustion, shared genes removed	0.131868131868	0.485591331745	0.362335216572
+ici	Response score and comparator sensitivity analyses	GSE140901 / Native background, log2 raw NanoString counts / PR versus PD / TLS-related	0.754578754579	0.981444705976	0.949988112574
+ici	Response score and comparator sensitivity analyses	GSE140901 / Native background, log2 raw NanoString counts / PR versus PD / TLS-related, shared genes removed	0.949716949717	1	1
+ici	Response score and comparator sensitivity analyses	GSE140901 / Native background, log2 raw NanoString counts / PR versus PD / Tpex-like, CD8A and CD8B removed	1	1	1
+ici	Response score and comparator sensitivity analyses	GSE140901 / Native background, log2 raw NanoString counts / PR versus PD / CXCL13	0.000666000666001	0.0148185148185	0.0128138528139
+ici	Response score and comparator sensitivity analyses	GSE140901 / Native background, log2 raw NanoString counts / PR versus PD / CD8A/CD8B	0.851814851815	0.981444705976	0.962563388348
+ici	Response score and comparator sensitivity analyses	GSE140901 / Native background, log2 raw NanoString counts / PR versus PD / Equal-weight sum	0.413586413586	0.78813700919	0.681230292342
+ici	Response score and comparator sensitivity analyses	GSE140901 / Native background, log2 raw NanoString counts / PR versus PD / Sum of programs after removing shared genes	0.181152181152	0.503829503829	0.440071712799
+ici	Response score and comparator sensitivity analyses	GSE140901 / Native background, log2 raw NanoString counts / PR versus PD / Mean of standardized component scores	0.0812520812521	0.451964701965	0.362335216572
+ici	Response score and comparator sensitivity analyses	GSE140901 / Native background, log2 raw NanoString counts / PR versus PD / LAG3	0.001332001332	0.0148185148185	0.0188439011968
+ici	Response score and comparator sensitivity analyses	GSE140901 / Native background, log2 raw NanoString counts / PR versus PD / PDCD1	0.851814851815	0.981444705976	0.962563388348
+ici	Response score and comparator sensitivity analyses	GSE140901 / Native background, log2 raw NanoString counts / PR versus SD or PD / Tpex-like	0.770260631817	0.981444705976	0.949988112574
+ici	Response score and comparator sensitivity analyses	GSE140901 / Native background, log2 raw NanoString counts / PR versus SD or PD / CXCL13-associated exhaustion	0.0395702695474	0.281740319177	0.257206752058
+ici	Response score and comparator sensitivity analyses	GSE140901 / Native background, log2 raw NanoString counts / PR versus SD or PD / Tpex-like, shared genes removed	0.31044013195	0.665763174543	0.574314244107
+ici	Response score and comparator sensitivity analyses	GSE140901 / Native background, log2 raw NanoString counts / PR versus SD or PD / CXCL13-associated exhaustion, shared genes removed	0.11611786383	0.471683160472	0.362335216572
+ici	Response score and comparator sensitivity analyses	GSE140901 / Native background, log2 raw NanoString counts / PR versus SD or PD / TLS-related	0.820410710571	0.981444705976	0.962563388348
+ici	Response score and comparator sensitivity analyses	GSE140901 / Native background, log2 raw NanoString counts / PR versus SD or PD / TLS-related, shared genes removed	1	1	1
+ici	Response score and comparator sensitivity analyses	GSE140901 / Native background, log2 raw NanoString counts / PR versus SD or PD / Tpex-like, CD8A and CD8B removed	0.820410710571	0.981444705976	0.962563388348
+ici	Response score and comparator sensitivity analyses	GSE140901 / Native background, log2 raw NanoString counts / PR versus SD or PD / CXCL13	0.00127046866177	0.0148185148185	0.0188439011968
+ici	Response score and comparator sensitivity analyses	GSE140901 / Native background, log2 raw NanoString counts / PR versus SD or PD / CD8A/CD8B	0.8585024815	0.981444705976	0.962563388348
+ici	Response score and comparator sensitivity analyses	GSE140901 / Native background, log2 raw NanoString counts / PR versus SD or PD / Equal-weight sum	0.580522452376	0.965728939467	0.792628045326
+ici	Response score and comparator sensitivity analyses	GSE140901 / Native background, log2 raw NanoString counts / PR versus SD or PD / Sum of programs after removing shared genes	0.155636125888	0.499489795919	0.400326077819
+ici	Response score and comparator sensitivity analyses	GSE140901 / Native background, log2 raw NanoString counts / PR versus SD or PD / Mean of standardized component scores	0.176513417932	0.503829503829	0.435399764232
+ici	Response score and comparator sensitivity analyses	GSE140901 / Native background, log2 raw NanoString counts / PR versus SD or PD / LAG3	5.20074890784e-05	0.0026449523017	0.002405
+ici	Response score and comparator sensitivity analyses	GSE140901 / Native background, log2 raw NanoString counts / PR versus SD or PD / PDCD1	0.453683616155	0.832532821398	0.681943185533
+ici	Two common-background scores in four response cohorts	GSE215011 / Common 695-gene background, primary processing / Published responder versus nonresponder groups / Tpex-like	0.547619047619	0.87619047619	0.754741438122
+ici	Two common-background scores in four response cohorts	GSE215011 / Common 695-gene background, primary processing / Published responder versus nonresponder groups / CXCL13-associated exhaustion	0.420634920635	0.84126984127	0.681230292342
+ici	Response score and comparator sensitivity analyses	GSE215011 / Common 695-gene background, primary processing / Published responder versus nonresponder groups / Tpex-like, shared genes removed	0.547619047619	0.919586702605	0.754741438122
+ici	Response score and comparator sensitivity analyses	GSE215011 / Common 695-gene background, primary processing / Published responder versus nonresponder groups / CXCL13-associated exhaustion, shared genes removed	0.690476190476	0.981444705976	0.895478723404
+ici	Response score and comparator sensitivity analyses	GSE215011 / Common 695-gene background, primary processing / Published responder versus nonresponder groups / TLS-related	0.690476190476	0.981444705976	0.895478723404
+ici	Response score and comparator sensitivity analyses	GSE215011 / Common 695-gene background, primary processing / Published responder versus nonresponder groups / TLS-related, shared genes removed	1	1	1
+ici	Response score and comparator sensitivity analyses	GSE215011 / Common 695-gene background, primary processing / Published responder versus nonresponder groups / Tpex-like, CD8A and CD8B removed	0.690476190476	0.981444705976	0.895478723404
+ici	Response score and comparator sensitivity analyses	GSE215011 / Common 695-gene background, primary processing / Published responder versus nonresponder groups / CXCL13	0.547619047619	0.919586702605	0.754741438122
+ici	Response score and comparator sensitivity analyses	GSE215011 / Common 695-gene background, primary processing / Published responder versus nonresponder groups / CD8A/CD8B	0.150793650794	0.499489795919	0.392063492064
+ici	Response score and comparator sensitivity analyses	GSE215011 / Common 695-gene background, primary processing / Published responder versus nonresponder groups / Equal-weight sum	0.547619047619	0.919586702605	0.754741438122
+ici	Response score and comparator sensitivity analyses	GSE215011 / Common 695-gene background, primary processing / Published responder versus nonresponder groups / Sum of programs after removing shared genes	0.690476190476	0.981444705976	0.895478723404
+ici	Response score and comparator sensitivity analyses	GSE215011 / Common 695-gene background, primary processing / Published responder versus nonresponder groups / Mean of standardized component scores	0.420634920635	0.78813700919	0.681230292342
+ici	Response score and comparator sensitivity analyses	GSE215011 / Common 695-gene background, primary processing / Published responder versus nonresponder groups / RNASE1	NA	NA	NA
+ici	Response score and comparator sensitivity analyses	GSE215011 / Native background, primary processing / Published responder versus nonresponder groups / Tpex-like	0.420634920635	0.78813700919	0.681230292342
+ici	Response score and comparator sensitivity analyses	GSE215011 / Native background, primary processing / Published responder versus nonresponder groups / CXCL13-associated exhaustion	0.309523809524	0.665763174543	0.574314244107
+ici	Response score and comparator sensitivity analyses	GSE215011 / Native background, primary processing / Published responder versus nonresponder groups / Tpex-like, shared genes removed	0.547619047619	0.919586702605	0.754741438122
+ici	Response score and comparator sensitivity analyses	GSE215011 / Native background, primary processing / Published responder versus nonresponder groups / CXCL13-associated exhaustion, shared genes removed	0.420634920635	0.78813700919	0.681230292342
+ici	Response score and comparator sensitivity analyses	GSE215011 / Native background, primary processing / Published responder versus nonresponder groups / TLS-related	1	1	1
+ici	Response score and comparator sensitivity analyses	GSE215011 / Native background, primary processing / Published responder versus nonresponder groups / TLS-related, shared genes removed	1	1	1
+ici	Response score and comparator sensitivity analyses	GSE215011 / Native background, primary processing / Published responder versus nonresponder groups / Tpex-like, CD8A and CD8B removed	0.84126984127	0.981444705976	0.962563388348
+ici	Response score and comparator sensitivity analyses	GSE215011 / Native background, primary processing / Published responder versus nonresponder groups / CXCL13	0.420634920635	0.78813700919	0.681230292342
+ici	Response score and comparator sensitivity analyses	GSE215011 / Native background, primary processing / Published responder versus nonresponder groups / CD8A/CD8B	0.0952380952381	0.471683160472	0.362335216572
+ici	Response score and comparator sensitivity analyses	GSE215011 / Native background, primary processing / Published responder versus nonresponder groups / Equal-weight sum	0.420634920635	0.78813700919	0.681230292342
+ici	Response score and comparator sensitivity analyses	GSE215011 / Native background, primary processing / Published responder versus nonresponder groups / Sum of programs after removing shared genes	0.547619047619	0.919586702605	0.754741438122
+ici	Response score and comparator sensitivity analyses	GSE215011 / Native background, primary processing / Published responder versus nonresponder groups / Mean of standardized component scores	0.547619047619	0.919586702605	0.754741438122
+ici	Response score and comparator sensitivity analyses	GSE215011 / Native background, primary processing / Published responder versus nonresponder groups / RNASE1	0.00793650793651	0.0830999066293	0.0899664637146
+ici	Two common-background scores in four response cohorts	GSE279750 / Common 695-gene background, primary processing / Published responder versus nonresponder groups / Tpex-like	0.761904761905	1	0.949988112574
+ici	Two common-background scores in four response cohorts	GSE279750 / Common 695-gene background, primary processing / Published responder versus nonresponder groups / CXCL13-associated exhaustion	1	1	1
+ici	Response score and comparator sensitivity analyses	GSE279750 / Common 695-gene background, primary processing / Published responder versus nonresponder groups / Tpex-like, shared genes removed	1	1	1
+ici	Response score and comparator sensitivity analyses	GSE279750 / Common 695-gene background, primary processing / Published responder versus nonresponder groups / CXCL13-associated exhaustion, shared genes removed	0.814285714286	0.981444705976	0.962563388348
+ici	Response score and comparator sensitivity analyses	GSE279750 / Common 695-gene background, primary processing / Published responder versus nonresponder groups / TLS-related	0.257142857143	0.610285714286	0.508994708995
+ici	Response score and comparator sensitivity analyses	GSE279750 / Common 695-gene background, primary processing / Published responder versus nonresponder groups / TLS-related, shared genes removed	0.257142857143	0.610285714286	0.508994708995
+ici	Response score and comparator sensitivity analyses	GSE279750 / Common 695-gene background, primary processing / Published responder versus nonresponder groups / Tpex-like, CD8A and CD8B removed	1	1	1
+ici	Response score and comparator sensitivity analyses	GSE279750 / Common 695-gene background, primary processing / Published responder versus nonresponder groups / CXCL13	1	1	1
+ici	Response score and comparator sensitivity analyses	GSE279750 / Common 695-gene background, primary processing / Published responder versus nonresponder groups / CD8A/CD8B	0.761904761905	0.981444705976	0.949988112574
+ici	Response score and comparator sensitivity analyses	GSE279750 / Common 695-gene background, primary processing / Published responder versus nonresponder groups / Equal-weight sum	1	1	1
+ici	Response score and comparator sensitivity analyses	GSE279750 / Common 695-gene background, primary processing / Published responder versus nonresponder groups / Sum of programs after removing shared genes	0.47619047619	0.86430242366	0.713543984571
+ici	Response score and comparator sensitivity analyses	GSE279750 / Common 695-gene background, primary processing / Published responder versus nonresponder groups / Mean of standardized component scores	0.914285714286	1	1
+ici	Response score and comparator sensitivity analyses	GSE279750 / Common 695-gene background, primary processing / Published responder versus nonresponder groups / ACE2	NA	NA	NA
+ici	Response score and comparator sensitivity analyses	GSE279750 / Native background, primary processing / Published responder versus nonresponder groups / Tpex-like	0.609523809524	0.977434577435	0.821235160731
+ici	Response score and comparator sensitivity analyses	GSE279750 / Native background, primary processing / Published responder versus nonresponder groups / CXCL13-associated exhaustion	0.609523809524	0.977434577435	0.821235160731
+ici	Response score and comparator sensitivity analyses	GSE279750 / Native background, primary processing / Published responder versus nonresponder groups / Tpex-like, shared genes removed	0.761904761905	0.981444705976	0.949988112574
+ici	Response score and comparator sensitivity analyses	GSE279750 / Native background, primary processing / Published responder versus nonresponder groups / CXCL13-associated exhaustion, shared genes removed	0.609523809524	0.977434577435	0.821235160731
+ici	Response score and comparator sensitivity analyses	GSE279750 / Native background, primary processing / Published responder versus nonresponder groups / TLS-related	0.114285714286	0.471683160472	0.362335216572
+ici	Response score and comparator sensitivity analyses	GSE279750 / Native background, primary processing / Published responder versus nonresponder groups / TLS-related, shared genes removed	0.114285714286	0.471683160472	0.362335216572
+ici	Response score and comparator sensitivity analyses	GSE279750 / Native background, primary processing / Published responder versus nonresponder groups / Tpex-like, CD8A and CD8B removed	0.761904761905	0.981444705976	0.949988112574
+ici	Response score and comparator sensitivity analyses	GSE279750 / Native background, primary processing / Published responder versus nonresponder groups / CXCL13	0.914285714286	1	1
+ici	Response score and comparator sensitivity analyses	GSE279750 / Native background, primary processing / Published responder versus nonresponder groups / CD8A/CD8B	0.114285714286	0.471683160472	0.362335216572
+ici	Response score and comparator sensitivity analyses	GSE279750 / Native background, primary processing / Published responder versus nonresponder groups / Equal-weight sum	0.114285714286	0.471683160472	0.362335216572
+ici	Response score and comparator sensitivity analyses	GSE279750 / Native background, primary processing / Published responder versus nonresponder groups / Sum of programs after removing shared genes	0.0666666666667	0.382795698925	0.362335216572
+ici	Response score and comparator sensitivity analyses	GSE279750 / Native background, primary processing / Published responder versus nonresponder groups / Mean of standardized component scores	0.0666666666667	0.382795698925	0.362335216572
+ici	Response score and comparator sensitivity analyses	GSE279750 / Native background, primary processing / Published responder versus nonresponder groups / ACE2	0.157142857143	0.499489795919	0.402051671733
+ici	Two common-background scores in four response cohorts	GSE202069 / Common 695-gene background, primary processing / Published responder versus nonresponder groups / Tpex-like	0.0927190456602	0.370108323051	0.362335216572
+ici	Two common-background scores in four response cohorts	GSE202069 / Common 695-gene background, primary processing / Published responder versus nonresponder groups / CXCL13-associated exhaustion	0.138790621144	0.370108323051	0.366803784452
+ici	Response score and comparator sensitivity analyses	GSE202069 / Common 695-gene background, primary processing / Published responder versus nonresponder groups / Tpex-like, shared genes removed	0.020649938297	0.183784450843	0.150859090909
+ici	Response score and comparator sensitivity analyses	GSE202069 / Common 695-gene background, primary processing / Published responder versus nonresponder groups / CXCL13-associated exhaustion, shared genes removed	0.814808720691	0.981444705976	0.962563388348
+ici	Response score and comparator sensitivity analyses	GSE202069 / Common 695-gene background, primary processing / Published responder versus nonresponder groups / TLS-related	0.276593994241	0.631201679165	0.525856566126
+ici	Response score and comparator sensitivity analyses	GSE202069 / Common 695-gene background, primary processing / Published responder versus nonresponder groups / TLS-related, shared genes removed	0.276593994241	0.631201679165	0.525856566126
+ici	Response score and comparator sensitivity analyses	GSE202069 / Common 695-gene background, primary processing / Published responder versus nonresponder groups / Tpex-like, CD8A and CD8B removed	0.167174002468	0.503829503829	0.4188057041
+ici	Response score and comparator sensitivity analyses	GSE202069 / Common 695-gene background, primary processing / Published responder versus nonresponder groups / CXCL13	0.384121760592	0.78813700919	0.65986631016
+ici	Response score and comparator sensitivity analyses	GSE202069 / Common 695-gene background, primary processing / Published responder versus nonresponder groups / CD8A/CD8B	0.199588646647	0.52245263387	0.44953271028
+ici	Response score and comparator sensitivity analyses	GSE202069 / Common 695-gene background, primary processing / Published responder versus nonresponder groups / Equal-weight sum	0.480707527766	0.86430242366	0.713649851632
+ici	Response score and comparator sensitivity analyses	GSE202069 / Common 695-gene background, primary processing / Published responder versus nonresponder groups / Sum of programs after removing shared genes	0.0464006581654	0.305900635313	0.293667323389
+ici	Response score and comparator sensitivity analyses	GSE202069 / Common 695-gene background, primary processing / Published responder versus nonresponder groups / Mean of standardized component scores	0.5414232826	0.919586702605	0.754741438122
+ici	Response score and comparator sensitivity analyses	GSE202069 / Native background, primary processing / Published responder versus nonresponder groups / Tpex-like	0.0592348827643	0.363820087958	0.339414553701
+ici	Response score and comparator sensitivity analyses	GSE202069 / Native background, primary processing / Published responder versus nonresponder groups / CXCL13-associated exhaustion	0.167174002468	0.503829503829	0.4188057041
+ici	Response score and comparator sensitivity analyses	GSE202069 / Native background, primary processing / Published responder versus nonresponder groups / Tpex-like, shared genes removed	0.020649938297	0.183784450843	0.150859090909
+ici	Response score and comparator sensitivity analyses	GSE202069 / Native background, primary processing / Published responder versus nonresponder groups / CXCL13-associated exhaustion, shared genes removed	0.199588646647	0.52245263387	0.44953271028
+ici	Response score and comparator sensitivity analyses	GSE202069 / Native background, primary processing / Published responder versus nonresponder groups / TLS-related	0.276593994241	0.631201679165	0.525856566126
+ici	Response score and comparator sensitivity analyses	GSE202069 / Native background, primary processing / Published responder versus nonresponder groups / TLS-related, shared genes removed	0.235870012341	0.575135098585	0.498962655602
+ici	Response score and comparator sensitivity analyses	GSE202069 / Native background, primary processing / Published responder versus nonresponder groups / Tpex-like, CD8A and CD8B removed	0.138790621144	0.485591331745	0.366803784452
+ici	Response score and comparator sensitivity analyses	GSE202069 / Native background, primary processing / Published responder versus nonresponder groups / CXCL13	0.118181818182	0.471683160472	0.362335216572
+ici	Response score and comparator sensitivity analyses	GSE202069 / Native background, primary processing / Published responder versus nonresponder groups / CD8A/CD8B	0.138790621144	0.485591331745	0.366803784452
+ici	Response score and comparator sensitivity analyses	GSE202069 / Native background, primary processing / Published responder versus nonresponder groups / Equal-weight sum	0.605841217606	0.977434577435	0.821235160731
+ici	Response score and comparator sensitivity analyses	GSE202069 / Native background, primary processing / Published responder versus nonresponder groups / Sum of programs after removing shared genes	0.96256684492	1	1
+ici	Response score and comparator sensitivity analyses	GSE202069 / Native background, primary processing / Published responder versus nonresponder groups / Mean of standardized component scores	0.888358700123	0.994514771207	0.980047098071

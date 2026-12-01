@@ -1,0 +1,36 @@
+cohort	variable	group	time_days	n_at_risk	check_risk
+"main_classic_HCC"	"tpex_group"	"Low"	0	178	178
+"main_classic_HCC"	"tpex_group"	"Low"	1000	47	47
+"main_classic_HCC"	"tpex_group"	"Low"	2000	11	11
+"main_classic_HCC"	"tpex_group"	"Low"	3000	3	3
+"main_classic_HCC"	"tpex_group"	"Low"	4000	0	0
+"main_classic_HCC"	"tpex_group"	"High"	0	177	177
+"main_classic_HCC"	"tpex_group"	"High"	1000	54	54
+"main_classic_HCC"	"tpex_group"	"High"	2000	22	22
+"main_classic_HCC"	"tpex_group"	"High"	3000	3	3
+"main_classic_HCC"	"tpex_group"	"High"	4000	0	0
+"main_classic_HCC"	"cxcl13_group"	"Low"	0	178	178
+"main_classic_HCC"	"cxcl13_group"	"Low"	1000	46	46
+"main_classic_HCC"	"cxcl13_group"	"Low"	2000	13	13
+"main_classic_HCC"	"cxcl13_group"	"Low"	3000	3	3
+"main_classic_HCC"	"cxcl13_group"	"Low"	4000	0	0
+"main_classic_HCC"	"cxcl13_group"	"High"	0	177	177
+"main_classic_HCC"	"cxcl13_group"	"High"	1000	55	55
+"main_classic_HCC"	"cxcl13_group"	"High"	2000	20	20
+"main_classic_HCC"	"cxcl13_group"	"High"	3000	3	3
+"main_classic_HCC"	"cxcl13_group"	"High"	4000	0	0
+"main_classic_HCC"	"combined_three_group"	"Both Low"	0	72	72
+"main_classic_HCC"	"combined_three_group"	"Both Low"	1000	16	16
+"main_classic_HCC"	"combined_three_group"	"Both Low"	2000	3	3
+"main_classic_HCC"	"combined_three_group"	"Both Low"	3000	0	0
+"main_classic_HCC"	"combined_three_group"	"Both Low"	4000	0	0
+"main_classic_HCC"	"combined_three_group"	"Mixed"	0	212	212
+"main_classic_HCC"	"combined_three_group"	"Mixed"	1000	61	61
+"main_classic_HCC"	"combined_three_group"	"Mixed"	2000	18	18
+"main_classic_HCC"	"combined_three_group"	"Mixed"	3000	6	6
+"main_classic_HCC"	"combined_three_group"	"Mixed"	4000	0	0
+"main_classic_HCC"	"combined_three_group"	"Both High"	0	71	71
+"main_classic_HCC"	"combined_three_group"	"Both High"	1000	24	24
+"main_classic_HCC"	"combined_three_group"	"Both High"	2000	12	12
+"main_classic_HCC"	"combined_three_group"	"Both High"	3000	0	0
+"main_classic_HCC"	"combined_three_group"	"Both High"	4000	0	0

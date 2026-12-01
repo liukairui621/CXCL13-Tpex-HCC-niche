@@ -1,0 +1,36 @@
+Cohort	Variable	Response group	Time in days	Patients at risk
+main classic HCC	tpex group	Low	0	178
+main classic HCC	tpex group	Low	1000	47
+main classic HCC	tpex group	Low	2000	11
+main classic HCC	tpex group	Low	3000	3
+main classic HCC	tpex group	Low	4000	0
+main classic HCC	tpex group	High	0	177
+main classic HCC	tpex group	High	1000	54
+main classic HCC	tpex group	High	2000	22
+main classic HCC	tpex group	High	3000	3
+main classic HCC	tpex group	High	4000	0
+main classic HCC	cxcl13 group	Low	0	178
+main classic HCC	cxcl13 group	Low	1000	46
+main classic HCC	cxcl13 group	Low	2000	13
+main classic HCC	cxcl13 group	Low	3000	3
+main classic HCC	cxcl13 group	Low	4000	0
+main classic HCC	cxcl13 group	High	0	177
+main classic HCC	cxcl13 group	High	1000	55
+main classic HCC	cxcl13 group	High	2000	20
+main classic HCC	cxcl13 group	High	3000	3
+main classic HCC	cxcl13 group	High	4000	0
+main classic HCC	combined three group	Both Low	0	72
+main classic HCC	combined three group	Both Low	1000	16
+main classic HCC	combined three group	Both Low	2000	3
+main classic HCC	combined three group	Both Low	3000	0
+main classic HCC	combined three group	Both Low	4000	0
+main classic HCC	combined three group	Mixed	0	212
+main classic HCC	combined three group	Mixed	1000	61
+main classic HCC	combined three group	Mixed	2000	18
+main classic HCC	combined three group	Mixed	3000	6
+main classic HCC	combined three group	Mixed	4000	0
+main classic HCC	combined three group	Both High	0	71
+main classic HCC	combined three group	Both High	1000	24
+main classic HCC	combined three group	Both High	2000	12
+main classic HCC	combined three group	Both High	3000	0
+main classic HCC	combined three group	Both High	4000	0

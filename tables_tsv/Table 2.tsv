@@ -1,0 +1,7 @@
+Score	Positive genes	Negative genes
+Tpex-like	TCF7 SLAMF6 IL7R CCR7 SELL CD8A CD8B	GZMB PRF1 HAVCR2 TIGIT
+CXCL13-associated exhaustion	CXCL13 CXCR3 LAG3 PDCD1 TOX TIGIT HAVCR2	None, unidirectional score
+TLS-related	CCL19 CCL21 CXCL13 LTB TNFSF13B CR2 SELL CD19 MS4A1	None, unidirectional score
+SPP1/TAM-related	SPP1 CD163 TREM2 LGALS3 FN1 VEGFA	None, unidirectional score
+Tpex-like, CD8A and CD8B removed	TCF7 SLAMF6 IL7R CCR7 SELL	GZMB PRF1 HAVCR2 TIGIT
+CD8A/CD8B	CD8A CD8B	None, unidirectional score

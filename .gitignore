@@ -1,9 +1,7 @@
 data/**
 !data/README.md
-results/figures/**
 *.rds
 *.RData
 *.Rhistory
 __pycache__/
 .DS_Store
-submission_figures/*.pdf

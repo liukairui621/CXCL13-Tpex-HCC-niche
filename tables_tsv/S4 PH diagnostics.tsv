@@ -1,0 +1,133 @@
+Analysis population	Model	Model term	Chisq	Degrees of freedom	Nominal P
+Complete cases for age, sex and stage	Age, sex and pathological stage	age per 10y	0.0667005725732422	1	0.796202751179921
+Complete cases for age, sex and stage	Age, sex and pathological stage	sex	2.70556073552204	1	0.0999989164261019
+Complete cases for age, sex and stage	Age, sex and pathological stage	stage	2.53459207784514	3	0.469071944820427
+Complete cases for age, sex and stage	Age, sex and pathological stage	GLOBAL	5.55195732751855	5	0.352282202866364
+Complete cases for age, sex and stage	Clinical variables plus CD8A/CD8B	age per 10y	0.0211705794387614	1	0.884315221985704
+Complete cases for age, sex and stage	Clinical variables plus CD8A/CD8B	sex	2.45570832124099	1	0.117098335294941
+Complete cases for age, sex and stage	Clinical variables plus CD8A/CD8B	stage	3.27628208859117	3	0.350957402014995
+Complete cases for age, sex and stage	Clinical variables plus CD8A/CD8B	CD8A/CD8B per SD	0.186326837265676	1	0.665991505876881
+Complete cases for age, sex and stage	Clinical variables plus CD8A/CD8B	GLOBAL	6.24538005024839	6	0.396271438256188
+Complete cases for age, sex and stage	Clinical variables plus Tpex-like	age per 10y	0.0529219434782148	1	0.818054705638455
+Complete cases for age, sex and stage	Clinical variables plus Tpex-like	sex	2.79190471391771	1	0.0947415554440532
+Complete cases for age, sex and stage	Clinical variables plus Tpex-like	stage	2.63332556389245	3	0.451677075895604
+Complete cases for age, sex and stage	Clinical variables plus Tpex-like	Tpex-like per SD	0.449889275155053	1	0.502387540509906
+Complete cases for age, sex and stage	Clinical variables plus Tpex-like	GLOBAL	6.50423493653426	6	0.369133237691134
+Complete cases for age, sex and stage	Clinical variables, CD8A/CD8B and CD8-depleted Tpex-like	age per 10y	0.00728096685364768	1	0.932000169485399
+Complete cases for age, sex and stage	Clinical variables, CD8A/CD8B and CD8-depleted Tpex-like	sex	2.43622201507133	1	0.118561468443394
+Complete cases for age, sex and stage	Clinical variables, CD8A/CD8B and CD8-depleted Tpex-like	stage	3.3460588592108	3	0.341283384224665
+Complete cases for age, sex and stage	Clinical variables, CD8A/CD8B and CD8-depleted Tpex-like	CD8A/CD8B per SD	0.135896091903386	1	0.712395427073669
+Complete cases for age, sex and stage	Clinical variables, CD8A/CD8B and CD8-depleted Tpex-like	Tpex-like, CD8A and CD8B removed per SD	0.337961373198194	1	0.56100832620211
+Complete cases for age, sex and stage	Clinical variables, CD8A/CD8B and CD8-depleted Tpex-like	GLOBAL	7.89483497087044	7	0.341958614090398
+Complete cases for age, sex and stage	Clinical variables plus leukocyte transcript proxy	age per 10y	0.0498891096204298	1	0.823256343674999
+Complete cases for age, sex and stage	Clinical variables plus leukocyte transcript proxy	sex	2.59408244026914	1	0.107263543090501
+Complete cases for age, sex and stage	Clinical variables plus leukocyte transcript proxy	stage	2.54377845896902	3	0.46743126186374
+Complete cases for age, sex and stage	Clinical variables plus leukocyte transcript proxy	Leukocyte transcript proxy per SD	0.295180094869033	1	0.58691996680655
+Complete cases for age, sex and stage	Clinical variables plus leukocyte transcript proxy	GLOBAL	5.84086851962255	6	0.44125030734751
+Complete cases for age, sex and stage	Clinical variables, leukocyte proxy and CD8-depleted Tpex-like	age per 10y	0.0457494309947225	1	0.830631929150284
+Complete cases for age, sex and stage	Clinical variables, leukocyte proxy and CD8-depleted Tpex-like	sex	2.60232868525657	1	0.106706822791742
+Complete cases for age, sex and stage	Clinical variables, leukocyte proxy and CD8-depleted Tpex-like	stage	2.53975277279354	3	0.468149685059365
+Complete cases for age, sex and stage	Clinical variables, leukocyte proxy and CD8-depleted Tpex-like	Leukocyte transcript proxy per SD	0.287994006852285	1	0.591508894738066
+Complete cases for age, sex and stage	Clinical variables, leukocyte proxy and CD8-depleted Tpex-like	Tpex-like, CD8A and CD8B removed per SD	0.480649722153803	1	0.4881281665062
+Complete cases for age, sex and stage	Clinical variables, leukocyte proxy and CD8-depleted Tpex-like	GLOBAL	7.82124533326991	7	0.348620061672517
+Complete cases for age, sex and stage	Clinical variables plus Tpex-like natural spline	age per 10y	0.0363715698065965	1	0.848750203655086
+Complete cases for age, sex and stage	Clinical variables plus Tpex-like natural spline	sex	2.06760698779086	1	0.150457438932793
+Complete cases for age, sex and stage	Clinical variables plus Tpex-like natural spline	stage	2.20410975151307	3	0.531139332039617
+Complete cases for age, sex and stage	Clinical variables plus Tpex-like natural spline	ns(tpex z, df = 3)	1.2763705490098	3	0.734751623891316
+Complete cases for age, sex and stage	Clinical variables plus Tpex-like natural spline	GLOBAL	6.71815376004985	8	0.567324468543158
+Complete cases for age, sex and stage	Unadjusted Tpex-like	Tpex-like per SD	0.190152396173121	1	0.662789809780673
+Complete cases for age, sex and stage	Unadjusted Tpex-like	GLOBAL	0.190152396173121	1	0.662789809780673
+Complete cases for age, sex and stage	Unadjusted CXCL13-associated exhaustion	CXCL13-associated exhaustion per SD	1.10807540133899	1	0.292500696491806
+Complete cases for age, sex and stage	Unadjusted CXCL13-associated exhaustion	GLOBAL	1.10807540133899	1	0.292500696491806
+Complete cases for age, sex and stage	Unadjusted CD8A/CD8B	CD8A/CD8B per SD	0.57335795036841	1	0.448927633296791
+Complete cases for age, sex and stage	Unadjusted CD8A/CD8B	GLOBAL	0.57335795036841	1	0.448927633296791
+Complete cases for age, sex and stage	Unadjusted Tpex-like, CD8A and CD8B removed	Tpex-like, CD8A and CD8B removed per SD	0.119756887423959	1	0.729298314407176
+Complete cases for age, sex and stage	Unadjusted Tpex-like, CD8A and CD8B removed	GLOBAL	0.119756887423959	1	0.729298314407176
+Complete cases for age, sex and stage	Unadjusted Leukocyte transcript proxy	Leukocyte transcript proxy per SD	0.224677897895469	1	0.635498479596962
+Complete cases for age, sex and stage	Unadjusted Leukocyte transcript proxy	GLOBAL	0.224677897895469	1	0.635498479596962
+Complete cases for age, sex and stage	Unadjusted Equal-weight sum	Mean of standardized component scores	1.44088548079534	1	0.229996104154807
+Complete cases for age, sex and stage	Unadjusted Equal-weight sum	GLOBAL	1.44088548079534	1	0.229996104154807
+Complete cases including grade	Age, sex and pathological stage	age per 10y	0.0293890304301752	1	0.863883865971832
+Complete cases including grade	Age, sex and pathological stage	sex	2.06550118454453	1	0.150665388491975
+Complete cases including grade	Age, sex and pathological stage	stage	2.85727118268835	3	0.414158628323769
+Complete cases including grade	Age, sex and pathological stage	grade	0.965836360797038	3	0.80951773944888
+Complete cases including grade	Age, sex and pathological stage	GLOBAL	6.10243593236014	8	0.635758581044608
+Complete cases including grade	Clinical variables plus CD8A/CD8B	age per 10y	0.00429390283660167	1	0.94775371034417
+Complete cases including grade	Clinical variables plus CD8A/CD8B	sex	1.82721792269848	1	0.1764565043159
+Complete cases including grade	Clinical variables plus CD8A/CD8B	stage	3.66917331674546	3	0.299474579025271
+Complete cases including grade	Clinical variables plus CD8A/CD8B	grade	0.825339265586809	3	0.843397106028382
+Complete cases including grade	Clinical variables plus CD8A/CD8B	CD8A/CD8B per SD	0.119246790853827	1	0.729852845558535
+Complete cases including grade	Clinical variables plus CD8A/CD8B	GLOBAL	6.67579140427772	9	0.670832736636072
+Complete cases including grade	Clinical variables plus Tpex-like	age per 10y	0.0193815963770651	1	0.889278041575629
+Complete cases including grade	Clinical variables plus Tpex-like	sex	2.11737382885326	1	0.145636079879279
+Complete cases including grade	Clinical variables plus Tpex-like	stage	2.9519392845211	3	0.399094704896171
+Complete cases including grade	Clinical variables plus Tpex-like	grade	1.09423329768074	3	0.778466367831212
+Complete cases including grade	Clinical variables plus Tpex-like	Tpex-like per SD	0.498434407841211	1	0.48018883867797
+Complete cases including grade	Clinical variables plus Tpex-like	GLOBAL	6.77077730675786	9	0.660970852881385
+Complete cases including grade	Clinical variables, CD8A/CD8B and CD8-depleted Tpex-like	age per 10y	1.56759661426672e-05	1	0.996840953015418
+Complete cases including grade	Clinical variables, CD8A/CD8B and CD8-depleted Tpex-like	sex	1.7891624076754	1	0.181028248518814
+Complete cases including grade	Clinical variables, CD8A/CD8B and CD8-depleted Tpex-like	stage	3.72083244663102	3	0.293229908692436
+Complete cases including grade	Clinical variables, CD8A/CD8B and CD8-depleted Tpex-like	grade	0.963694133194956	3	0.810035931021662
+Complete cases including grade	Clinical variables, CD8A/CD8B and CD8-depleted Tpex-like	CD8A/CD8B per SD	0.0847255928525156	1	0.770992728349004
+Complete cases including grade	Clinical variables, CD8A/CD8B and CD8-depleted Tpex-like	Tpex-like, CD8A and CD8B removed per SD	0.403918255544922	1	0.525072612746676
+Complete cases including grade	Clinical variables, CD8A/CD8B and CD8-depleted Tpex-like	GLOBAL	7.9538125977549	10	0.633348577463765
+Complete cases including grade	Clinical variables plus leukocyte transcript proxy	age per 10y	0.0194824057247433	1	0.888992326686866
+Complete cases including grade	Clinical variables plus leukocyte transcript proxy	sex	1.96198642087218	1	0.161301033581239
+Complete cases including grade	Clinical variables plus leukocyte transcript proxy	stage	2.87650942050059	3	0.411059469195354
+Complete cases including grade	Clinical variables plus leukocyte transcript proxy	grade	0.918489435657121	3	0.820963745096925
+Complete cases including grade	Clinical variables plus leukocyte transcript proxy	Leukocyte transcript proxy per SD	0.214138349926882	1	0.643542964427306
+Complete cases including grade	Clinical variables plus leukocyte transcript proxy	GLOBAL	6.30485872498802	9	0.709061409884663
+Complete cases including grade	Clinical variables, leukocyte proxy and CD8-depleted Tpex-like	age per 10y	0.0168974481946159	1	0.896574192042872
+Complete cases including grade	Clinical variables, leukocyte proxy and CD8-depleted Tpex-like	sex	1.96246296287719	1	0.16125015380294
+Complete cases including grade	Clinical variables, leukocyte proxy and CD8-depleted Tpex-like	stage	2.87097716697849	3	0.411948692268544
+Complete cases including grade	Clinical variables, leukocyte proxy and CD8-depleted Tpex-like	grade	0.94783415993006	3	0.813871624089965
+Complete cases including grade	Clinical variables, leukocyte proxy and CD8-depleted Tpex-like	Leukocyte transcript proxy per SD	0.209159136909486	1	0.647427263563367
+Complete cases including grade	Clinical variables, leukocyte proxy and CD8-depleted Tpex-like	Tpex-like, CD8A and CD8B removed per SD	0.544918069656646	1	0.460401635301674
+Complete cases including grade	Clinical variables, leukocyte proxy and CD8-depleted Tpex-like	GLOBAL	7.83316828520667	10	0.645128852093806
+Complete cases including grade	Clinical variables plus Tpex-like natural spline	age per 10y	0.0833453523684247	1	0.772814061145665
+Complete cases including grade	Clinical variables plus Tpex-like natural spline	sex	1.47410961933675	1	0.224698406057145
+Complete cases including grade	Clinical variables plus Tpex-like natural spline	stage	2.63018329864417	3	0.45222257919324
+Complete cases including grade	Clinical variables plus Tpex-like natural spline	grade	0.703106651155786	3	0.872472991170362
+Complete cases including grade	Clinical variables plus Tpex-like natural spline	ns(tpex z, df = 3)	0.998772128780086	3	0.801549065752548
+Complete cases including grade	Clinical variables plus Tpex-like natural spline	GLOBAL	6.67441851904648	11	0.824803747026877
+Complete cases with stage-stratified Cox model	Age, sex and pathological stage	age per 10y	0.235762623963171	1	0.627283463465312
+Complete cases with stage-stratified Cox model	Age, sex and pathological stage	sex	1.95102020964858	1	0.162476955832061
+Complete cases with stage-stratified Cox model	Age, sex and pathological stage	GLOBAL	1.95228684628827	2	0.3767613095761
+Complete cases with stage-stratified Cox model	Clinical variables plus CD8A/CD8B	age per 10y	0.150978583933345	1	0.697601937128458
+Complete cases with stage-stratified Cox model	Clinical variables plus CD8A/CD8B	sex	1.82526634325286	1	0.176687686165095
+Complete cases with stage-stratified Cox model	Clinical variables plus CD8A/CD8B	CD8A/CD8B per SD	0.0326075362150099	1	0.856700733515489
+Complete cases with stage-stratified Cox model	Clinical variables plus CD8A/CD8B	GLOBAL	1.88793573258802	3	0.595988551663692
+Complete cases with stage-stratified Cox model	Clinical variables plus Tpex-like	age per 10y	0.212121404404239	1	0.645109725989774
+Complete cases with stage-stratified Cox model	Clinical variables plus Tpex-like	sex	2.04011649908801	1	0.153197912970566
+Complete cases with stage-stratified Cox model	Clinical variables plus Tpex-like	Tpex-like per SD	0.250381779994587	1	0.616806382650962
+Complete cases with stage-stratified Cox model	Clinical variables plus Tpex-like	GLOBAL	2.23748550640828	3	0.52460268466634
+Complete cases with stage-stratified Cox model	Clinical variables, CD8A/CD8B and CD8-depleted Tpex-like	age per 10y	0.0986971959030298	1	0.753398686752439
+Complete cases with stage-stratified Cox model	Clinical variables, CD8A/CD8B and CD8-depleted Tpex-like	sex	1.78808273362489	1	0.181159937347744
+Complete cases with stage-stratified Cox model	Clinical variables, CD8A/CD8B and CD8-depleted Tpex-like	CD8A/CD8B per SD	0.0111243296917264	1	0.916001336053018
+Complete cases with stage-stratified Cox model	Clinical variables, CD8A/CD8B and CD8-depleted Tpex-like	Tpex-like, CD8A and CD8B removed per SD	0.389489144479812	1	0.532568051338583
+Complete cases with stage-stratified Cox model	Clinical variables, CD8A/CD8B and CD8-depleted Tpex-like	GLOBAL	2.43670146849858	4	0.656005092597875
+Complete cases with stage-stratified Cox model	Clinical variables plus leukocyte transcript proxy	age per 10y	0.194908727380394	1	0.65886214617543
+Complete cases with stage-stratified Cox model	Clinical variables plus leukocyte transcript proxy	sex	1.8497325009834	1	0.17381450928356
+Complete cases with stage-stratified Cox model	Clinical variables plus leukocyte transcript proxy	Leukocyte transcript proxy per SD	0.206159097947338	1	0.649794666162207
+Complete cases with stage-stratified Cox model	Clinical variables plus leukocyte transcript proxy	GLOBAL	2.11730828735653	3	0.548419123148504
+Complete cases with stage-stratified Cox model	Clinical variables, leukocyte proxy and CD8-depleted Tpex-like	age per 10y	0.17556192909704	1	0.675215322074108
+Complete cases with stage-stratified Cox model	Clinical variables, leukocyte proxy and CD8-depleted Tpex-like	sex	1.8469226193843	1	0.174141736555827
+Complete cases with stage-stratified Cox model	Clinical variables, leukocyte proxy and CD8-depleted Tpex-like	Leukocyte transcript proxy per SD	0.188145819777984	1	0.664464336753096
+Complete cases with stage-stratified Cox model	Clinical variables, leukocyte proxy and CD8-depleted Tpex-like	Tpex-like, CD8A and CD8B removed per SD	0.413185495012035	1	0.520357086044581
+Complete cases with stage-stratified Cox model	Clinical variables, leukocyte proxy and CD8-depleted Tpex-like	GLOBAL	2.87169376892474	4	0.579521571883995
+Complete cases with stage-stratified Cox model	Clinical variables plus Tpex-like natural spline	age per 10y	0.00989571300863618	1	0.920759391102255
+Complete cases with stage-stratified Cox model	Clinical variables plus Tpex-like natural spline	sex	1.5450712010165	1	0.213864542642064
+Complete cases with stage-stratified Cox model	Clinical variables plus Tpex-like natural spline	ns(tpex z, df = 3)	1.19601048320914	3	0.753961320808315
+Complete cases with stage-stratified Cox model	Clinical variables plus Tpex-like natural spline	GLOBAL	2.65118189121206	5	0.753574220628883
+Eligible primary classic HCC patients	Unadjusted Tpex-like	Tpex-like per SD	0.0517850823654069	1	0.819985707850983
+Eligible primary classic HCC patients	Unadjusted Tpex-like	GLOBAL	0.0517850823654069	1	0.819985707850983
+Eligible primary classic HCC patients	Unadjusted CXCL13-associated exhaustion	CXCL13-associated exhaustion per SD	1.06885317820888	1	0.301204629399625
+Eligible primary classic HCC patients	Unadjusted CXCL13-associated exhaustion	GLOBAL	1.06885317820888	1	0.301204629399625
+Eligible primary classic HCC patients	Unadjusted CD8A/CD8B	CD8A/CD8B per SD	0.814933966792868	1	0.366665530909284
+Eligible primary classic HCC patients	Unadjusted CD8A/CD8B	GLOBAL	0.814933966792868	1	0.366665530909284
+Eligible primary classic HCC patients	Unadjusted Tpex-like, CD8A and CD8B removed	Tpex-like, CD8A and CD8B removed per SD	0.0288807347732108	1	0.865054705784575
+Eligible primary classic HCC patients	Unadjusted Tpex-like, CD8A and CD8B removed	GLOBAL	0.0288807347732108	1	0.865054705784575
+Eligible primary classic HCC patients	Unadjusted Leukocyte transcript proxy	Leukocyte transcript proxy per SD	0.526627926837759	1	0.468028009385647
+Eligible primary classic HCC patients	Unadjusted Leukocyte transcript proxy	GLOBAL	0.526627926837759	1	0.468028009385647
+Eligible primary classic HCC patients	Unadjusted Equal-weight sum	Mean of standardized component scores	1.06357527002717	1	0.302401162943935
+Eligible primary classic HCC patients	Unadjusted Equal-weight sum	GLOBAL	1.06357527002717	1	0.302401162943935

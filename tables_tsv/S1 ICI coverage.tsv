@@ -1,0 +1,161 @@
+Score	Direction	N expected	N measured	Measured	Missing	Background n	Cohort	Score specification
+Tpex-like	up	7	7	TCF7 SLAMF6 IL7R CCR7 SELL CD8A CD8B	NA	695	GSE140901	Common 695-gene background, primary processing
+Tpex-like	down	4	4	GZMB PRF1 HAVCR2 TIGIT	NA	695	GSE140901	Common 695-gene background, primary processing
+CXCL13-associated exhaustion	up	7	6	CXCL13 CXCR3 LAG3 PDCD1 TIGIT HAVCR2	TOX	695	GSE140901	Common 695-gene background, primary processing
+Tpex-like, shared genes removed	up	6	6	TCF7 SLAMF6 IL7R CCR7 CD8A CD8B	NA	695	GSE140901	Common 695-gene background, primary processing
+Tpex-like, shared genes removed	down	2	2	GZMB PRF1	NA	695	GSE140901	Common 695-gene background, primary processing
+CXCL13-associated exhaustion, shared genes removed	up	4	3	CXCR3 LAG3 PDCD1	TOX	695	GSE140901	Common 695-gene background, primary processing
+TLS-related	up	9	9	CCL19 CCL21 CXCL13 LTB TNFSF13B CR2 SELL CD19 MS4A1	NA	695	GSE140901	Common 695-gene background, primary processing
+TLS-related, shared genes removed	up	7	7	CCL19 CCL21 LTB TNFSF13B CR2 CD19 MS4A1	NA	695	GSE140901	Common 695-gene background, primary processing
+Tpex-like, CD8A and CD8B removed	up	5	5	TCF7 SLAMF6 IL7R CCR7 SELL	NA	695	GSE140901	Common 695-gene background, primary processing
+Tpex-like, CD8A and CD8B removed	down	4	4	GZMB PRF1 HAVCR2 TIGIT	NA	695	GSE140901	Common 695-gene background, primary processing
+CXCL13	up	1	1	CXCL13	NA	695	GSE140901	Common 695-gene background, primary processing
+CD8A/CD8B	up	2	2	CD8A CD8B	NA	695	GSE140901	Common 695-gene background, primary processing
+LAG3	up	1	1	LAG3	NA	695	GSE140901	Common 695-gene background, primary processing
+PDCD1	up	1	1	PDCD1	NA	695	GSE140901	Common 695-gene background, primary processing
+ACE2	up	1	0	NA	ACE2	695	GSE140901	Common 695-gene background, primary processing
+RNASE1	up	1	0	NA	RNASE1	695	GSE140901	Common 695-gene background, primary processing
+Tpex-like	up	7	7	TCF7 SLAMF6 IL7R CCR7 SELL CD8A CD8B	NA	730	GSE140901	Native background, primary processing
+Tpex-like	down	4	4	GZMB PRF1 HAVCR2 TIGIT	NA	730	GSE140901	Native background, primary processing
+CXCL13-associated exhaustion	up	7	6	CXCL13 CXCR3 LAG3 PDCD1 TIGIT HAVCR2	TOX	730	GSE140901	Native background, primary processing
+Tpex-like, shared genes removed	up	6	6	TCF7 SLAMF6 IL7R CCR7 CD8A CD8B	NA	730	GSE140901	Native background, primary processing
+Tpex-like, shared genes removed	down	2	2	GZMB PRF1	NA	730	GSE140901	Native background, primary processing
+CXCL13-associated exhaustion, shared genes removed	up	4	3	CXCR3 LAG3 PDCD1	TOX	730	GSE140901	Native background, primary processing
+TLS-related	up	9	9	CCL19 CCL21 CXCL13 LTB TNFSF13B CR2 SELL CD19 MS4A1	NA	730	GSE140901	Native background, primary processing
+TLS-related, shared genes removed	up	7	7	CCL19 CCL21 LTB TNFSF13B CR2 CD19 MS4A1	NA	730	GSE140901	Native background, primary processing
+Tpex-like, CD8A and CD8B removed	up	5	5	TCF7 SLAMF6 IL7R CCR7 SELL	NA	730	GSE140901	Native background, primary processing
+Tpex-like, CD8A and CD8B removed	down	4	4	GZMB PRF1 HAVCR2 TIGIT	NA	730	GSE140901	Native background, primary processing
+CXCL13	up	1	1	CXCL13	NA	730	GSE140901	Native background, primary processing
+CD8A/CD8B	up	2	2	CD8A CD8B	NA	730	GSE140901	Native background, primary processing
+LAG3	up	1	1	LAG3	NA	730	GSE140901	Native background, primary processing
+PDCD1	up	1	1	PDCD1	NA	730	GSE140901	Native background, primary processing
+ACE2	up	1	0	NA	ACE2	730	GSE140901	Native background, primary processing
+RNASE1	up	1	0	NA	RNASE1	730	GSE140901	Native background, primary processing
+Tpex-like	up	7	7	TCF7 SLAMF6 IL7R CCR7 SELL CD8A CD8B	NA	695	GSE140901	Common background, log2 raw NanoString counts
+Tpex-like	down	4	4	GZMB PRF1 HAVCR2 TIGIT	NA	695	GSE140901	Common background, log2 raw NanoString counts
+CXCL13-associated exhaustion	up	7	6	CXCL13 CXCR3 LAG3 PDCD1 TIGIT HAVCR2	TOX	695	GSE140901	Common background, log2 raw NanoString counts
+Tpex-like, shared genes removed	up	6	6	TCF7 SLAMF6 IL7R CCR7 CD8A CD8B	NA	695	GSE140901	Common background, log2 raw NanoString counts
+Tpex-like, shared genes removed	down	2	2	GZMB PRF1	NA	695	GSE140901	Common background, log2 raw NanoString counts
+CXCL13-associated exhaustion, shared genes removed	up	4	3	CXCR3 LAG3 PDCD1	TOX	695	GSE140901	Common background, log2 raw NanoString counts
+TLS-related	up	9	9	CCL19 CCL21 CXCL13 LTB TNFSF13B CR2 SELL CD19 MS4A1	NA	695	GSE140901	Common background, log2 raw NanoString counts
+TLS-related, shared genes removed	up	7	7	CCL19 CCL21 LTB TNFSF13B CR2 CD19 MS4A1	NA	695	GSE140901	Common background, log2 raw NanoString counts
+Tpex-like, CD8A and CD8B removed	up	5	5	TCF7 SLAMF6 IL7R CCR7 SELL	NA	695	GSE140901	Common background, log2 raw NanoString counts
+Tpex-like, CD8A and CD8B removed	down	4	4	GZMB PRF1 HAVCR2 TIGIT	NA	695	GSE140901	Common background, log2 raw NanoString counts
+CXCL13	up	1	1	CXCL13	NA	695	GSE140901	Common background, log2 raw NanoString counts
+CD8A/CD8B	up	2	2	CD8A CD8B	NA	695	GSE140901	Common background, log2 raw NanoString counts
+LAG3	up	1	1	LAG3	NA	695	GSE140901	Common background, log2 raw NanoString counts
+PDCD1	up	1	1	PDCD1	NA	695	GSE140901	Common background, log2 raw NanoString counts
+ACE2	up	1	0	NA	ACE2	695	GSE140901	Common background, log2 raw NanoString counts
+RNASE1	up	1	0	NA	RNASE1	695	GSE140901	Common background, log2 raw NanoString counts
+Tpex-like	up	7	7	TCF7 SLAMF6 IL7R CCR7 SELL CD8A CD8B	NA	730	GSE140901	Native background, log2 raw NanoString counts
+Tpex-like	down	4	4	GZMB PRF1 HAVCR2 TIGIT	NA	730	GSE140901	Native background, log2 raw NanoString counts
+CXCL13-associated exhaustion	up	7	6	CXCL13 CXCR3 LAG3 PDCD1 TIGIT HAVCR2	TOX	730	GSE140901	Native background, log2 raw NanoString counts
+Tpex-like, shared genes removed	up	6	6	TCF7 SLAMF6 IL7R CCR7 CD8A CD8B	NA	730	GSE140901	Native background, log2 raw NanoString counts
+Tpex-like, shared genes removed	down	2	2	GZMB PRF1	NA	730	GSE140901	Native background, log2 raw NanoString counts
+CXCL13-associated exhaustion, shared genes removed	up	4	3	CXCR3 LAG3 PDCD1	TOX	730	GSE140901	Native background, log2 raw NanoString counts
+TLS-related	up	9	9	CCL19 CCL21 CXCL13 LTB TNFSF13B CR2 SELL CD19 MS4A1	NA	730	GSE140901	Native background, log2 raw NanoString counts
+TLS-related, shared genes removed	up	7	7	CCL19 CCL21 LTB TNFSF13B CR2 CD19 MS4A1	NA	730	GSE140901	Native background, log2 raw NanoString counts
+Tpex-like, CD8A and CD8B removed	up	5	5	TCF7 SLAMF6 IL7R CCR7 SELL	NA	730	GSE140901	Native background, log2 raw NanoString counts
+Tpex-like, CD8A and CD8B removed	down	4	4	GZMB PRF1 HAVCR2 TIGIT	NA	730	GSE140901	Native background, log2 raw NanoString counts
+CXCL13	up	1	1	CXCL13	NA	730	GSE140901	Native background, log2 raw NanoString counts
+CD8A/CD8B	up	2	2	CD8A CD8B	NA	730	GSE140901	Native background, log2 raw NanoString counts
+LAG3	up	1	1	LAG3	NA	730	GSE140901	Native background, log2 raw NanoString counts
+PDCD1	up	1	1	PDCD1	NA	730	GSE140901	Native background, log2 raw NanoString counts
+ACE2	up	1	0	NA	ACE2	730	GSE140901	Native background, log2 raw NanoString counts
+RNASE1	up	1	0	NA	RNASE1	730	GSE140901	Native background, log2 raw NanoString counts
+Tpex-like	up	7	7	TCF7 SLAMF6 IL7R CCR7 SELL CD8A CD8B	NA	695	GSE215011	Common 695-gene background, primary processing
+Tpex-like	down	4	4	GZMB PRF1 HAVCR2 TIGIT	NA	695	GSE215011	Common 695-gene background, primary processing
+CXCL13-associated exhaustion	up	7	6	CXCL13 CXCR3 LAG3 PDCD1 TIGIT HAVCR2	TOX	695	GSE215011	Common 695-gene background, primary processing
+Tpex-like, shared genes removed	up	6	6	TCF7 SLAMF6 IL7R CCR7 CD8A CD8B	NA	695	GSE215011	Common 695-gene background, primary processing
+Tpex-like, shared genes removed	down	2	2	GZMB PRF1	NA	695	GSE215011	Common 695-gene background, primary processing
+CXCL13-associated exhaustion, shared genes removed	up	4	3	CXCR3 LAG3 PDCD1	TOX	695	GSE215011	Common 695-gene background, primary processing
+TLS-related	up	9	9	CCL19 CCL21 CXCL13 LTB TNFSF13B CR2 SELL CD19 MS4A1	NA	695	GSE215011	Common 695-gene background, primary processing
+TLS-related, shared genes removed	up	7	7	CCL19 CCL21 LTB TNFSF13B CR2 CD19 MS4A1	NA	695	GSE215011	Common 695-gene background, primary processing
+Tpex-like, CD8A and CD8B removed	up	5	5	TCF7 SLAMF6 IL7R CCR7 SELL	NA	695	GSE215011	Common 695-gene background, primary processing
+Tpex-like, CD8A and CD8B removed	down	4	4	GZMB PRF1 HAVCR2 TIGIT	NA	695	GSE215011	Common 695-gene background, primary processing
+CXCL13	up	1	1	CXCL13	NA	695	GSE215011	Common 695-gene background, primary processing
+CD8A/CD8B	up	2	2	CD8A CD8B	NA	695	GSE215011	Common 695-gene background, primary processing
+LAG3	up	1	1	LAG3	NA	695	GSE215011	Common 695-gene background, primary processing
+PDCD1	up	1	1	PDCD1	NA	695	GSE215011	Common 695-gene background, primary processing
+ACE2	up	1	0	NA	ACE2	695	GSE215011	Common 695-gene background, primary processing
+RNASE1	up	1	0	NA	RNASE1	695	GSE215011	Common 695-gene background, primary processing
+Tpex-like	up	7	7	TCF7 SLAMF6 IL7R CCR7 SELL CD8A CD8B	NA	57167	GSE215011	Native background, primary processing
+Tpex-like	down	4	4	GZMB PRF1 HAVCR2 TIGIT	NA	57167	GSE215011	Native background, primary processing
+CXCL13-associated exhaustion	up	7	7	CXCL13 CXCR3 LAG3 PDCD1 TOX TIGIT HAVCR2	NA	57167	GSE215011	Native background, primary processing
+Tpex-like, shared genes removed	up	6	6	TCF7 SLAMF6 IL7R CCR7 CD8A CD8B	NA	57167	GSE215011	Native background, primary processing
+Tpex-like, shared genes removed	down	2	2	GZMB PRF1	NA	57167	GSE215011	Native background, primary processing
+CXCL13-associated exhaustion, shared genes removed	up	4	4	CXCR3 LAG3 PDCD1 TOX	NA	57167	GSE215011	Native background, primary processing
+TLS-related	up	9	9	CCL19 CCL21 CXCL13 LTB TNFSF13B CR2 SELL CD19 MS4A1	NA	57167	GSE215011	Native background, primary processing
+TLS-related, shared genes removed	up	7	7	CCL19 CCL21 LTB TNFSF13B CR2 CD19 MS4A1	NA	57167	GSE215011	Native background, primary processing
+Tpex-like, CD8A and CD8B removed	up	5	5	TCF7 SLAMF6 IL7R CCR7 SELL	NA	57167	GSE215011	Native background, primary processing
+Tpex-like, CD8A and CD8B removed	down	4	4	GZMB PRF1 HAVCR2 TIGIT	NA	57167	GSE215011	Native background, primary processing
+CXCL13	up	1	1	CXCL13	NA	57167	GSE215011	Native background, primary processing
+CD8A/CD8B	up	2	2	CD8A CD8B	NA	57167	GSE215011	Native background, primary processing
+LAG3	up	1	1	LAG3	NA	57167	GSE215011	Native background, primary processing
+PDCD1	up	1	1	PDCD1	NA	57167	GSE215011	Native background, primary processing
+ACE2	up	1	1	ACE2	NA	57167	GSE215011	Native background, primary processing
+RNASE1	up	1	1	RNASE1	NA	57167	GSE215011	Native background, primary processing
+Tpex-like	up	7	7	TCF7 SLAMF6 IL7R CCR7 SELL CD8A CD8B	NA	695	GSE279750	Common 695-gene background, primary processing
+Tpex-like	down	4	4	GZMB PRF1 HAVCR2 TIGIT	NA	695	GSE279750	Common 695-gene background, primary processing
+CXCL13-associated exhaustion	up	7	6	CXCL13 CXCR3 LAG3 PDCD1 TIGIT HAVCR2	TOX	695	GSE279750	Common 695-gene background, primary processing
+Tpex-like, shared genes removed	up	6	6	TCF7 SLAMF6 IL7R CCR7 CD8A CD8B	NA	695	GSE279750	Common 695-gene background, primary processing
+Tpex-like, shared genes removed	down	2	2	GZMB PRF1	NA	695	GSE279750	Common 695-gene background, primary processing
+CXCL13-associated exhaustion, shared genes removed	up	4	3	CXCR3 LAG3 PDCD1	TOX	695	GSE279750	Common 695-gene background, primary processing
+TLS-related	up	9	9	CCL19 CCL21 CXCL13 LTB TNFSF13B CR2 SELL CD19 MS4A1	NA	695	GSE279750	Common 695-gene background, primary processing
+TLS-related, shared genes removed	up	7	7	CCL19 CCL21 LTB TNFSF13B CR2 CD19 MS4A1	NA	695	GSE279750	Common 695-gene background, primary processing
+Tpex-like, CD8A and CD8B removed	up	5	5	TCF7 SLAMF6 IL7R CCR7 SELL	NA	695	GSE279750	Common 695-gene background, primary processing
+Tpex-like, CD8A and CD8B removed	down	4	4	GZMB PRF1 HAVCR2 TIGIT	NA	695	GSE279750	Common 695-gene background, primary processing
+CXCL13	up	1	1	CXCL13	NA	695	GSE279750	Common 695-gene background, primary processing
+CD8A/CD8B	up	2	2	CD8A CD8B	NA	695	GSE279750	Common 695-gene background, primary processing
+LAG3	up	1	1	LAG3	NA	695	GSE279750	Common 695-gene background, primary processing
+PDCD1	up	1	1	PDCD1	NA	695	GSE279750	Common 695-gene background, primary processing
+ACE2	up	1	0	NA	ACE2	695	GSE279750	Common 695-gene background, primary processing
+RNASE1	up	1	0	NA	RNASE1	695	GSE279750	Common 695-gene background, primary processing
+Tpex-like	up	7	7	TCF7 SLAMF6 IL7R CCR7 SELL CD8A CD8B	NA	27611	GSE279750	Native background, primary processing
+Tpex-like	down	4	4	GZMB PRF1 HAVCR2 TIGIT	NA	27611	GSE279750	Native background, primary processing
+CXCL13-associated exhaustion	up	7	7	CXCL13 CXCR3 LAG3 PDCD1 TOX TIGIT HAVCR2	NA	27611	GSE279750	Native background, primary processing
+Tpex-like, shared genes removed	up	6	6	TCF7 SLAMF6 IL7R CCR7 CD8A CD8B	NA	27611	GSE279750	Native background, primary processing
+Tpex-like, shared genes removed	down	2	2	GZMB PRF1	NA	27611	GSE279750	Native background, primary processing
+CXCL13-associated exhaustion, shared genes removed	up	4	4	CXCR3 LAG3 PDCD1 TOX	NA	27611	GSE279750	Native background, primary processing
+TLS-related	up	9	9	CCL19 CCL21 CXCL13 LTB TNFSF13B CR2 SELL CD19 MS4A1	NA	27611	GSE279750	Native background, primary processing
+TLS-related, shared genes removed	up	7	7	CCL19 CCL21 LTB TNFSF13B CR2 CD19 MS4A1	NA	27611	GSE279750	Native background, primary processing
+Tpex-like, CD8A and CD8B removed	up	5	5	TCF7 SLAMF6 IL7R CCR7 SELL	NA	27611	GSE279750	Native background, primary processing
+Tpex-like, CD8A and CD8B removed	down	4	4	GZMB PRF1 HAVCR2 TIGIT	NA	27611	GSE279750	Native background, primary processing
+CXCL13	up	1	1	CXCL13	NA	27611	GSE279750	Native background, primary processing
+CD8A/CD8B	up	2	2	CD8A CD8B	NA	27611	GSE279750	Native background, primary processing
+LAG3	up	1	1	LAG3	NA	27611	GSE279750	Native background, primary processing
+PDCD1	up	1	1	PDCD1	NA	27611	GSE279750	Native background, primary processing
+ACE2	up	1	1	ACE2	NA	27611	GSE279750	Native background, primary processing
+RNASE1	up	1	1	RNASE1	NA	27611	GSE279750	Native background, primary processing
+Tpex-like	up	7	7	TCF7 SLAMF6 IL7R CCR7 SELL CD8A CD8B	NA	695	GSE202069	Common 695-gene background, primary processing
+Tpex-like	down	4	4	GZMB PRF1 HAVCR2 TIGIT	NA	695	GSE202069	Common 695-gene background, primary processing
+CXCL13-associated exhaustion	up	7	6	CXCL13 CXCR3 LAG3 PDCD1 TIGIT HAVCR2	TOX	695	GSE202069	Common 695-gene background, primary processing
+Tpex-like, shared genes removed	up	6	6	TCF7 SLAMF6 IL7R CCR7 CD8A CD8B	NA	695	GSE202069	Common 695-gene background, primary processing
+Tpex-like, shared genes removed	down	2	2	GZMB PRF1	NA	695	GSE202069	Common 695-gene background, primary processing
+CXCL13-associated exhaustion, shared genes removed	up	4	3	CXCR3 LAG3 PDCD1	TOX	695	GSE202069	Common 695-gene background, primary processing
+TLS-related	up	9	9	CCL19 CCL21 CXCL13 LTB TNFSF13B CR2 SELL CD19 MS4A1	NA	695	GSE202069	Common 695-gene background, primary processing
+TLS-related, shared genes removed	up	7	7	CCL19 CCL21 LTB TNFSF13B CR2 CD19 MS4A1	NA	695	GSE202069	Common 695-gene background, primary processing
+Tpex-like, CD8A and CD8B removed	up	5	5	TCF7 SLAMF6 IL7R CCR7 SELL	NA	695	GSE202069	Common 695-gene background, primary processing
+Tpex-like, CD8A and CD8B removed	down	4	4	GZMB PRF1 HAVCR2 TIGIT	NA	695	GSE202069	Common 695-gene background, primary processing
+CXCL13	up	1	1	CXCL13	NA	695	GSE202069	Common 695-gene background, primary processing
+CD8A/CD8B	up	2	2	CD8A CD8B	NA	695	GSE202069	Common 695-gene background, primary processing
+LAG3	up	1	1	LAG3	NA	695	GSE202069	Common 695-gene background, primary processing
+PDCD1	up	1	1	PDCD1	NA	695	GSE202069	Common 695-gene background, primary processing
+ACE2	up	1	0	NA	ACE2	695	GSE202069	Common 695-gene background, primary processing
+RNASE1	up	1	0	NA	RNASE1	695	GSE202069	Common 695-gene background, primary processing
+Tpex-like	up	7	7	TCF7 SLAMF6 IL7R CCR7 SELL CD8A CD8B	NA	31082	GSE202069	Native background, primary processing
+Tpex-like	down	4	4	GZMB PRF1 HAVCR2 TIGIT	NA	31082	GSE202069	Native background, primary processing
+CXCL13-associated exhaustion	up	7	7	CXCL13 CXCR3 LAG3 PDCD1 TOX TIGIT HAVCR2	NA	31082	GSE202069	Native background, primary processing
+Tpex-like, shared genes removed	up	6	6	TCF7 SLAMF6 IL7R CCR7 CD8A CD8B	NA	31082	GSE202069	Native background, primary processing
+Tpex-like, shared genes removed	down	2	2	GZMB PRF1	NA	31082	GSE202069	Native background, primary processing
+CXCL13-associated exhaustion, shared genes removed	up	4	4	CXCR3 LAG3 PDCD1 TOX	NA	31082	GSE202069	Native background, primary processing
+TLS-related	up	9	9	CCL19 CCL21 CXCL13 LTB TNFSF13B CR2 SELL CD19 MS4A1	NA	31082	GSE202069	Native background, primary processing
+TLS-related, shared genes removed	up	7	7	CCL19 CCL21 LTB TNFSF13B CR2 CD19 MS4A1	NA	31082	GSE202069	Native background, primary processing
+Tpex-like, CD8A and CD8B removed	up	5	5	TCF7 SLAMF6 IL7R CCR7 SELL	NA	31082	GSE202069	Native background, primary processing
+Tpex-like, CD8A and CD8B removed	down	4	4	GZMB PRF1 HAVCR2 TIGIT	NA	31082	GSE202069	Native background, primary processing
+CXCL13	up	1	1	CXCL13	NA	31082	GSE202069	Native background, primary processing
+CD8A/CD8B	up	2	2	CD8A CD8B	NA	31082	GSE202069	Native background, primary processing
+LAG3	up	1	1	LAG3	NA	31082	GSE202069	Native background, primary processing
+PDCD1	up	1	1	PDCD1	NA	31082	GSE202069	Native background, primary processing
+ACE2	up	1	1	ACE2	NA	31082	GSE202069	Native background, primary processing
+RNASE1	up	1	1	RNASE1	NA	31082	GSE202069	Native background, primary processing

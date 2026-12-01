@@ -1,0 +1,9 @@
+Cohort	Platform	Population	Treatment	Endpoint	Reference
+GSE149614	Single-cell RNA-seq	10 donors, 67,902 cells, 25,129 T/NK cells	Primary and metastatic HCC ecosystem	Primary T/NK state annotation and CXCL13/CXCR5 cellular source analysis	Lu et al. 2022 [9]
+GSE151530	Single-cell RNA-seq	25 unique HCC patients (32 samples), 50,023 HCC cells, 17,348 raw / 16,400 QC-passed T cells	Independent resected/biopsied HCC cohort	External single-cell validation of Tpex-like state and CXCL13 source hierarchy	Ma et al. 2021 [17]
+GSE238264	10x Visium spatial	7 patients, 17,292 in-tissue spots (4 responders, 3 nonresponders)	Resection after neoadjuvant cabozantinib plus nivolumab	Post-treatment spatial neighborhood co-localization and pathological response (>=90% necrosis)	Zhang et al. 2023 [18]
+TCGA-LIHC	Bulk RNA-seq	355 primary classic HCC patients (129 deaths); 331 complete clinical cases (115 deaths)	Observational surgical survival cohort	Overall survival prognosis and incremental value over clinical/CD8 covariates	TCGA Network 2017 [19]
+GSE140901	NanoString immune panel	24 patients: primary 6 PR vs 8 PD; sensitivity includes 10 SD (6 PR vs 18 SD+PD)	Pretreatment archival tumor, anti-PD-1/PD-L1 regimens	Clinical RECIST response categories	Hsu et al. 2021 [20]
+GSE202069	Bulk RNA-seq	17 anti-PD-1 patients (8 responders, 9 nonresponders; includes ST8 as NR)	Anti-PD-1 therapy; sample-level biopsy timing unverified	Published clinical RECIST.Response labels	Li et al. 2024 [21]
+GSE279750	Bulk RNA-seq	10 patients (6 responders, 4 nonresponders)	Anti-PD-L1 therapy; sample-level biopsy timing unverified	Published GEO clinical response groups	Xie et al. 2025 [22]
+GSE215011	Bulk RNA-seq	10 nivolumab-treated HCC patients (5 responders, 5 nonresponders)	Pretreatment tumor, nivolumab monotherapy	Published mRECIST response groups (assessment window unverified)	Liu et al. 2024 [23]

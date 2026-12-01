@@ -1,6 +1,7 @@
 cff-version: 1.2.0
-message: "If you use this code, please cite the associated manuscript."
-title: "Spatial and clinical features of a CXCL13-associated immune niche containing Tpex-like CD8 T cells in hepatocellular carcinoma"
+message: "If you use this code or processed data, please cite the associated PLOS ONE manuscript."
+title: "Transcriptional, spatial, and clinical characterization of Tpex-like, CXCL13-associated, and TLS-related immune programs in hepatocellular carcinoma"
+version: "1.1.0"
 type: software
 authors:
   - family-names: Chen
@@ -13,4 +14,4 @@ authors:
     given-names: Kairui
 repository-code: "https://github.com/liukairui621/CXCL13-Tpex-HCC-niche"
 license: MIT
-date-released: 2026-09-02
+date-released: 2026-12-01

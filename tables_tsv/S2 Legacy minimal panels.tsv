@@ -1,0 +1,97 @@
+Analysis population	Comparator	Marker panel	Paired donors	Mean diff	Median diff	Median within-donor empirical AUC	Min auc	Max auc	Nominal P
+Primary tumour donor pairs	Naive/central-memory-like	Progenitor marker panel	4	0.0305953737137595	0.043505287301535	0.552127895635403	0.462974358974359	0.574171686746988	0.375
+Primary tumour donor pairs	Naive/central-memory-like	Naive marker panel	4	-0.105606141996062	-0.114137253475722	0.387847454776889	0.327589743589744	0.485734605087015	0.25
+Primary tumour donor pairs	Naive/central-memory-like	Memory marker panel	4	-0.27189387075203	-0.342740504181972	0.287731905241697	0.227794871794872	0.520039023361283	0.25
+Primary tumour donor pairs	Naive/central-memory-like	Terminal-exhaustion marker panel	4	0.0389332235886307	0.0364342220196271	0.545943616368866	0.505229250334672	0.563898704358068	0.125
+Primary tumour donor pairs	Naive/central-memory-like	Progenitor panel with annotation markers removed	4	0.0528914254179766	0.0507853593019329	0.540448969563347	0.504	0.558316599732262	0.125
+Primary tumour donor pairs	Naive/central-memory-like	Naive panel with annotation markers removed	4	-0.0162077658720349	-0.00680289219754814	0.49538606505391	0.449665137372779	0.521544511378849	0.625
+Primary tumour donor pairs	Naive/central-memory-like	Memory panel with annotation markers removed	4	-0.106776914190909	-0.136913761634245	0.406531847422307	0.345548862115127	0.559453097659078	0.25
+Primary tumour donor pairs	Naive/central-memory-like	Terminal-exhaustion panel with annotation markers removed	4	0.012324590327904	0.0208047321762786	0.505058255108148	0.492307692307692	0.515060240963855	0.5
+Primary tumour donor pairs	Central-memory-like	Progenitor marker panel	4	0.0277518499346429	0.0177298606508231	0.531687924872995	0.470215053763441	0.624623493975904	0.5
+Primary tumour donor pairs	Central-memory-like	Naive marker panel	4	0.0200871043012866	0.0371033959009793	0.539476893858568	0.424677419354839	0.584713855421687	0.625
+Primary tumour donor pairs	Central-memory-like	Memory marker panel	4	-0.125328582456311	-0.154066363484877	0.388396193726614	0.32247311827957	0.565245971538721	0.375
+Primary tumour donor pairs	Central-memory-like	Terminal-exhaustion marker panel	4	-0.0197410982444229	-0.0113711786422345	0.472328588547739	0.429917550058893	0.528194787428714	0.5
+Primary tumour donor pairs	Central-memory-like	Progenitor panel with annotation markers removed	4	0.0408100813989553	0.0435908806619343	0.528061788492705	0.498010752688172	0.563253012048193	0.25
+Primary tumour donor pairs	Central-memory-like	Naive panel with annotation markers removed	4	0.0236478990512402	0.0419166331213674	0.52085369251618	0.467639064082293	0.538780120481928	0.375
+Primary tumour donor pairs	Central-memory-like	Memory panel with annotation markers removed	4	-0.0883626729872647	-0.135559221448347	0.429887470395278	0.331701807228916	0.573134116225772	0.375
+Primary tumour donor pairs	Central-memory-like	Terminal-exhaustion panel with annotation markers removed	4	-0.021246709034511	-0.0286987354806628	0.492885647404976	0.482822928936003	0.515060240963855	0.375
+Primary tumour donor pairs	Early exhaustion	Progenitor marker panel	3	-0.135146333333786	-0.145197210832307	0.344726333098426	0.311111111111111	0.409318123558062	0.25
+Primary tumour donor pairs	Early exhaustion	Naive marker panel	3	0.126351057695994	0.0573589168362284	0.534814814814815	0.516277877467316	0.802208127789523	0.25
+Primary tumour donor pairs	Early exhaustion	Memory marker panel	3	0.36143674366406	0.124864666690761	0.570558831068957	0.51962962962963	0.976626732440686	0.25
+Primary tumour donor pairs	Early exhaustion	Terminal-exhaustion marker panel	3	0.0105366210654434	0.014923776887901	0.499259259259259	0.483086680761099	0.527663846876869	0.5
+Primary tumour donor pairs	Early exhaustion	Progenitor panel with annotation markers removed	3	-0.339727753384719	-0.355537682695995	0.278148148148148	0.219403335682405	0.344527044347603	0.25
+Primary tumour donor pairs	Early exhaustion	Naive panel with annotation markers removed	3	0.0552536317785611	0.066515959138861	0.521481481481481	0.473147910792105	0.573349776838149	0.5
+Primary tumour donor pairs	Early exhaustion	Memory panel with annotation markers removed	3	0.0867589901795098	-0.057422908055578	0.441681620097411	0.375925925925926	0.848367394879023	1
+Primary tumour donor pairs	Early exhaustion	Terminal-exhaustion panel with annotation markers removed	3	0.0204852175691238	0.0174028485075919	0.506342494714588	0.5	0.515060240963855	0.5
+Primary tumour donor pairs	Terminal exhaustion	Progenitor marker panel	4	0.0494791979067403	0.0497665139514226	0.558880685219949	0.483333333333333	0.639759036144578	0.375
+Primary tumour donor pairs	Terminal exhaustion	Naive marker panel	4	0.132583586419414	0.118939630889712	0.619111209265803	0.495666537116207	0.757550588945938	0.125
+Primary tumour donor pairs	Terminal exhaustion	Memory marker panel	4	0.514555920674204	0.45923823760572	0.809265174227058	0.583888888888889	0.966097855632739	0.125
+Primary tumour donor pairs	Terminal exhaustion	Terminal-exhaustion marker panel	4	-0.014569448601047	-0.0129306333989213	0.473161571015244	0.442162488674117	0.476749116607774	0.125
+Primary tumour donor pairs	Terminal exhaustion	Progenitor panel with annotation markers removed	4	0.0344064797093586	0.0176225174986206	0.519600811301444	0.484444444444445	0.600330353672756	0.5
+Primary tumour donor pairs	Terminal exhaustion	Naive panel with annotation markers removed	4	0.0893790881616595	0.103065657764556	0.546928739693757	0.451748931208706	0.614240410752039	0.375
+Primary tumour donor pairs	Terminal exhaustion	Memory panel with annotation markers removed	4	0.440564161337297	0.391667943922788	0.764955785755584	0.591111111111111	0.928873452129266	0.125
+Primary tumour donor pairs	Terminal exhaustion	Terminal-exhaustion panel with annotation markers removed	4	-0.00621157762173376	-0.0151851338907159	0.495441696113074	0.488334340078526	0.515060240963855	1
+Primary tumour CD8-compatible subset	Naive/central-memory-like	Progenitor marker panel	2	0.054198727408918	0.054198727408918	0.584838492253089	0.574568288854003	0.595108695652174	NA
+Primary tumour CD8-compatible subset	Naive/central-memory-like	Naive marker panel	2	0.0415856381591771	0.0415856381591771	0.539823789047392	0.518053375196232	0.561594202898551	NA
+Primary tumour CD8-compatible subset	Naive/central-memory-like	Memory marker panel	2	-0.0690297920722919	-0.0690297920722919	0.435925164380133	0.292572463768116	0.579277864992151	NA
+Primary tumour CD8-compatible subset	Naive/central-memory-like	Terminal-exhaustion marker panel	2	0.0294529119967457	0.0294529119967457	0.523655239687848	0.519230769230769	0.528079710144928	NA
+Primary tumour CD8-compatible subset	Naive/central-memory-like	Progenitor panel with annotation markers removed	2	0.0149089801850724	0.0149089801850724	0.518792801401497	0.496376811594203	0.541208791208791	NA
+Primary tumour CD8-compatible subset	Naive/central-memory-like	Naive panel with annotation markers removed	2	0.0207349062535583	0.0207349062535583	0.503626743339476	0.441130298273155	0.566123188405797	NA
+Primary tumour CD8-compatible subset	Naive/central-memory-like	Memory panel with annotation markers removed	2	0.0206694775774546	0.0206694775774546	0.500229648715674	0.303442028985507	0.69701726844584	NA
+Primary tumour CD8-compatible subset	Naive/central-memory-like	Terminal-exhaustion panel with annotation markers removed	2	-0.0307856439703077	-0.0307856439703077	0.490384615384615	0.480769230769231	0.5	NA
+Primary tumour CD8-compatible subset	Central-memory-like	Progenitor marker panel	2	0.040038245597128	0.040038245597128	0.544758812615956	0.482374768089054	0.607142857142857	NA
+Primary tumour CD8-compatible subset	Central-memory-like	Naive marker panel	2	0.0172714644329293	0.0172714644329293	0.48469387755102	0.438775510204082	0.530612244897959	NA
+Primary tumour CD8-compatible subset	Central-memory-like	Memory marker panel	2	0.207351180816897	0.207351180816897	0.615375695732839	0.49234693877551	0.738404452690167	NA
+Primary tumour CD8-compatible subset	Central-memory-like	Terminal-exhaustion marker panel	2	-0.0445005219128091	-0.0445005219128091	0.488752319109462	0.380102040816327	0.597402597402597	NA
+Primary tumour CD8-compatible subset	Central-memory-like	Progenitor panel with annotation markers removed	2	-0.00350998617763362	-0.00350998617763362	0.487940630797774	0.475881261595547	0.5	NA
+Primary tumour CD8-compatible subset	Central-memory-like	Naive panel with annotation markers removed	2	-0.0550536632920466	-0.0550536632920466	0.464285714285714	0.418367346938776	0.510204081632653	NA
+Primary tumour CD8-compatible subset	Central-memory-like	Memory panel with annotation markers removed	2	0.0947529430603451	0.0947529430603451	0.530148423005566	0.377551020408163	0.682745825602969	NA
+Primary tumour CD8-compatible subset	Central-memory-like	Terminal-exhaustion panel with annotation markers removed	2	-0.0745642410316628	-0.0745642410316628	0.482142857142857	0.464285714285714	0.5	NA
+Primary tumour CD8-compatible subset	Early exhaustion	Progenitor marker panel	0	NA	NA	NA	NA	NA	NA
+Primary tumour CD8-compatible subset	Early exhaustion	Naive marker panel	0	NA	NA	NA	NA	NA	NA
+Primary tumour CD8-compatible subset	Early exhaustion	Memory marker panel	0	NA	NA	NA	NA	NA	NA
+Primary tumour CD8-compatible subset	Early exhaustion	Terminal-exhaustion marker panel	0	NA	NA	NA	NA	NA	NA
+Primary tumour CD8-compatible subset	Early exhaustion	Progenitor panel with annotation markers removed	0	NA	NA	NA	NA	NA	NA
+Primary tumour CD8-compatible subset	Early exhaustion	Naive panel with annotation markers removed	0	NA	NA	NA	NA	NA	NA
+Primary tumour CD8-compatible subset	Early exhaustion	Memory panel with annotation markers removed	0	NA	NA	NA	NA	NA	NA
+Primary tumour CD8-compatible subset	Early exhaustion	Terminal-exhaustion panel with annotation markers removed	0	NA	NA	NA	NA	NA	NA
+Primary tumour CD8-compatible subset	Terminal exhaustion	Progenitor marker panel	1	0.0818480784204773	0.0818480784204773	0.630434782608696	0.630434782608696	0.630434782608696	NA
+Primary tumour CD8-compatible subset	Terminal exhaustion	Naive marker panel	1	-0.0353923251266423	-0.0353923251266423	0.402173913043478	0.402173913043478	0.402173913043478	NA
+Primary tumour CD8-compatible subset	Terminal exhaustion	Memory marker panel	1	0.343925840628414	0.343925840628414	0.763586956521739	0.763586956521739	0.763586956521739	NA
+Primary tumour CD8-compatible subset	Terminal exhaustion	Terminal-exhaustion marker panel	1	-0.00748653085986818	-0.00748653085986818	0.471014492753623	0.471014492753623	0.471014492753623	NA
+Primary tumour CD8-compatible subset	Terminal exhaustion	Progenitor panel with annotation markers removed	1	0.0843750689519152	0.0843750689519152	0.572463768115942	0.572463768115942	0.572463768115942	NA
+Primary tumour CD8-compatible subset	Terminal exhaustion	Naive panel with annotation markers removed	1	-0.114449969874098	-0.114449969874098	0.432971014492754	0.432971014492754	0.432971014492754	NA
+Primary tumour CD8-compatible subset	Terminal exhaustion	Memory panel with annotation markers removed	1	0.300638184768203	0.300638184768203	0.71286231884058	0.71286231884058	0.71286231884058	NA
+Primary tumour CD8-compatible subset	Terminal exhaustion	Terminal-exhaustion panel with annotation markers removed	1	0	0	0.5	0.5	0.5	NA
+Primary tumour after candidate doublet exclusion	Naive/central-memory-like	Progenitor marker panel	4	0.0311628670246193	0.0440375137851121	0.553367858932405	0.463929313929314	0.572348484848485	0.25
+Primary tumour after candidate doublet exclusion	Naive/central-memory-like	Naive marker panel	4	-0.107549532302345	-0.113881341402494	0.38753398804288	0.321413721413721	0.483122895622896	0.25
+Primary tumour after candidate doublet exclusion	Naive/central-memory-like	Memory marker panel	4	-0.274471635807038	-0.344668582758751	0.28628841607565	0.229417879417879	0.51374109489124	0.25
+Primary tumour after candidate doublet exclusion	Naive/central-memory-like	Terminal-exhaustion marker panel	4	0.0387674796772689	0.0365144626465733	0.544354158501666	0.506060606060606	0.562352245862884	0.125
+Primary tumour after candidate doublet exclusion	Naive/central-memory-like	Progenitor panel with annotation markers removed	4	0.0536145966936992	0.0517269432142103	0.540975830486228	0.504365904365904	0.559090909090909	0.125
+Primary tumour after candidate doublet exclusion	Naive/central-memory-like	Naive panel with annotation markers removed	4	-0.0197820361262352	-0.0121825255434805	0.492387149833958	0.450288760328927	0.519486531986532	0.625
+Primary tumour after candidate doublet exclusion	Naive/central-memory-like	Memory panel with annotation markers removed	4	-0.110070745036442	-0.138182356488679	0.405734580734581	0.343771043771044	0.553555548894418	0.25
+Primary tumour after candidate doublet exclusion	Naive/central-memory-like	Terminal-exhaustion panel with annotation markers removed	4	0.0125492968698826	0.0211749041743243	0.505164277479479	0.492307692307692	0.515151515151515	0.5
+Primary tumour after candidate doublet exclusion	Central-memory-like	Progenitor marker panel	4	0.0282499593385926	0.0186726550875464	0.53236773316338	0.471174803836094	0.622727272727273	0.5
+Primary tumour after candidate doublet exclusion	Central-memory-like	Naive marker panel	4	0.0181380423153138	0.0373129366718749	0.53930140502901	0.418755448997385	0.58219696969697	0.75
+Primary tumour after candidate doublet exclusion	Central-memory-like	Memory marker panel	4	-0.12818799831595	-0.155994442061656	0.386857493373451	0.323888404533566	0.558961440155931	0.25
+Primary tumour after candidate doublet exclusion	Central-memory-like	Terminal-exhaustion marker panel	4	-0.0198257540126513	-0.010276462385199	0.473706275924018	0.428289992119779	0.524033245683394	0.5
+Primary tumour after candidate doublet exclusion	Central-memory-like	Progenitor panel with annotation markers removed	4	0.0414536551336167	0.0440528652709131	0.528233571519353	0.498365300784656	0.564015151515152	0.25
+Primary tumour after candidate doublet exclusion	Central-memory-like	Naive panel with annotation markers removed	4	0.0199260747431181	0.0357301036439925	0.517808044832753	0.46757258702168	0.536742424242424	0.5
+Primary tumour after candidate doublet exclusion	Central-memory-like	Memory panel with annotation markers removed	4	-0.0918540229649865	-0.136827816302781	0.429073462618418	0.328787878787879	0.567364801500469	0.375
+Primary tumour after candidate doublet exclusion	Central-memory-like	Terminal-exhaustion panel with annotation markers removed	4	-0.0209880192932947	-0.0283940904302017	0.492995431743672	0.482860520094563	0.515151515151515	0.375
+Primary tumour after candidate doublet exclusion	Early exhaustion	Progenitor marker panel	3	-0.134600824005647	-0.143667531590241	0.347313396547532	0.311936936936937	0.407844401461423	0.25
+Primary tumour after candidate doublet exclusion	Early exhaustion	Naive marker panel	3	0.124210066838257	0.050516862721228	0.528528528528529	0.513518160326671	0.805008509603696	0.25
+Primary tumour after candidate doublet exclusion	Early exhaustion	Memory marker panel	3	0.35779649173844	0.121525417198898	0.567999140339566	0.521396396396396	0.975808412351082	0.25
+Primary tumour after candidate doublet exclusion	Early exhaustion	Terminal-exhaustion marker panel	3	0.0108670302794509	0.0166068155863757	0.501501501501502	0.479333819596402	0.52856221792392	0.5
+Primary tumour after candidate doublet exclusion	Early exhaustion	Progenitor panel with annotation markers removed	3	-0.338977802680652	-0.354852608244105	0.278528528528529	0.219912472647702	0.345239630346013	0.25
+Primary tumour after candidate doublet exclusion	Early exhaustion	Naive panel with annotation markers removed	3	0.0507823422302428	0.0572301210345302	0.515765765765766	0.471287341500107	0.573668854850474	0.5
+Primary tumour after candidate doublet exclusion	Early exhaustion	Memory panel with annotation markers removed	3	0.0822779756918981	-0.0598030368186733	0.439243498817967	0.375750750750751	0.844517383904693	1
+Primary tumour after candidate doublet exclusion	Early exhaustion	Terminal-exhaustion panel with annotation markers removed	3	0.0207773098334711	0.0180121386085141	0.50656455142232	0.5	0.515151515151515	0.5
+Primary tumour after candidate doublet exclusion	Terminal exhaustion	Progenitor marker panel	4	0.0499773073106899	0.0507093083881459	0.559029788785946	0.484234234234234	0.637771260997068	0.375
+Primary tumour after candidate doublet exclusion	Terminal exhaustion	Naive marker panel	4	0.130634524433441	0.114831966146871	0.615963077439141	0.492922776148583	0.759221631759925	0.125
+Primary tumour after candidate doublet exclusion	Terminal exhaustion	Memory marker panel	4	0.511696504814565	0.457310159028941	0.808404567292694	0.58445945945946	0.965145357924351	0.125
+Primary tumour after candidate doublet exclusion	Terminal exhaustion	Terminal-exhaustion marker panel	4	-0.0146541043692754	-0.0127540394071521	0.473793607437225	0.439199749921851	0.476559139784946	0.125
+Primary tumour after candidate doublet exclusion	Terminal exhaustion	Progenitor panel with annotation markers removed	4	0.03505005344402	0.0180845021075994	0.519741076001144	0.484797297297297	0.601133919843597	0.5
+Primary tumour after candidate doublet exclusion	Terminal exhaustion	Naive panel with annotation markers removed	4	0.0856572638535373	0.0976860244186237	0.543803910293272	0.450068426197459	0.613472960300094	0.375
+Primary tumour after candidate doublet exclusion	Terminal exhaustion	Memory panel with annotation markers removed	4	0.437072811359575	0.390216701317214	0.763849545558537	0.588963963963964	0.926852141294154	0.125
+Primary tumour after candidate doublet exclusion	Terminal exhaustion	Terminal-exhaustion panel with annotation markers removed	4	-0.00595288788051747	-0.0151058928048044	0.495460992907801	0.488551109721788	0.515151515151515	1

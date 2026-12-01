@@ -1,0 +1,8 @@
+cohort	variable	group	n	events	censored	check_n	check_deaths
+"main_classic_HCC"	"tpex_group"	"Low"	178	74	104	178	74
+"main_classic_HCC"	"tpex_group"	"High"	177	55	122	177	55
+"main_classic_HCC"	"cxcl13_group"	"Low"	178	65	113	178	65
+"main_classic_HCC"	"cxcl13_group"	"High"	177	64	113	177	64
+"main_classic_HCC"	"combined_three_group"	"Both Low"	72	29	43	72	29
+"main_classic_HCC"	"combined_three_group"	"Mixed"	212	81	131	212	81
+"main_classic_HCC"	"combined_three_group"	"Both High"	71	19	52	71	19

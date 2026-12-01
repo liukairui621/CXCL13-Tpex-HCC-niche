@@ -1,0 +1,8 @@
+Cohort	Variable	Response group	N	Events	Censored patients
+main classic HCC	tpex group	Low	178	74	104
+main classic HCC	tpex group	High	177	55	122
+main classic HCC	cxcl13 group	Low	178	65	113
+main classic HCC	cxcl13 group	High	177	64	113
+main classic HCC	combined three group	Both Low	72	29	43
+main classic HCC	combined three group	Mixed	212	81	131
+main classic HCC	combined three group	Both High	71	19	52

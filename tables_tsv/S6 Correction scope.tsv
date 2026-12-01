@@ -1,0 +1,11 @@
+Multiple-testing family	Analysis population
+Three patient-level spatial direction tests	Three disjoint adjusted next-neighbor pair sign tests across seven sections
+Spatial association sensitivity analyses	Other same/next-neighbor sign tests and equal-patient mean conditional spatial null
+Pathological response and leave-one-patient-out analyses	Score comparisons of specimen means by pathological response, including all leave-one-patient-out sensitivity
+Tumour donor-paired marker comparisons	Tumor-only paired tests of literature-guided panels after excluding original marker genes
+Marker panel sensitivity analyses	Tumor-only full panels and paired tumor-only panels after candidate doublet removal
+Three primary nested Cox comparisons	Three nested LRT on identical age-sex-stage complete cases
+Cox model sensitivity comparisons	Nested LRT for grade, stage strata, nonlinearity and additional prognostic comparisons
+Score-level Cox Wald tests	Score-level Wald tests for Cox models, excluding baseline covariate diagnostics
+Two common-background scores in four response cohorts	Common rank background Tpex and CXCL13-associated exhaustion in four cohorts
+Response score and comparator sensitivity analyses	Cohort-specific, disjoint, combined, comparator and NanoString endpoint and normalization sensitivity

@@ -1,0 +1,9 @@
+Cohort	Endpoint	Score	Responders	Nonresponders	Empirical AUC	AUC lower 95% limit	AUC upper 95% limit	Nominal P	BH q within analysis family	BH q across all score tests
+GSE140901	PR versus PD	Tpex-like	6	8	0.479166666667	0.166145833333	0.791666666667	0.949716949717	1	1
+GSE140901	PR versus PD	CXCL13-associated exhaustion	6	8	0.875	0.625	1	0.01998001998	0.15984015984	0.150859090909
+GSE215011	Published responder versus nonresponder groups	Tpex-like	5	5	0.36	0	0.8	0.547619047619	0.87619047619	0.754741438122
+GSE215011	Published responder versus nonresponder groups	CXCL13-associated exhaustion	5	5	0.32	0	0.72	0.420634920635	0.84126984127	0.681230292342
+GSE279750	Published responder versus nonresponder groups	Tpex-like	6	4	0.583333333333	0.166666666667	0.958333333333	0.761904761905	1	0.949988112574
+GSE279750	Published responder versus nonresponder groups	CXCL13-associated exhaustion	6	4	0.5	0	0.875	1	1	1
+GSE202069	Published responder versus nonresponder groups	Tpex-like	8	9	0.25	0	0.541666666667	0.0927190456602	0.370108323051	0.362335216572
+GSE202069	Published responder versus nonresponder groups	CXCL13-associated exhaustion	8	9	0.722222222222	0.430555555556	0.944444444444	0.138790621144	0.370108323051	0.366803784452

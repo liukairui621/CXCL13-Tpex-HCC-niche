@@ -1,0 +1,62 @@
+cohort	sample_id	gsm	response_label	group	primary_included	label_source	treatment	biopsy_timing	criteria	publisher_sheet_row	expression_path
+GSE140901	S01	GSM4190059	PD	NR	True	GEO best_response and RCC GSM	anti-PD-1/PD-L1 based ICI, potentially combination	pretreatment	GEO best response PR/SD/PD	NA	data/GSE140901/rcc_files/GSM4190059_20181004_20181004_cancerimmune_01-1_01.RCC.gz
+GSE140901	S02	GSM4190060	SD	NR	False	GEO best_response and RCC GSM	anti-PD-1/PD-L1 based ICI, potentially combination	pretreatment	GEO best response PR/SD/PD	NA	data/GSE140901/rcc_files/GSM4190060_20181004_20181004_cancerimmune_02-2_02.RCC.gz
+GSE140901	S03	GSM4190061	PD	NR	True	GEO best_response and RCC GSM	anti-PD-1/PD-L1 based ICI, potentially combination	pretreatment	GEO best response PR/SD/PD	NA	data/GSE140901/rcc_files/GSM4190061_20181004_20181004_cancerimmune_03-3_03.RCC.gz
+GSE140901	S06	GSM4190062	PD	NR	True	GEO best_response and RCC GSM	anti-PD-1/PD-L1 based ICI, potentially combination	pretreatment	GEO best response PR/SD/PD	NA	data/GSE140901/rcc_files/GSM4190062_20181004_20181004_cancerimmune_04-6_04.RCC.gz
+GSE140901	S08	GSM4190063	PR	R	True	GEO best_response and RCC GSM	anti-PD-1/PD-L1 based ICI, potentially combination	pretreatment	GEO best response PR/SD/PD	NA	data/GSE140901/rcc_files/GSM4190063_20180823_20180823-Ou_01-8_01.RCC.gz
+GSE140901	S10	GSM4190064	SD	NR	False	GEO best_response and RCC GSM	anti-PD-1/PD-L1 based ICI, potentially combination	pretreatment	GEO best response PR/SD/PD	NA	data/GSE140901/rcc_files/GSM4190064_20181004_20181004_cancerimmune_05-10_05.RCC.gz
+GSE140901	S11	GSM4190065	PR	R	True	GEO best_response and RCC GSM	anti-PD-1/PD-L1 based ICI, potentially combination	pretreatment	GEO best response PR/SD/PD	NA	data/GSE140901/rcc_files/GSM4190065_20180823_20180823-Ou_02-11_02.RCC.gz
+GSE140901	S12	GSM4190066	SD	NR	False	GEO best_response and RCC GSM	anti-PD-1/PD-L1 based ICI, potentially combination	pretreatment	GEO best response PR/SD/PD	NA	data/GSE140901/rcc_files/GSM4190066_20181004_20181004_cancerimmune_06-12_06.RCC.gz
+GSE140901	S14	GSM4190067	PD	NR	True	GEO best_response and RCC GSM	anti-PD-1/PD-L1 based ICI, potentially combination	pretreatment	GEO best response PR/SD/PD	NA	data/GSE140901/rcc_files/GSM4190067_20180823_20180823-Ou_03-14_03.RCC.gz
+GSE140901	S16	GSM4190068	SD	NR	False	GEO best_response and RCC GSM	anti-PD-1/PD-L1 based ICI, potentially combination	pretreatment	GEO best response PR/SD/PD	NA	data/GSE140901/rcc_files/GSM4190068_20181004_20181004_cancerimmune_07-16_07.RCC.gz
+GSE140901	S17	GSM4190069	PD	NR	True	GEO best_response and RCC GSM	anti-PD-1/PD-L1 based ICI, potentially combination	pretreatment	GEO best response PR/SD/PD	NA	data/GSE140901/rcc_files/GSM4190069_20181004_20181004_cancerimmune_08-17_08.RCC.gz
+GSE140901	S18	GSM4190070	PR	R	True	GEO best_response and RCC GSM	anti-PD-1/PD-L1 based ICI, potentially combination	pretreatment	GEO best response PR/SD/PD	NA	data/GSE140901/rcc_files/GSM4190070_20180823_20180823-Ou_04-18_04.RCC.gz
+GSE140901	S19	GSM4190071	PR	R	True	GEO best_response and RCC GSM	anti-PD-1/PD-L1 based ICI, potentially combination	pretreatment	GEO best response PR/SD/PD	NA	data/GSE140901/rcc_files/GSM4190071_20180823_20180823-Ou_05-19_05.RCC.gz
+GSE140901	S20	GSM4190072	SD	NR	False	GEO best_response and RCC GSM	anti-PD-1/PD-L1 based ICI, potentially combination	pretreatment	GEO best response PR/SD/PD	NA	data/GSE140901/rcc_files/GSM4190072_20180823_20180823-Ou_06-20_06.RCC.gz
+GSE140901	S21	GSM4190073	SD	NR	False	GEO best_response and RCC GSM	anti-PD-1/PD-L1 based ICI, potentially combination	pretreatment	GEO best response PR/SD/PD	NA	data/GSE140901/rcc_files/GSM4190073_20181004_20181004_cancerimmune_09-21_09.RCC.gz
+GSE140901	S22	GSM4190074	PR	R	True	GEO best_response and RCC GSM	anti-PD-1/PD-L1 based ICI, potentially combination	pretreatment	GEO best response PR/SD/PD	NA	data/GSE140901/rcc_files/GSM4190074_20180823_20180823-Ou_07-22_07.RCC.gz
+GSE140901	S23	GSM4190075	PD	NR	True	GEO best_response and RCC GSM	anti-PD-1/PD-L1 based ICI, potentially combination	pretreatment	GEO best response PR/SD/PD	NA	data/GSE140901/rcc_files/GSM4190075_20180823_20180823-Ou_08-23_08.RCC.gz
+GSE140901	S24	GSM4190076	SD	NR	False	GEO best_response and RCC GSM	anti-PD-1/PD-L1 based ICI, potentially combination	pretreatment	GEO best response PR/SD/PD	NA	data/GSE140901/rcc_files/GSM4190076_20180823_20180823-Ou_09-24_09.RCC.gz
+GSE140901	S25	GSM4190077	SD	NR	False	GEO best_response and RCC GSM	anti-PD-1/PD-L1 based ICI, potentially combination	pretreatment	GEO best response PR/SD/PD	NA	data/GSE140901/rcc_files/GSM4190077_20181004_20181004_cancerimmune_10-25_10.RCC.gz
+GSE140901	S26	GSM4190078	SD	NR	False	GEO best_response and RCC GSM	anti-PD-1/PD-L1 based ICI, potentially combination	pretreatment	GEO best response PR/SD/PD	NA	data/GSE140901/rcc_files/GSM4190078_20181004_20181004_cancerimmune_11-26_11.RCC.gz
+GSE140901	S27	GSM4190079	PD	NR	True	GEO best_response and RCC GSM	anti-PD-1/PD-L1 based ICI, potentially combination	pretreatment	GEO best response PR/SD/PD	NA	data/GSE140901/rcc_files/GSM4190079_20180823_20180823-Ou_10-27_10.RCC.gz
+GSE140901	S29	GSM4190080	SD	NR	False	GEO best_response and RCC GSM	anti-PD-1/PD-L1 based ICI, potentially combination	pretreatment	GEO best response PR/SD/PD	NA	data/GSE140901/rcc_files/GSM4190080_20181004_20181004_cancerimmune_12-29_12.RCC.gz
+GSE140901	S30	GSM4190081	PR	R	True	GEO best_response and RCC GSM	anti-PD-1/PD-L1 based ICI, potentially combination	pretreatment	GEO best response PR/SD/PD	NA	data/GSE140901/rcc_files/GSM4190081_20180823_20180823-Ou_11-30_11.RCC.gz
+GSE140901	S31	GSM4190082	PD	NR	True	GEO best_response and RCC GSM	anti-PD-1/PD-L1 based ICI, potentially combination	pretreatment	GEO best response PR/SD/PD	NA	data/GSE140901/rcc_files/GSM4190082_20180823_20180823-Ou_12-31_12.RCC.gz
+GSE202069	PT1	GSM6093790	Responders	R	True	Li et al. Supplemental Table S1 RECIST.Response, confirmed GEO PD1 and TPM	anti-PD-1	UNKNOWN	RECIST group from publication	10	NA
+GSE202069	PT10	GSM6093782	Responders	R	True	Li et al. Supplemental Table S1 RECIST.Response, confirmed GEO PD1 and TPM	anti-PD-1	UNKNOWN	RECIST group from publication	5	NA
+GSE202069	PT11	GSM6093783	Non-responders	NR	True	Li et al. Supplemental Table S1 RECIST.Response, confirmed GEO PD1 and TPM	anti-PD-1	UNKNOWN	RECIST group from publication	24	NA
+GSE202069	PT14	GSM6093784	Non-responders	NR	True	Li et al. Supplemental Table S1 RECIST.Response, confirmed GEO PD1 and TPM	anti-PD-1	UNKNOWN	RECIST group from publication	41	NA
+GSE202069	PT15	GSM6093785	Responders	R	True	Li et al. Supplemental Table S1 RECIST.Response, confirmed GEO PD1 and TPM	anti-PD-1	UNKNOWN	RECIST group from publication	6	NA
+GSE202069	PT16	GSM6093786	Responders	R	True	Li et al. Supplemental Table S1 RECIST.Response, confirmed GEO PD1 and TPM	anti-PD-1	UNKNOWN	RECIST group from publication	4	NA
+GSE202069	PT17	GSM6093787	Non-responders	NR	True	Li et al. Supplemental Table S1 RECIST.Response, confirmed GEO PD1 and TPM	anti-PD-1	UNKNOWN	RECIST group from publication	12	NA
+GSE202069	PT18	GSM6093788	Non-responders	NR	True	Li et al. Supplemental Table S1 RECIST.Response, confirmed GEO PD1 and TPM	anti-PD-1	UNKNOWN	RECIST group from publication	11	NA
+GSE202069	PT19	GSM6093789	Responders	R	True	Li et al. Supplemental Table S1 RECIST.Response, confirmed GEO PD1 and TPM	anti-PD-1	UNKNOWN	RECIST group from publication	8	NA
+GSE202069	PT2	GSM6093791	Responders	R	True	Li et al. Supplemental Table S1 RECIST.Response, confirmed GEO PD1 and TPM	anti-PD-1	UNKNOWN	RECIST group from publication	23	NA
+GSE202069	PT3	GSM6093792	Non-responders	NR	True	Li et al. Supplemental Table S1 RECIST.Response, confirmed GEO PD1 and TPM	anti-PD-1	UNKNOWN	RECIST group from publication	43	NA
+GSE202069	PT4	GSM6093793	Non-responders	NR	True	Li et al. Supplemental Table S1 RECIST.Response, confirmed GEO PD1 and TPM	anti-PD-1	UNKNOWN	RECIST group from publication	42	NA
+GSE202069	PT5	GSM6093794	Non-responders	NR	True	Li et al. Supplemental Table S1 RECIST.Response, confirmed GEO PD1 and TPM	anti-PD-1	UNKNOWN	RECIST group from publication	22	NA
+GSE202069	PT6	GSM6093795	Responders	R	True	Li et al. Supplemental Table S1 RECIST.Response, confirmed GEO PD1 and TPM	anti-PD-1	UNKNOWN	RECIST group from publication	7	NA
+GSE202069	PT7	GSM6093796	Responders	R	True	Li et al. Supplemental Table S1 RECIST.Response, confirmed GEO PD1 and TPM	anti-PD-1	UNKNOWN	RECIST group from publication	9	NA
+GSE202069	PT8	GSM6093797	Non-responders	NR	True	Li et al. Supplemental Table S1 RECIST.Response, confirmed GEO PD1 and TPM	anti-PD-1	UNKNOWN	RECIST group from publication	25	NA
+GSE202069	ST8	GSM6093820	Non-responders	NR	True	Li et al. Supplemental Table S1 RECIST.Response, confirmed GEO PD1 and TPM	anti-PD-1	UNKNOWN	RECIST group from publication	26	NA
+GSE215011	A11_385T	GSM6619965	Nonresponder	NR	True	GEO group/title; Liu et al. clinical cohort	nivolumab	pretreatment	mRECIST, interval UNKNOWN	NA	NA
+GSE215011	A12_949T	GSM6619967	Nonresponder	NR	True	GEO group/title; Liu et al. clinical cohort	nivolumab	pretreatment	mRECIST, interval UNKNOWN	NA	NA
+GSE215011	A16_557T	GSM6619968	Nonresponder	NR	True	GEO group/title; Liu et al. clinical cohort	nivolumab	pretreatment	mRECIST, interval UNKNOWN	NA	NA
+GSE215011	A17_152T	GSM6619966	Nonresponder	NR	True	GEO group/title; Liu et al. clinical cohort	nivolumab	pretreatment	mRECIST, interval UNKNOWN	NA	NA
+GSE215011	A18_440T	GSM6619959	Responder	R	True	GEO group/title; Liu et al. clinical cohort	nivolumab	pretreatment	mRECIST, interval UNKNOWN	NA	NA
+GSE215011	A19_121T	GSM6619962	Responder	R	True	GEO group/title; Liu et al. clinical cohort	nivolumab	pretreatment	mRECIST, interval UNKNOWN	NA	NA
+GSE215011	A19_16T	GSM6619964	Nonresponder	NR	True	GEO group/title; Liu et al. clinical cohort	nivolumab	pretreatment	mRECIST, interval UNKNOWN	NA	NA
+GSE215011	A19_171T	GSM6619961	Responder	R	True	GEO group/title; Liu et al. clinical cohort	nivolumab	pretreatment	mRECIST, interval UNKNOWN	NA	NA
+GSE215011	A19_174T	GSM6619960	Responder	R	True	GEO group/title; Liu et al. clinical cohort	nivolumab	pretreatment	mRECIST, interval UNKNOWN	NA	NA
+GSE215011	A19_1T	GSM6619963	Responder	R	True	GEO group/title; Liu et al. clinical cohort	nivolumab	pretreatment	mRECIST, interval UNKNOWN	NA	NA
+GSE279750	NR1	GSM8579621	Nonresponder1	NR	True	GEO patient/title; drug from study	anti-PD-L1	UNKNOWN	GEO response class	NA	NA
+GSE279750	NR2	GSM8579622	Nonresponder2	NR	True	GEO patient/title; drug from study	anti-PD-L1	UNKNOWN	GEO response class	NA	NA
+GSE279750	NR3	GSM8579623	Nonresponder3	NR	True	GEO patient/title; drug from study	anti-PD-L1	UNKNOWN	GEO response class	NA	NA
+GSE279750	NR4	GSM8579624	Nonresponder4	NR	True	GEO patient/title; drug from study	anti-PD-L1	UNKNOWN	GEO response class	NA	NA
+GSE279750	R1	GSM8579625	Responder1	R	True	GEO patient/title; drug from study	anti-PD-L1	UNKNOWN	GEO response class	NA	NA
+GSE279750	R2	GSM8579626	Responder2	R	True	GEO patient/title; drug from study	anti-PD-L1	UNKNOWN	GEO response class	NA	NA
+GSE279750	R3	GSM8579627	Responder3	R	True	GEO patient/title; drug from study	anti-PD-L1	UNKNOWN	GEO response class	NA	NA
+GSE279750	R4	GSM8579628	Responder4	R	True	GEO patient/title; drug from study	anti-PD-L1	UNKNOWN	GEO response class	NA	NA
+GSE279750	R5	GSM8579629	Responder5	R	True	GEO patient/title; drug from study	anti-PD-L1	UNKNOWN	GEO response class	NA	NA
+GSE279750	R6	GSM8579630	Responder6	R	True	GEO patient/title; drug from study	anti-PD-L1	UNKNOWN	GEO response class	NA	NA

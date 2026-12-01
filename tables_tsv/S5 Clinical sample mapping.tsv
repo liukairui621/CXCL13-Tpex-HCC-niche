@@ -1,0 +1,62 @@
+Cohort	Sample	GEO sample accession	Published response label	Response group	Primary included	Label source	Treatment	Sampling time relative to therapy	Response criteria	Published worksheet row
+GSE140901	S01	GSM4190059	PD	NR	Yes	GEO best response and RCC GSM	anti-PD-1/PD-L1 based ICI, potentially combination	pretreatment	GEO best response PR/SD/PD	NA
+GSE140901	S02	GSM4190060	SD	NR	No	GEO best response and RCC GSM	anti-PD-1/PD-L1 based ICI, potentially combination	pretreatment	GEO best response PR/SD/PD	NA
+GSE140901	S03	GSM4190061	PD	NR	Yes	GEO best response and RCC GSM	anti-PD-1/PD-L1 based ICI, potentially combination	pretreatment	GEO best response PR/SD/PD	NA
+GSE140901	S06	GSM4190062	PD	NR	Yes	GEO best response and RCC GSM	anti-PD-1/PD-L1 based ICI, potentially combination	pretreatment	GEO best response PR/SD/PD	NA
+GSE140901	S08	GSM4190063	PR	R	Yes	GEO best response and RCC GSM	anti-PD-1/PD-L1 based ICI, potentially combination	pretreatment	GEO best response PR/SD/PD	NA
+GSE140901	S10	GSM4190064	SD	NR	No	GEO best response and RCC GSM	anti-PD-1/PD-L1 based ICI, potentially combination	pretreatment	GEO best response PR/SD/PD	NA
+GSE140901	S11	GSM4190065	PR	R	Yes	GEO best response and RCC GSM	anti-PD-1/PD-L1 based ICI, potentially combination	pretreatment	GEO best response PR/SD/PD	NA
+GSE140901	S12	GSM4190066	SD	NR	No	GEO best response and RCC GSM	anti-PD-1/PD-L1 based ICI, potentially combination	pretreatment	GEO best response PR/SD/PD	NA
+GSE140901	S14	GSM4190067	PD	NR	Yes	GEO best response and RCC GSM	anti-PD-1/PD-L1 based ICI, potentially combination	pretreatment	GEO best response PR/SD/PD	NA
+GSE140901	S16	GSM4190068	SD	NR	No	GEO best response and RCC GSM	anti-PD-1/PD-L1 based ICI, potentially combination	pretreatment	GEO best response PR/SD/PD	NA
+GSE140901	S17	GSM4190069	PD	NR	Yes	GEO best response and RCC GSM	anti-PD-1/PD-L1 based ICI, potentially combination	pretreatment	GEO best response PR/SD/PD	NA
+GSE140901	S18	GSM4190070	PR	R	Yes	GEO best response and RCC GSM	anti-PD-1/PD-L1 based ICI, potentially combination	pretreatment	GEO best response PR/SD/PD	NA
+GSE140901	S19	GSM4190071	PR	R	Yes	GEO best response and RCC GSM	anti-PD-1/PD-L1 based ICI, potentially combination	pretreatment	GEO best response PR/SD/PD	NA
+GSE140901	S20	GSM4190072	SD	NR	No	GEO best response and RCC GSM	anti-PD-1/PD-L1 based ICI, potentially combination	pretreatment	GEO best response PR/SD/PD	NA
+GSE140901	S21	GSM4190073	SD	NR	No	GEO best response and RCC GSM	anti-PD-1/PD-L1 based ICI, potentially combination	pretreatment	GEO best response PR/SD/PD	NA
+GSE140901	S22	GSM4190074	PR	R	Yes	GEO best response and RCC GSM	anti-PD-1/PD-L1 based ICI, potentially combination	pretreatment	GEO best response PR/SD/PD	NA
+GSE140901	S23	GSM4190075	PD	NR	Yes	GEO best response and RCC GSM	anti-PD-1/PD-L1 based ICI, potentially combination	pretreatment	GEO best response PR/SD/PD	NA
+GSE140901	S24	GSM4190076	SD	NR	No	GEO best response and RCC GSM	anti-PD-1/PD-L1 based ICI, potentially combination	pretreatment	GEO best response PR/SD/PD	NA
+GSE140901	S25	GSM4190077	SD	NR	No	GEO best response and RCC GSM	anti-PD-1/PD-L1 based ICI, potentially combination	pretreatment	GEO best response PR/SD/PD	NA
+GSE140901	S26	GSM4190078	SD	NR	No	GEO best response and RCC GSM	anti-PD-1/PD-L1 based ICI, potentially combination	pretreatment	GEO best response PR/SD/PD	NA
+GSE140901	S27	GSM4190079	PD	NR	Yes	GEO best response and RCC GSM	anti-PD-1/PD-L1 based ICI, potentially combination	pretreatment	GEO best response PR/SD/PD	NA
+GSE140901	S29	GSM4190080	SD	NR	No	GEO best response and RCC GSM	anti-PD-1/PD-L1 based ICI, potentially combination	pretreatment	GEO best response PR/SD/PD	NA
+GSE140901	S30	GSM4190081	PR	R	Yes	GEO best response and RCC GSM	anti-PD-1/PD-L1 based ICI, potentially combination	pretreatment	GEO best response PR/SD/PD	NA
+GSE140901	S31	GSM4190082	PD	NR	Yes	GEO best response and RCC GSM	anti-PD-1/PD-L1 based ICI, potentially combination	pretreatment	GEO best response PR/SD/PD	NA
+GSE202069	PT1	GSM6093790	Responders	R	Yes	Li et al. Supplemental Table S1 RECIST.Response, confirmed GEO PD1 and TPM	anti-PD-1	Unknown	RECIST group from publication	10
+GSE202069	PT10	GSM6093782	Responders	R	Yes	Li et al. Supplemental Table S1 RECIST.Response, confirmed GEO PD1 and TPM	anti-PD-1	Unknown	RECIST group from publication	5
+GSE202069	PT11	GSM6093783	Non-responders	NR	Yes	Li et al. Supplemental Table S1 RECIST.Response, confirmed GEO PD1 and TPM	anti-PD-1	Unknown	RECIST group from publication	24
+GSE202069	PT14	GSM6093784	Non-responders	NR	Yes	Li et al. Supplemental Table S1 RECIST.Response, confirmed GEO PD1 and TPM	anti-PD-1	Unknown	RECIST group from publication	41
+GSE202069	PT15	GSM6093785	Responders	R	Yes	Li et al. Supplemental Table S1 RECIST.Response, confirmed GEO PD1 and TPM	anti-PD-1	Unknown	RECIST group from publication	6
+GSE202069	PT16	GSM6093786	Responders	R	Yes	Li et al. Supplemental Table S1 RECIST.Response, confirmed GEO PD1 and TPM	anti-PD-1	Unknown	RECIST group from publication	4
+GSE202069	PT17	GSM6093787	Non-responders	NR	Yes	Li et al. Supplemental Table S1 RECIST.Response, confirmed GEO PD1 and TPM	anti-PD-1	Unknown	RECIST group from publication	12
+GSE202069	PT18	GSM6093788	Non-responders	NR	Yes	Li et al. Supplemental Table S1 RECIST.Response, confirmed GEO PD1 and TPM	anti-PD-1	Unknown	RECIST group from publication	11
+GSE202069	PT19	GSM6093789	Responders	R	Yes	Li et al. Supplemental Table S1 RECIST.Response, confirmed GEO PD1 and TPM	anti-PD-1	Unknown	RECIST group from publication	8
+GSE202069	PT2	GSM6093791	Responders	R	Yes	Li et al. Supplemental Table S1 RECIST.Response, confirmed GEO PD1 and TPM	anti-PD-1	Unknown	RECIST group from publication	23
+GSE202069	PT3	GSM6093792	Non-responders	NR	Yes	Li et al. Supplemental Table S1 RECIST.Response, confirmed GEO PD1 and TPM	anti-PD-1	Unknown	RECIST group from publication	43
+GSE202069	PT4	GSM6093793	Non-responders	NR	Yes	Li et al. Supplemental Table S1 RECIST.Response, confirmed GEO PD1 and TPM	anti-PD-1	Unknown	RECIST group from publication	42
+GSE202069	PT5	GSM6093794	Non-responders	NR	Yes	Li et al. Supplemental Table S1 RECIST.Response, confirmed GEO PD1 and TPM	anti-PD-1	Unknown	RECIST group from publication	22
+GSE202069	PT6	GSM6093795	Responders	R	Yes	Li et al. Supplemental Table S1 RECIST.Response, confirmed GEO PD1 and TPM	anti-PD-1	Unknown	RECIST group from publication	7
+GSE202069	PT7	GSM6093796	Responders	R	Yes	Li et al. Supplemental Table S1 RECIST.Response, confirmed GEO PD1 and TPM	anti-PD-1	Unknown	RECIST group from publication	9
+GSE202069	PT8	GSM6093797	Non-responders	NR	Yes	Li et al. Supplemental Table S1 RECIST.Response, confirmed GEO PD1 and TPM	anti-PD-1	Unknown	RECIST group from publication	25
+GSE202069	ST8	GSM6093820	Non-responders	NR	Yes	Li et al. Supplemental Table S1 RECIST.Response, confirmed GEO PD1 and TPM	anti-PD-1	Unknown	RECIST group from publication	26
+GSE215011	A11_385T	GSM6619965	Nonresponder	NR	Yes	GEO group/title; Liu et al. clinical cohort	nivolumab	pretreatment	mRECIST, interval UNKNOWN	NA
+GSE215011	A12_949T	GSM6619967	Nonresponder	NR	Yes	GEO group/title; Liu et al. clinical cohort	nivolumab	pretreatment	mRECIST, interval UNKNOWN	NA
+GSE215011	A16_557T	GSM6619968	Nonresponder	NR	Yes	GEO group/title; Liu et al. clinical cohort	nivolumab	pretreatment	mRECIST, interval UNKNOWN	NA
+GSE215011	A17_152T	GSM6619966	Nonresponder	NR	Yes	GEO group/title; Liu et al. clinical cohort	nivolumab	pretreatment	mRECIST, interval UNKNOWN	NA
+GSE215011	A18_440T	GSM6619959	Responder	R	Yes	GEO group/title; Liu et al. clinical cohort	nivolumab	pretreatment	mRECIST, interval UNKNOWN	NA
+GSE215011	A19_121T	GSM6619962	Responder	R	Yes	GEO group/title; Liu et al. clinical cohort	nivolumab	pretreatment	mRECIST, interval UNKNOWN	NA
+GSE215011	A19_16T	GSM6619964	Nonresponder	NR	Yes	GEO group/title; Liu et al. clinical cohort	nivolumab	pretreatment	mRECIST, interval UNKNOWN	NA
+GSE215011	A19_171T	GSM6619961	Responder	R	Yes	GEO group/title; Liu et al. clinical cohort	nivolumab	pretreatment	mRECIST, interval UNKNOWN	NA
+GSE215011	A19_174T	GSM6619960	Responder	R	Yes	GEO group/title; Liu et al. clinical cohort	nivolumab	pretreatment	mRECIST, interval UNKNOWN	NA
+GSE215011	A19_1T	GSM6619963	Responder	R	Yes	GEO group/title; Liu et al. clinical cohort	nivolumab	pretreatment	mRECIST, interval UNKNOWN	NA
+GSE279750	NR1	GSM8579621	Nonresponder1	NR	Yes	GEO patient/title; drug from study	anti-PD-L1	Unknown	GEO response class	NA
+GSE279750	NR2	GSM8579622	Nonresponder2	NR	Yes	GEO patient/title; drug from study	anti-PD-L1	Unknown	GEO response class	NA
+GSE279750	NR3	GSM8579623	Nonresponder3	NR	Yes	GEO patient/title; drug from study	anti-PD-L1	Unknown	GEO response class	NA
+GSE279750	NR4	GSM8579624	Nonresponder4	NR	Yes	GEO patient/title; drug from study	anti-PD-L1	Unknown	GEO response class	NA
+GSE279750	R1	GSM8579625	Responder1	R	Yes	GEO patient/title; drug from study	anti-PD-L1	Unknown	GEO response class	NA
+GSE279750	R2	GSM8579626	Responder2	R	Yes	GEO patient/title; drug from study	anti-PD-L1	Unknown	GEO response class	NA
+GSE279750	R3	GSM8579627	Responder3	R	Yes	GEO patient/title; drug from study	anti-PD-L1	Unknown	GEO response class	NA
+GSE279750	R4	GSM8579628	Responder4	R	Yes	GEO patient/title; drug from study	anti-PD-L1	Unknown	GEO response class	NA
+GSE279750	R5	GSM8579629	Responder5	R	Yes	GEO patient/title; drug from study	anti-PD-L1	Unknown	GEO response class	NA
+GSE279750	R6	GSM8579630	Responder6	R	Yes	GEO patient/title; drug from study	anti-PD-L1	Unknown	GEO response class	NA

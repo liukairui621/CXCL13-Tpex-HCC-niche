@@ -1,0 +1,109 @@
+Gene	Score	Sign
+TCF7	Tpex-like	+
+SLAMF6	Tpex-like	+
+IL7R	Tpex-like	+
+CCR7	Tpex-like	+
+SELL	Tpex-like	+
+CD8A	Tpex-like	+
+CD8B	Tpex-like	+
+GZMB	Tpex-like	-
+PRF1	Tpex-like	-
+HAVCR2	Tpex-like	-
+TIGIT	Tpex-like	-
+CXCL13	CXCL13-associated exhaustion	+
+CXCR3	CXCL13-associated exhaustion	+
+LAG3	CXCL13-associated exhaustion	+
+PDCD1	CXCL13-associated exhaustion	+
+TOX	CXCL13-associated exhaustion	+
+TIGIT	CXCL13-associated exhaustion	+
+HAVCR2	CXCL13-associated exhaustion	+
+CCL19	TLS-related	+
+CCL21	TLS-related	+
+CXCL13	TLS-related	+
+LTB	TLS-related	+
+TNFSF13B	TLS-related	+
+CR2	TLS-related	+
+SELL	TLS-related	+
+CD19	TLS-related	+
+MS4A1	TLS-related	+
+SPP1	SPP1/TAM-related	+
+CD163	SPP1/TAM-related	+
+TREM2	SPP1/TAM-related	+
+LGALS3	SPP1/TAM-related	+
+FN1	SPP1/TAM-related	+
+VEGFA	SPP1/TAM-related	+
+TCF7	Tpex-like, shared genes removed	+
+SLAMF6	Tpex-like, shared genes removed	+
+IL7R	Tpex-like, shared genes removed	+
+CCR7	Tpex-like, shared genes removed	+
+CD8A	Tpex-like, shared genes removed	+
+CD8B	Tpex-like, shared genes removed	+
+GZMB	Tpex-like, shared genes removed	-
+PRF1	Tpex-like, shared genes removed	-
+CXCR3	CXCL13-associated exhaustion, shared genes removed	+
+LAG3	CXCL13-associated exhaustion, shared genes removed	+
+PDCD1	CXCL13-associated exhaustion, shared genes removed	+
+TOX	CXCL13-associated exhaustion, shared genes removed	+
+CCL19	TLS-related, shared genes removed	+
+CCL21	TLS-related, shared genes removed	+
+LTB	TLS-related, shared genes removed	+
+TNFSF13B	TLS-related, shared genes removed	+
+CR2	TLS-related, shared genes removed	+
+CD19	TLS-related, shared genes removed	+
+MS4A1	TLS-related, shared genes removed	+
+TCF7	Tpex-like, CD8A and CD8B removed	+
+SLAMF6	Tpex-like, CD8A and CD8B removed	+
+IL7R	Tpex-like, CD8A and CD8B removed	+
+CCR7	Tpex-like, CD8A and CD8B removed	+
+SELL	Tpex-like, CD8A and CD8B removed	+
+GZMB	Tpex-like, CD8A and CD8B removed	-
+PRF1	Tpex-like, CD8A and CD8B removed	-
+HAVCR2	Tpex-like, CD8A and CD8B removed	-
+TIGIT	Tpex-like, CD8A and CD8B removed	-
+CD8A	CD8A/CD8B	+
+CD8B	CD8A/CD8B	+
+CXCL13	CXCL13	+
+CD3D	T-cell transcript proxy	+
+CD3E	T-cell transcript proxy	+
+TRAC	T-cell transcript proxy	+
+CD79A	B-cell transcript proxy	+
+CD79B	B-cell transcript proxy	+
+CD22	B-cell transcript proxy	+
+PTPRC	Leukocyte transcript proxy	+
+CORO1A	Leukocyte transcript proxy	+
+LAPTM5	Leukocyte transcript proxy	+
+ACE2	ACE2	+
+RNASE1	RNASE1	+
+TCF7	Progenitor marker panel	+
+LEF1	Progenitor marker panel	+
+SLAMF6	Progenitor marker panel	+
+BTLA	Progenitor marker panel	+
+CD200	Progenitor marker panel	+
+XCL1	Progenitor marker panel	+
+CCR7	Naive marker panel	+
+SELL	Naive marker panel	+
+TCF7	Naive marker panel	+
+LEF1	Naive marker panel	+
+MAL	Naive marker panel	+
+NOSIP	Naive marker panel	+
+IL7R	Memory marker panel	+
+LTB	Memory marker panel	+
+GZMK	Memory marker panel	+
+CXCR3	Memory marker panel	+
+CD27	Memory marker panel	+
+PDCD1	Terminal-exhaustion marker panel	+
+TOX	Terminal-exhaustion marker panel	+
+HAVCR2	Terminal-exhaustion marker panel	+
+CTLA4	Terminal-exhaustion marker panel	+
+LAG3	Terminal-exhaustion marker panel	+
+ENTPD1	Terminal-exhaustion marker panel	+
+BTLA	Progenitor panel with annotation markers removed	+
+CD200	Progenitor panel with annotation markers removed	+
+XCL1	Progenitor panel with annotation markers removed	+
+MAL	Naive panel with annotation markers removed	+
+NOSIP	Naive panel with annotation markers removed	+
+LTB	Memory panel with annotation markers removed	+
+GZMK	Memory panel with annotation markers removed	+
+CXCR3	Memory panel with annotation markers removed	+
+CD27	Memory panel with annotation markers removed	+
+ENTPD1	Terminal-exhaustion panel with annotation markers removed	+

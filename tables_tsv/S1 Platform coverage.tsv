@@ -1,0 +1,51 @@
+Gene	Membership	Gse140901 endogenous	Gse202069	Tcga lihc	Gse149614	Ici common background	Gse215011	Gse279750	Hcc1r	Hcc2r	Hcc3r	Hcc4r	Hcc5nr	Hcc6nr	Hcc7nr
+ACE2	ACE2+	No	Yes	Yes	Yes	No	Yes	Yes	Yes	Yes	Yes	Yes	Yes	Yes	Yes
+BTLA	Progenitor marker panel+ | Progenitor panel with annotation markers removed+	Yes	Yes	Yes	Yes	Yes	Yes	Yes	Yes	Yes	Yes	Yes	Yes	Yes	Yes
+CCL19	TLS-related+ | TLS-related, shared genes removed+	Yes	Yes	Yes	Yes	Yes	Yes	Yes	Yes	Yes	Yes	Yes	Yes	Yes	Yes
+CCL21	TLS-related+ | TLS-related, shared genes removed+	Yes	Yes	Yes	Yes	Yes	Yes	Yes	Yes	Yes	Yes	Yes	Yes	Yes	Yes
+CCR7	Tpex-like+ | Tpex-like, shared genes removed+ | Tpex-like, CD8A and CD8B removed+ | Naive marker panel+	Yes	Yes	Yes	Yes	Yes	Yes	Yes	Yes	Yes	Yes	Yes	Yes	Yes	Yes
+CD163	SPP1/TAM-related+	Yes	Yes	Yes	Yes	Yes	Yes	Yes	Yes	Yes	Yes	Yes	Yes	Yes	Yes
+CD19	TLS-related+ | TLS-related, shared genes removed+	Yes	Yes	Yes	Yes	Yes	Yes	Yes	Yes	Yes	Yes	Yes	Yes	Yes	Yes
+CD200	Progenitor marker panel+ | Progenitor panel with annotation markers removed+	Yes	Yes	Yes	Yes	Yes	Yes	Yes	Yes	Yes	Yes	Yes	Yes	Yes	Yes
+CD22	B-cell transcript proxy+	Yes	Yes	Yes	Yes	Yes	Yes	Yes	Yes	Yes	Yes	Yes	Yes	Yes	Yes
+CD27	Memory marker panel+ | Memory panel with annotation markers removed+	Yes	Yes	Yes	Yes	Yes	Yes	Yes	Yes	Yes	Yes	Yes	Yes	Yes	Yes
+CD3D	T-cell transcript proxy+	Yes	Yes	Yes	Yes	Yes	Yes	Yes	Yes	Yes	Yes	Yes	Yes	Yes	Yes
+CD3E	T-cell transcript proxy+	Yes	Yes	Yes	Yes	Yes	Yes	Yes	Yes	Yes	Yes	Yes	Yes	Yes	Yes
+CD79A	B-cell transcript proxy+	Yes	Yes	Yes	Yes	Yes	Yes	Yes	Yes	Yes	Yes	Yes	Yes	Yes	Yes
+CD79B	B-cell transcript proxy+	Yes	Yes	Yes	Yes	Yes	Yes	Yes	Yes	Yes	Yes	Yes	Yes	Yes	Yes
+CD8A	Tpex-like+ | Tpex-like, shared genes removed+ | CD8A/CD8B+	Yes	Yes	Yes	Yes	Yes	Yes	Yes	Yes	Yes	Yes	Yes	Yes	Yes	Yes
+CD8B	Tpex-like+ | Tpex-like, shared genes removed+ | CD8A/CD8B+	Yes	Yes	Yes	Yes	Yes	Yes	Yes	Yes	Yes	Yes	Yes	Yes	Yes	Yes
+CORO1A	Leukocyte transcript proxy+	No	Yes	Yes	Yes	No	Yes	Yes	Yes	Yes	Yes	Yes	Yes	Yes	Yes
+CR2	TLS-related+ | TLS-related, shared genes removed+	Yes	Yes	Yes	Yes	Yes	Yes	Yes	Yes	Yes	Yes	Yes	Yes	Yes	Yes
+CTLA4	Terminal-exhaustion marker panel+	Yes	Yes	Yes	Yes	Yes	Yes	Yes	Yes	Yes	Yes	Yes	Yes	Yes	Yes
+CXCL13	CXCL13-associated exhaustion+ | TLS-related+ | CXCL13+	Yes	Yes	Yes	Yes	Yes	Yes	Yes	Yes	Yes	Yes	Yes	Yes	Yes	Yes
+CXCR3	CXCL13-associated exhaustion+ | CXCL13-associated exhaustion, shared genes removed+ | Memory marker panel+ | Memory panel with annotation markers removed+	Yes	Yes	Yes	Yes	Yes	Yes	Yes	Yes	Yes	Yes	Yes	Yes	Yes	Yes
+ENTPD1	Terminal-exhaustion marker panel+ | Terminal-exhaustion panel with annotation markers removed+	Yes	Yes	Yes	Yes	Yes	Yes	Yes	Yes	Yes	Yes	Yes	Yes	Yes	Yes
+FN1	SPP1/TAM-related+	Yes	Yes	Yes	Yes	Yes	Yes	Yes	Yes	Yes	Yes	Yes	Yes	Yes	Yes
+GZMB	Tpex-like- | Tpex-like, shared genes removed- | Tpex-like, CD8A and CD8B removed-	Yes	Yes	Yes	Yes	Yes	Yes	Yes	Yes	Yes	Yes	Yes	Yes	Yes	Yes
+GZMK	Memory marker panel+ | Memory panel with annotation markers removed+	Yes	Yes	Yes	Yes	Yes	Yes	Yes	Yes	Yes	Yes	Yes	Yes	Yes	Yes
+HAVCR2	Tpex-like- | CXCL13-associated exhaustion+ | Tpex-like, CD8A and CD8B removed- | Terminal-exhaustion marker panel+	Yes	Yes	Yes	Yes	Yes	Yes	Yes	Yes	Yes	Yes	Yes	Yes	Yes	Yes
+IL7R	Tpex-like+ | Tpex-like, shared genes removed+ | Tpex-like, CD8A and CD8B removed+ | Memory marker panel+	Yes	Yes	Yes	Yes	Yes	Yes	Yes	Yes	Yes	Yes	Yes	Yes	Yes	Yes
+LAG3	CXCL13-associated exhaustion+ | CXCL13-associated exhaustion, shared genes removed+ | Terminal-exhaustion marker panel+	Yes	Yes	Yes	Yes	Yes	Yes	Yes	Yes	Yes	Yes	Yes	Yes	Yes	Yes
+LAPTM5	Leukocyte transcript proxy+	No	Yes	Yes	Yes	No	Yes	Yes	Yes	Yes	Yes	Yes	Yes	Yes	Yes
+LEF1	Progenitor marker panel+ | Naive marker panel+	No	Yes	Yes	Yes	No	Yes	Yes	Yes	Yes	Yes	Yes	Yes	Yes	Yes
+LGALS3	SPP1/TAM-related+	Yes	Yes	Yes	Yes	Yes	Yes	Yes	Yes	Yes	Yes	Yes	Yes	Yes	Yes
+LTB	TLS-related+ | TLS-related, shared genes removed+ | Memory marker panel+ | Memory panel with annotation markers removed+	Yes	Yes	Yes	Yes	Yes	Yes	Yes	Yes	Yes	Yes	Yes	Yes	Yes	Yes
+MAL	Naive marker panel+ | Naive panel with annotation markers removed+	No	Yes	Yes	Yes	No	Yes	Yes	Yes	Yes	Yes	Yes	Yes	Yes	Yes
+MS4A1	TLS-related+ | TLS-related, shared genes removed+	Yes	Yes	Yes	Yes	Yes	Yes	Yes	Yes	Yes	Yes	Yes	Yes	Yes	Yes
+NOSIP	Naive marker panel+ | Naive panel with annotation markers removed+	No	Yes	Yes	Yes	No	Yes	Yes	Yes	Yes	Yes	Yes	Yes	Yes	Yes
+PDCD1	CXCL13-associated exhaustion+ | CXCL13-associated exhaustion, shared genes removed+ | Terminal-exhaustion marker panel+	Yes	Yes	Yes	Yes	Yes	Yes	Yes	Yes	Yes	Yes	Yes	Yes	Yes	Yes
+PRF1	Tpex-like- | Tpex-like, shared genes removed- | Tpex-like, CD8A and CD8B removed-	Yes	Yes	Yes	Yes	Yes	Yes	Yes	Yes	Yes	Yes	Yes	Yes	Yes	Yes
+PTPRC	Leukocyte transcript proxy+	Yes	Yes	Yes	Yes	Yes	Yes	Yes	Yes	Yes	Yes	Yes	Yes	Yes	Yes
+RNASE1	RNASE1+	No	Yes	Yes	Yes	No	Yes	Yes	Yes	Yes	Yes	Yes	Yes	Yes	Yes
+SELL	Tpex-like+ | TLS-related+ | Tpex-like, CD8A and CD8B removed+ | Naive marker panel+	Yes	Yes	Yes	Yes	Yes	Yes	Yes	Yes	Yes	Yes	Yes	Yes	Yes	Yes
+SLAMF6	Tpex-like+ | Tpex-like, shared genes removed+ | Tpex-like, CD8A and CD8B removed+ | Progenitor marker panel+	Yes	Yes	Yes	Yes	Yes	Yes	Yes	Yes	Yes	Yes	Yes	Yes	Yes	Yes
+SPP1	SPP1/TAM-related+	Yes	Yes	Yes	Yes	Yes	Yes	Yes	Yes	Yes	Yes	Yes	Yes	Yes	Yes
+TCF7	Tpex-like+ | Tpex-like, shared genes removed+ | Tpex-like, CD8A and CD8B removed+ | Progenitor marker panel+ | Naive marker panel+	Yes	Yes	Yes	Yes	Yes	Yes	Yes	Yes	Yes	Yes	Yes	Yes	Yes	Yes
+TIGIT	Tpex-like- | CXCL13-associated exhaustion+ | Tpex-like, CD8A and CD8B removed-	Yes	Yes	Yes	Yes	Yes	Yes	Yes	Yes	Yes	Yes	Yes	Yes	Yes	Yes
+TNFSF13B	TLS-related+ | TLS-related, shared genes removed+	Yes	Yes	Yes	Yes	Yes	Yes	Yes	Yes	Yes	Yes	Yes	Yes	Yes	Yes
+TOX	CXCL13-associated exhaustion+ | CXCL13-associated exhaustion, shared genes removed+ | Terminal-exhaustion marker panel+	No	Yes	Yes	Yes	No	Yes	Yes	Yes	Yes	Yes	Yes	Yes	Yes	Yes
+TRAC	T-cell transcript proxy+	No	Yes	No	Yes	No	Yes	No	Yes	Yes	Yes	Yes	Yes	Yes	Yes
+TREM2	SPP1/TAM-related+	Yes	Yes	Yes	Yes	Yes	Yes	Yes	Yes	Yes	Yes	Yes	Yes	Yes	Yes
+VEGFA	SPP1/TAM-related+	Yes	Yes	Yes	Yes	Yes	Yes	Yes	Yes	Yes	Yes	Yes	Yes	Yes	Yes
+XCL1	Progenitor marker panel+ | Progenitor panel with annotation markers removed+	No	Yes	Yes	Yes	No	Yes	Yes	Yes	Yes	Yes	Yes	Yes	Yes	Yes
