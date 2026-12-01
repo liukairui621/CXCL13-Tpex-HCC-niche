@@ -1,8 +1,9 @@
 #!/usr/bin/env Rscript
 # ==============================================================================
-# render_main_figs_1_3.R — FIG v2.0 Publication-Grade Main Figures 1, 2, and 3
-# Strictly dynamic data lookup (zero hardcoded stats), <= 3 panels per row,
-# left-indented tag-safe headers, 600 dpi LZW TIFF (7.50 in wide).
+# render_main_figs_1_3.R — FIG v2.0 / Primitives v1.4 Publication-Grade Main Figures 1-3
+# Pure centered panel titles (hjust = 0.5) locked into the same gtable row as bold
+# A/B/C/D tags (vjust = 0.5), staggered Bento proportions, 600 dpi LZW TIFF +
+# 300 dpi PNG + Editable Vector PDF (cairo_pdf).
 # ==============================================================================
 
 options(stringsAsFactors = FALSE)
@@ -23,41 +24,24 @@ proj_root <- "."
 rev_dir   <- file.path(proj_root, "new/PONE_D_26_44485_Revision_20261201")
 pdata_dir <- file.path(rev_dir, "plot_data")
 fig_dir   <- file.path(rev_dir, "Figures")
-dir.create(fig_dir, recursive = TRUE, showWarnings = FALSE)
+pdf_dir   <- file.path(fig_dir, "PDF")
+dir.create(pdf_dir, recursive = TRUE, showWarnings = FALSE)
 
 source(file.path(rev_dir, "scripts/sci_pub_plot_primitives.R"))
 
-save_plos_fig <- function(plot_obj, num, w_in = 7.50, h_in = 8.30) {
+save_plos_fig <- function(plot_obj, num, w_in = 7.50, h_in = 8.35) {
   stopifnot(w_in <= 7.50, h_in <= 8.75)
-  tif_path <- file.path(fig_dir, sprintf("Fig%d.tif", num))
-  png_path <- file.path(fig_dir, sprintf("Figure_%d.png", num))
-  ragg::agg_tiff(tif_path, width = w_in, height = h_in, units = "in", res = 600, compression = "lzw", background = "white")
-  print(plot_obj)
-  dev.off()
-  ragg::agg_png(png_path, width = w_in, height = h_in, units = "in", res = 300, background = "white")
-  print(plot_obj)
-  dev.off()
-  cat(sprintf("[OK] Saved Fig%d.tif (600 dpi) & Figure_%d.png (300 dpi)\n", num, num))
+  save_sci_figure(
+    plot_obj,
+    tiff_path = file.path(fig_dir, sprintf("Fig%d.tif", num)),
+    png_path  = file.path(fig_dir, sprintf("Figure_%d.png", num)),
+    pdf_path  = file.path(pdf_dir, sprintf("Fig%d.pdf", num)),
+    width_in  = w_in, height_in = h_in, tiff_dpi = 600, png_dpi = 300
+  )
+  cat(sprintf("[OK] Saved Fig%d.tif (600 dpi), Figure_%d.png (300 dpi) & Editable PDF Fig%d.pdf\n", num, num, num))
 }
 
-panel_margin <- margin(t = 8, r = 9, b = 9, l = 8)
-
-clean_panel_hdr <- function(p, tag, title_txt, sub_txt = NULL, wrap_blackbox = FALSE,
-                            t_size = 8.4, s_size = 6.7, tag_sz = 11.0, mar = panel_margin) {
-  p2 <- style_sci_panel(
-    p, tag = tag, title_text = title_txt, subtitle_text = sub_txt,
-    title_size = t_size, tag_size = tag_sz, wrap_blackbox = wrap_blackbox, outer_margin = mar
-  )
-  p2 + theme(
-    plot.title.position = "plot",
-    plot.tag.position = c(0.006, 0.992),
-    plot.tag = element_text(face = "bold", size = tag_sz, hjust = 0, vjust = 1, colour = "#0F172A"),
-    plot.title = element_text(face = "bold", size = t_size, hjust = 0, colour = "#0F172A",
-                              margin = margin(l = 15, b = 1.5)),
-    plot.subtitle = element_text(size = s_size, hjust = 0, colour = "#475569",
-                                 margin = margin(l = 15, b = 4))
-  )
-}
+panel_margin <- margin(t = 11, r = 11, b = 12, l = 10)
 
 # ==============================================================================
 # FIGURE 1: Single-Cell T/NK Atlas, Functional Subtypes & Site Distribution
@@ -90,7 +74,7 @@ p1A_base <- ggplot(umap_dt, aes(x = UMAP1, y = UMAP2, colour = cellstate)) +
   ggrepel::geom_label_repel(
     data = cent1[n >= 120],
     aes(x = cx, y = cy, label = gsub("_", " ", as.character(cellstate))), inherit.aes = FALSE,
-    size = 2.10, fontface = "bold", fill = scales::alpha("#FFFFFF", 0.85),
+    size = 2.05, fontface = "bold", fill = scales::alpha("#FFFFFF", 0.85),
     colour = "#0F172A", label.size = 0.14, label.padding = unit(1.1, "pt"),
     box.padding = 0.15, max.overlaps = Inf, seed = 42
   ) +
@@ -98,15 +82,16 @@ p1A_base <- ggplot(umap_dt, aes(x = UMAP1, y = UMAP2, colour = cellstate)) +
            colour = "#0F172A", linewidth = 0.45, arrow = arrow(length = unit(1.3, "mm"), type = "closed")) +
   annotate("segment", x = xr[1], xend = xr[1], y = yr[1], yend = yr[1] + 0.18 * dy,
            colour = "#0F172A", linewidth = 0.45, arrow = arrow(length = unit(1.3, "mm"), type = "closed")) +
-  annotate("text", x = xr[1] + 0.09 * dx, y = yr[1] - 0.045 * dy, label = "UMAP 1", size = 2.2, fontface = "bold") +
-  annotate("text", x = xr[1] - 0.05 * dx, y = yr[1] + 0.09 * dy, label = "UMAP 2", size = 2.2, fontface = "bold", angle = 90) +
+  annotate("text", x = xr[1] + 0.09 * dx, y = yr[1] - 0.045 * dy, label = "UMAP 1", size = 2.15, fontface = "bold") +
+  annotate("text", x = xr[1] - 0.05 * dx, y = yr[1] + 0.09 * dy, label = "UMAP 2", size = 2.15, fontface = "bold", angle = 90) +
   coord_cartesian(xlim = c(xr[1] - 0.10 * dx, xr[2] + 0.05 * dx), ylim = c(yr[1] - 0.10 * dy, yr[2] + 0.05 * dy), expand = FALSE) +
   theme_void() +
   theme(plot.background = element_rect(fill = "white", colour = NA))
-p1A <- clean_panel_hdr(
+p1A <- style_sci_panel(
   p1A_base, "A",
-  sprintf("GSE149614 T/NK Atlas (%s Cells)", format(nrow(umap_dt), big.mark = ",")),
-  "10 HCC donors across 4 anatomical sites"
+  sprintf("T/NK Atlas (%s Cells)", format(nrow(umap_dt), big.mark = ",")),
+  subtitle_text = "10 HCC donors across 4 sites (GSE149614)",
+  title_size = 8.9, tag_size = 11.8, outer_margin = panel_margin, max_title_chars = 28L
 )
 
 # Panel 1B: 16-cluster canonical & functional marker dot-matrix
@@ -145,9 +130,10 @@ p1B_base <- ggplot(mk_sub, aes(x = gene, y = state_disp)) +
     legend.box = "horizontal",
     legend.margin = margin(t = 0, b = 0)
   )
-p1B <- clean_panel_hdr(
-  p1B_base, "B", "Lineage and Exhaustion Marker Profile",
-  "Defining Tpex-like and Tumor_T1-T7 clusters"
+p1B <- style_sci_panel(
+  p1B_base, "B", "Lineage & Exhaustion Profile",
+  subtitle_text = "Tpex-like and Tumor_T1-T7 markers",
+  title_size = 8.9, tag_size = 11.8, outer_margin = panel_margin, max_title_chars = 30L
 )
 
 # Panel 1C: Tight-coupled 2x3 Feature UMAP of key Tpex-like markers
@@ -183,9 +169,10 @@ p1C_base <- ggplot(feat_long, aes(x = UMAP1, y = UMAP2, colour = expr_rel)) +
     legend.text = element_text(size = 6.6),
     panel.spacing = unit(2.5, "pt")
   )
-p1C <- clean_panel_hdr(
-  p1C_base, "C", "Key Tpex-like and Cytotoxic Features",
-  "Co-enrichment of TCF7/IL7R with PDCD1/TOX"
+p1C <- style_sci_panel(
+  p1C_base, "C", "Stemness & Cytotoxic Features",
+  subtitle_text = "TCF7/IL7R co-enriched with PDCD1/TOX",
+  title_size = 8.9, tag_size = 11.8, outer_margin = panel_margin, max_title_chars = 30L
 )
 
 # Panel 1D: Donor-level Tpex-like % across anatomical sampling sites
@@ -203,17 +190,15 @@ p1D_base <- ggplot(site_dt, aes(x = site_disp, y = pct_tnk, fill = site_disp, co
   scale_colour_manual(values = c("#DC2626", "#2563EB", "#D97706", "#7C3AED"), guide = "none") +
   labs(x = NULL, y = "Tpex-like (% of T/NK cells)") +
   theme_sci_pub(base_size = 8.2, legend_pos = "none") +
-  theme(axis.text.x = element_text(size = 7.3, face = "bold"))
-p1D <- clean_panel_hdr(
-  p1D_base, "D", "Tpex-like Proportions by Site",
-  "Donor proportions (dashed = matched pairs)"
+  theme(axis.text.x = element_text(size = 7.2, face = "bold"))
+p1D <- style_sci_panel(
+  p1D_base, "D", "Proportions by Tissue Site",
+  subtitle_text = "Donor level (dashed = matched pairs)",
+  title_size = 8.9, tag_size = 11.8, outer_margin = panel_margin, max_title_chars = 28L
 )
 
-fig1 <- (((p1A | p1B) + plot_layout(widths = c(1.02, 1.28))) /
-         ((p1C | p1D) + plot_layout(widths = c(1.22, 1.0)))) +
-  plot_layout(heights = c(1.22, 1.0)) +
-  plot_annotation(theme = theme(plot.margin = margin(6, 8, 6, 8)))
-save_plos_fig(fig1, 1, w_in = 7.50, h_in = 8.35)
+fig1 <- assemble_sci_bento(list(p1A, p1B, p1C, p1D), preset = "asymmetric_quad_4", figure_margin = margin(6, 8, 6, 8))
+save_plos_fig(fig1, 1, w_in = 7.50, h_in = 8.40)
 
 # ==============================================================================
 # FIGURE 2: State Discrimination, Published Overlap & GSE151530 Validation
@@ -235,13 +220,14 @@ ov_sub[, scope_lbl := ifelse(scope == "all_sites", "All Sites (n=2,728)", "Prima
 p2A_base <- ggplot(ov_sub, aes(x = pct_of_legacy_tpex, y = clus_lbl, fill = scope_lbl)) +
   geom_col(position = position_dodge(width = 0.72), width = 0.65, alpha = 0.90) +
   scale_fill_manual(values = c("All Sites (n=2,728)" = "#3C5488", "Primary Tumor (n=1,271)" = "#E64B35"), name = NULL) +
-  labs(x = "Share of Annotated Tpex-like Cluster (%)", y = NULL) +
+  labs(x = "Share of Annotated Tpex-like (%)", y = NULL) +
   theme_sci_pub(base_size = 8.0, legend_pos = "none") +
-  theme_legend_inside("bottomright", ncol = 1, text_size = 6.8) +
-  theme(axis.text.y = element_text(size = 7.0, face = "bold"))
-p2A <- clean_panel_hdr(
-  p2A_base, "A", "Overlap with Lu et al. T/NK Atlas",
-  "Partial overlap with TRM and TLS-associated Tcm"
+  theme_legend_inside("bottomright", ncol = 1, text_size = 6.6) +
+  theme(axis.text.y = element_text(size = 6.9, face = "bold"))
+p2A <- style_sci_panel(
+  p2A_base, "A", "Overlap with Lu et al. Atlas",
+  subtitle_text = "Shared barcodes with TRM & TLS Tcm",
+  title_size = 8.9, tag_size = 11.8, outer_margin = panel_margin, max_title_chars = 28L
 )
 
 # Panel 2B: Donor-paired tumor pseudobulk DE dot-heatmap
@@ -256,25 +242,21 @@ de_merged[, comp_lbl := factor(comp_disp_1l[comparator], levels = unname(comp_di
 de_merged[, gene := factor(gene, levels = rev(key_de_genes))]
 de_merged[, is_nd := is.na(logFC)]
 
-p2B <- sci_effect_dot_heatmap(
+p2B_raw <- sci_effect_dot_heatmap(
   as.data.frame(de_merged), row_col = "gene", col_col = "comp_lbl",
   effect_col = "logFC", p_col = "FDR", nd_col = "is_nd",
-  effect_lim = 2.5, effect_name = "log2FC",
-  subtitle = "Donor-paired tumor pseudobulk (* FDR<0.05)",
-  tag = "B", title = "Paired Differential Gene Contrasts"
-)
-p2B <- p2B + theme(
-  plot.title.position = "plot",
-  plot.tag.position = c(0.006, 0.992),
-  plot.tag = element_text(face = "bold", size = 11.0, hjust = 0, vjust = 1, colour = "#0F172A"),
-  plot.title = element_text(face = "bold", size = 8.4, hjust = 0, colour = "#0F172A", margin = margin(l = 15, b = 1.5)),
-  plot.subtitle = element_text(size = 6.7, hjust = 0, colour = "#475569", margin = margin(l = 15, b = 4)),
+  effect_lim = 2.5, effect_name = "log2FC"
+) + theme(
   axis.text.y = element_text(face = "italic", size = 7.0),
   axis.text.x = element_text(angle = 30, hjust = 1, size = 7.0, face = "bold"),
-  legend.key.size = unit(2.8, "mm"),
-  legend.title = element_text(size = 7.0, face = "bold"),
-  legend.text = element_text(size = 6.6),
-  plot.margin = panel_margin
+  legend.key.size = unit(2.7, "mm"),
+  legend.title = element_text(size = 6.9, face = "bold"),
+  legend.text = element_text(size = 6.5)
+)
+p2B <- style_sci_panel(
+  p2B_raw, "B", "Paired Pseudobulk Contrasts",
+  subtitle_text = "Primary tumor donor pairs (* FDR<0.05)",
+  title_size = 8.9, tag_size = 11.8, outer_margin = panel_margin, max_title_chars = 28L
 )
 
 # Panel 2C: Non-overlapping 20-22 gene published benchmark AUROC across paired donors
@@ -305,9 +287,10 @@ p2C_base <- ggplot(bm_use, aes(x = comp_disp, y = auc, fill = bench_disp, colour
     legend.key.size = unit(2.6, "mm"),
     axis.text.x = element_text(size = 7.0, face = "bold", lineheight = 0.92)
   )
-p2C <- clean_panel_hdr(
-  p2C_base, "C", "Published Holdout Benchmark AUROC",
-  sprintf("vs Term_Tex median AUROC = %.3f (paired P = %.4f)", au_term_ho, p_term_ho)
+p2C <- style_sci_panel(
+  p2C_base, "C", "Holdout Benchmark AUROC",
+  subtitle_text = sprintf("vs Term_Tex AUROC = %.3f (P = %.4f)", au_term_ho, p_term_ho),
+  title_size = 8.9, tag_size = 11.8, outer_margin = panel_margin, max_title_chars = 28L
 )
 
 # Panel 2D: Independent 25-patient HCC scRNA-seq cohort validation (GSE151530)
@@ -321,40 +304,42 @@ short_map15 <- c(
 g15_c[, disp_lbl := short_map15[as.character(seurat_clusters)]]
 g15_c[, role_grp := fifelse(grepl("Tpex_like", state_label), "Tpex-like Cluster (C2)",
                     fifelse(pct_cxcl13_ge1 >= 6.5, "CXCL13-Enriched T Subsets", "Other HCC T Subsets"))]
-g15_lbl <- g15_c[seurat_clusters %in% c(1, 2, 3, 4, 5, 6, 8)]
+g15_lbl <- copy(g15_c[seurat_clusters %in% c(1, 2, 3, 4, 5, 6, 8)])
+g15_lbl[, nx := fifelse(seurat_clusters == 3, -0.06, fifelse(seurat_clusters == 1, 0.08, 0.0))]
+g15_lbl[, ny := fifelse(seurat_clusters == 3, -1.8, fifelse(seurat_clusters == 1, 1.6, fifelse(seurat_clusters == 4, 1.5, 0.0)))]
 
 p2D_base <- ggplot(g15_c, aes(x = mean_tpex_mod, y = pct_cxcl13_ge1, fill = role_grp, size = n_cells)) +
   geom_vline(xintercept = 0, linetype = "dotted", colour = "#94A3B8", linewidth = 0.4) +
   geom_point(shape = 21, colour = "#0F172A", stroke = 0.45, alpha = 0.90) +
   ggrepel::geom_text_repel(
     data = g15_lbl,
-    aes(label = disp_lbl), size = 2.15, fontface = "bold", colour = "#0F172A",
-    box.padding = 0.48, point.padding = 0.28, force = 4.5, min.segment.length = 0.1, max.overlaps = Inf, seed = 42
+    aes(label = disp_lbl), size = 2.08, fontface = "bold", colour = "#0F172A",
+    nudge_x = g15_lbl$nx, nudge_y = g15_lbl$ny,
+    box.padding = 0.52, point.padding = 0.32, force = 7.5, min.segment.length = 0,
+    segment.size = 0.30, segment.colour = "#475569", max.overlaps = Inf, seed = 42
   ) +
   scale_fill_manual(values = c(
     "Tpex-like Cluster (C2)" = "#DC2626",
     "CXCL13-Enriched T Subsets" = "#7E22CE",
     "Other HCC T Subsets" = "#64748B"
   ), name = NULL) +
-  scale_size_continuous(range = c(2.0, 5.8), guide = "none") +
-  coord_cartesian(xlim = c(-0.46, 0.46), ylim = c(-1.5, 24.0)) +
+  scale_size_continuous(range = c(2.0, 5.6), guide = "none") +
+  coord_cartesian(xlim = c(-0.52, 0.52), ylim = c(-2.2, 24.8)) +
   labs(x = "Tpex-like Module Score (GSE151530)", y = "CXCL13+ Cells (% >=1 UMI)") +
   theme_sci_pub(base_size = 8.0, legend_pos = "bottom") +
   theme(
     legend.direction = "vertical",
-    legend.text = element_text(size = 6.7),
+    legend.text = element_text(size = 6.6),
     legend.key.size = unit(2.6, "mm")
   )
-p2D <- clean_panel_hdr(
-  p2D_base, "D", "External Validation in GSE151530",
-  sprintf("%s T cells across %d independent HCC patients", format(sum(g15_c$n_cells), big.mark = ","), nrow(g15_pt))
+p2D <- style_sci_panel(
+  p2D_base, "D", "External HCC Validation",
+  subtitle_text = sprintf("GSE151530: %s T cells (%d patients)", format(sum(g15_c$n_cells), big.mark = ","), nrow(g15_pt)),
+  title_size = 8.9, tag_size = 11.8, outer_margin = panel_margin, max_title_chars = 28L
 )
 
-fig2 <- (((p2A | p2B) + plot_layout(widths = c(1.0, 1.18))) /
-         ((p2C | p2D) + plot_layout(widths = c(1.05, 1.05)))) +
-  plot_layout(heights = c(1.05, 1.05)) +
-  plot_annotation(theme = theme(plot.margin = margin(6, 8, 6, 8)))
-save_plos_fig(fig2, 2, w_in = 7.50, h_in = 8.35)
+fig2 <- assemble_sci_bento(list(p2A, p2B, p2C, p2D), preset = "asymmetric_quad_4", figure_margin = margin(6, 8, 6, 8))
+save_plos_fig(fig2, 2, w_in = 7.50, h_in = 8.40)
 
 # ==============================================================================
 # FIGURE 3: Cellular CXCL13 & CXCR5 Sources, Ambient Decay & Singlet Robustness
@@ -381,13 +366,14 @@ p3A_base <- ggplot(maj_long, aes(x = val, y = celltype, fill = metric)) +
   theme_sci_pub(base_size = 8.0, legend_pos = "bottom") +
   theme(
     legend.direction = "vertical",
-    legend.text = element_text(size = 6.7),
+    legend.text = element_text(size = 6.6),
     legend.key.size = unit(2.6, "mm"),
-    axis.text.y = element_text(face = "bold", size = 7.4)
+    axis.text.y = element_text(face = "bold", size = 7.3)
   )
-p3A <- clean_panel_hdr(
-  p3A_base, "A", "Compartment CXCL13 UMI & Retention",
-  sprintf("T/NK carries %.1f%% of CXCL13 UMIs; non-T single-UMIs decay", tnk_umi_share)
+p3A <- style_sci_panel(
+  p3A_base, "A", "Compartment UMI & Retention",
+  subtitle_text = sprintf("T/NK carries %.1f%% of CXCL13 UMIs", tnk_umi_share),
+  title_size = 8.9, tag_size = 11.8, outer_margin = panel_margin, max_title_chars = 28L
 )
 
 # Panel 3B: T/NK 16-state CXCL13 (>=1 & >=2 UMI) vs canonical receptor CXCR5 detection
@@ -414,9 +400,10 @@ p3B_base <- ggplot(tnk_det_long, aes(x = pct, y = cellstate, colour = channel, s
     axis.text.y = element_text(size = 6.8, face = "bold"),
     panel.grid.major.y = element_line(colour = "#E2E8F0", linewidth = 0.35)
   )
-p3B <- clean_panel_hdr(
-  p3B_base, "B", "CXCL13 and CXCR5 Across T/NK Subsets",
-  "Concentrated in Tumor_T5, Cycling_T, and Treg, not Tpex-like"
+p3B <- style_sci_panel(
+  p3B_base, "B", "CXCL13 & CXCR5 Across T/NK",
+  subtitle_text = "Enriched in Tumor_T5, Cycling_T, and Treg",
+  title_size = 8.9, tag_size = 11.8, outer_margin = panel_margin, max_title_chars = 28L
 )
 
 # Panel 3C: Candidate-doublet exclusion sensitivity (scDblFinder singlets vs all cells)
@@ -428,20 +415,28 @@ cmp_dbl <- merge(
 )
 r_dbl <- cor(cmp_dbl$pct_all, cmp_dbl$pct_sing, method = "pearson")
 
+lbl_3C <- copy(cmp_dbl[pct_all >= 3.0 | cellstate == "Tpex_like"])
+lbl_3C[, nx3 := fifelse(cellstate == "Tpex_like", 5.2, fifelse(cellstate == "Tumor_T6", -2.2, 0.0))]
+lbl_3C[, ny3 := fifelse(cellstate == "Tpex_like", 0.5, fifelse(cellstate == "Tumor_T6", 2.2, 0.0))]
+
 p3C_base <- ggplot(cmp_dbl, aes(x = pct_all, y = pct_sing)) +
   geom_abline(slope = 1, intercept = 0, linetype = "dashed", colour = "#64748B", linewidth = 0.45) +
   geom_point(aes(size = n_all), shape = 21, fill = "#0F766E", colour = "#0F172A", alpha = 0.85, stroke = 0.4) +
   ggrepel::geom_text_repel(
-    data = cmp_dbl[pct_all >= 3.0 | cellstate == "Tpex_like"],
-    aes(label = cellstate), size = 2.15, fontface = "bold", box.padding = 0.28, seed = 42
+    data = lbl_3C,
+    aes(label = cellstate), size = 2.12, fontface = "bold",
+    nudge_x = lbl_3C$nx3, nudge_y = lbl_3C$ny3,
+    box.padding = 0.42, point.padding = 0.30, force = 6.0, min.segment.length = 0,
+    segment.size = 0.30, segment.colour = "#475569", max.overlaps = Inf, seed = 42
   ) +
   scale_size_continuous(range = c(1.8, 4.8), guide = "none") +
   labs(x = "All Retained Cells (% CXCL13+)", y = "scDblFinder Singlets (% CXCL13+)") +
   theme_sci_pub(base_size = 8.0, legend_pos = "none") +
   theme(panel.background = element_rect(fill = "#F8FAFC", colour = NA))
-p3C <- clean_panel_hdr(
+p3C <- style_sci_panel(
   p3C_base, "C", "Doublet-Exclusion Stability",
-  sprintf("Concordance across 16 subsets (Pearson r = %.4f)", r_dbl)
+  subtitle_text = sprintf("16-subset concordance (r = %.4f)", r_dbl),
+  title_size = 8.9, tag_size = 11.8, outer_margin = panel_margin, max_title_chars = 28L
 )
 
 # Panel 3D: Donor-by-site CXCL13 detection in key T-cell states
@@ -461,13 +456,15 @@ p3D_base <- ggplot(ds_focus, aes(x = cellstate, y = pct_pos, fill = site_lbl, co
   theme_sci_pub(base_size = 8.0, legend_pos = "none") +
   theme_legend_inside("topright", ncol = 1, text_size = 6.8) +
   theme(axis.text.x = element_text(size = 7.2, face = "bold"))
-p3D <- clean_panel_hdr(
-  p3D_base, "D", "Donor CXCL13+ Rates by Tissue",
-  "Donors with >=5 cells in the indicated state"
+p3D <- style_sci_panel(
+  p3D_base, "D", "Donor CXCL13+ Rates by Site",
+  subtitle_text = "Donors with >=5 cells in state",
+  title_size = 8.9, tag_size = 11.8, outer_margin = panel_margin, max_title_chars = 28L
 )
 
-fig3 <- (((p3A | p3B) + plot_layout(widths = c(1.0, 1.15))) /
-         ((p3C | p3D) + plot_layout(widths = c(1.0, 1.12)))) +
-  plot_layout(heights = c(1.08, 1.0)) +
+fig3 <- (
+  ((p3A | p3B) + plot_layout(widths = c(1.0, 1.28))) /
+  ((p3C | p3D) + plot_layout(widths = c(1.0, 1.18)))
+) + plot_layout(heights = c(1.08, 1.0)) +
   plot_annotation(theme = theme(plot.margin = margin(6, 8, 6, 8)))
-save_plos_fig(fig3, 3, w_in = 7.50, h_in = 8.20)
+save_plos_fig(fig3, 3, w_in = 7.50, h_in = 8.25)

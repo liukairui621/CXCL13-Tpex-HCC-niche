@@ -1,8 +1,8 @@
 #!/usr/bin/env Rscript
 # ==============================================================================
-# render_supp_figs_S1_S7.R — FIG v2.0 Publication-Grade Supplementary Figures S1-S7
-# Strictly dynamic data lookup (zero hardcoded stats), 600 dpi LZW TIFF (S1_Fig.tif
-# to S7_Fig.tif) + 300 dpi PNG previews (Supp_S1.png to Supp_S7.png), <= 7.50 x 8.65 in.
+# render_supp_figs_S1_S7.R — FIG v2.0 / Primitives v1.4 Supplementary Figures S1-S7
+# Pure centered panel titles (hjust = 0.5) locked into the same gtable row as bold
+# A/B/C/D tags (vjust = 0.5), 600 dpi LZW TIFF + 300 dpi PNG + Editable Vector PDF.
 # ==============================================================================
 
 options(stringsAsFactors = FALSE)
@@ -30,165 +30,127 @@ rev_dir   <- file.path(proj_root, "new/PONE_D_26_44485_Revision_20261201")
 rev_1116  <- file.path(proj_root, "new/revision_PONE_D_26_44485_20261116")
 pdata_dir <- file.path(rev_dir, "plot_data")
 fig_dir   <- file.path(rev_dir, "Figures")
-dir.create(fig_dir, recursive = TRUE, showWarnings = FALSE)
+pdf_dir   <- file.path(fig_dir, "PDF")
+dir.create(pdf_dir, recursive = TRUE, showWarnings = FALSE)
 
 source(file.path(rev_dir, "scripts/sci_pub_plot_primitives.R"))
 
-save_supp_fig <- function(plot_obj, num, w_in = 7.50, h_in = 8.30) {
+save_supp_fig <- function(plot_obj, num, w_in = 7.50, h_in = 8.35) {
   stopifnot(w_in <= 7.50, h_in <= 8.75)
-  tif_path <- file.path(fig_dir, sprintf("S%d_Fig.tif", num))
-  png_path <- file.path(fig_dir, sprintf("Supp_S%d.png", num))
-  ragg::agg_tiff(tif_path, width = w_in, height = h_in, units = "in", res = 600, compression = "lzw", background = "white")
-  print(plot_obj)
-  dev.off()
-  ragg::agg_png(png_path, width = w_in, height = h_in, units = "in", res = 300, background = "white")
-  print(plot_obj)
-  dev.off()
-  cat(sprintf("[OK] Saved S%d_Fig.tif (600 dpi) & Supp_S%d.png (300 dpi)\n", num, num))
+  save_sci_figure(
+    plot_obj,
+    tiff_path = file.path(fig_dir, sprintf("S%d_Fig.tif", num)),
+    png_path  = file.path(fig_dir, sprintf("Supp_S%d.png", num)),
+    pdf_path  = file.path(pdf_dir, sprintf("S%d_Fig.pdf", num)),
+    width_in  = w_in, height_in = h_in, tiff_dpi = 600, png_dpi = 300
+  )
+  cat(sprintf("[OK] Saved S%d_Fig.tif (600 dpi), Supp_S%d.png (300 dpi) & Editable PDF S%d_Fig.pdf\n", num, num, num))
 }
 
-panel_margin <- margin(t = 8, r = 9, b = 9, l = 8)
-
-style_sci_panel_orig <- style_sci_panel
-style_sci_panel <- function(p, tag_label, title_text, subtitle_text = NULL,
-                            title_size = 8.4, tag_size = 11.0, wrap_blackbox = FALSE,
-                            outer_margin = panel_margin) {
-  p2 <- style_sci_panel_orig(
-    p, tag = tag_label, title_text = title_text, subtitle_text = subtitle_text,
-    title_size = title_size, tag_size = tag_size, wrap_blackbox = wrap_blackbox, outer_margin = outer_margin
-  )
-  p2 + theme(
-    plot.title.position = "plot",
-    plot.tag.position = c(0.006, 0.992),
-    plot.tag = element_text(face = "bold", size = tag_size, hjust = 0, vjust = 1, colour = "#0F172A"),
-    plot.title = element_text(face = "bold", size = title_size, hjust = 0, colour = "#0F172A",
-                              margin = margin(l = 15, b = 1.5)),
-    plot.subtitle = element_text(size = 6.6, hjust = 0, colour = "#475569",
-                                 margin = margin(l = 15, b = 4))
-  )
-}
+panel_margin <- margin(t = 10, r = 10, b = 11, l = 9)
 
 # ==============================================================================
 # S1_Fig: GSE149614 Single-Cell Atlas QC, Compartment Composition & Donor/Site UMAP
 # ==============================================================================
+cat("Rendering S1_Fig...\n")
 umap_tnk <- fread(cmd = paste("gzip -dc", shQuote(file.path(pdata_dir, "Fig1_existing_TNK_UMAP.tsv.gz"))))
 pal_don <- c("#E64B35", "#4DBBD5", "#00A087", "#3C5488", "#F39B7F",
              "#8491B4", "#91D1C2", "#DC0000", "#7E6148", "#B09C85")
 comp_levels <- c("T/NK", "B", "Myeloid", "Hepatocyte", "Endothelial", "Fibroblast")
 tls_genes <- c("CXCL13", "CXCR5", "CCL19", "CCL21", "LTB", "CCR7", "SELL", "ICOS", "MS4A1", "CD79A", "CD79B", "LAMP3")
 
-if (TRUE) {
-  cat("Rendering S1_Fig...\n")
-  seu_all <- readRDS(file.path(proj_root, "seurat_clustered.rds"))
-  meta_all <- as.data.table(seu_all@meta.data, keep.rownames = "cell")
-  d_all    <- LayerData(seu_all, assay = "RNA", layer = "data")
+seu_all <- readRDS(file.path(proj_root, "seurat_clustered.rds"))
+meta_all <- as.data.table(seu_all@meta.data, keep.rownames = "cell")
+d_all    <- LayerData(seu_all, assay = "RNA", layer = "data")
 
-  tls_genes <- intersect(tls_genes, rownames(d_all))
-  s4c_dt <- rbindlist(lapply(comp_levels, function(ct) {
-    idx <- which(meta_all$celltype == ct)
-    sub_m <- d_all[tls_genes, idx, drop = FALSE]
-    means <- Matrix::rowMeans(sub_m)
-    pcts  <- 100 * Matrix::rowMeans(sub_m > 0)
-    data.table(celltype = ct, gene = tls_genes, mean_lognorm = as.numeric(means), pct_pos = as.numeric(pcts))
-  }))
-  s4c_dt[, z_expr := as.numeric(scale(mean_lognorm)), by = gene]
-  fwrite(s4c_dt, file.path(pdata_dir, "S4C_GSE149614_TLS_genes_by_compartment.tsv"), sep = "\t")
-  rm(seu_all, d_all); gc()
+tls_genes <- intersect(tls_genes, rownames(d_all))
+s4c_dt <- rbindlist(lapply(comp_levels, function(ct) {
+  idx <- which(meta_all$celltype == ct)
+  sub_m <- d_all[tls_genes, idx, drop = FALSE]
+  means <- Matrix::rowMeans(sub_m)
+  pcts  <- 100 * Matrix::rowMeans(sub_m > 0)
+  data.table(celltype = ct, gene = tls_genes, mean_lognorm = as.numeric(means), pct_pos = as.numeric(pcts))
+}))
+s4c_dt[, z_expr := as.numeric(scale(mean_lognorm)), by = gene]
+fwrite(s4c_dt, file.path(pdata_dir, "S4C_GSE149614_TLS_genes_by_compartment.tsv"), sep = "\t")
+rm(seu_all, d_all); gc()
 
-  qc_sum <- meta_all[, .(
-    n_cells   = .N,
-    med_genes = as.numeric(median(nFeature_RNA)),
-    q25_genes = as.numeric(quantile(nFeature_RNA, 0.25)),
-    q75_genes = as.numeric(quantile(nFeature_RNA, 0.75)),
-    med_umi   = as.numeric(median(nCount_RNA)),
-    med_mt    = as.numeric(median(percent.mt))
-  ), by = celltype]
-  fwrite(qc_sum, file.path(pdata_dir, "S1A_GSE149614_QC_by_compartment.tsv"), sep = "\t")
+don_comp <- meta_all[, .(n_cells = .N), by = .(patient, celltype)]
+don_comp[, pct := 100 * n_cells / sum(n_cells), by = patient]
 
-  don_comp <- meta_all[, .(n_cells = .N), by = .(patient, celltype)]
-  don_comp[, pct := 100 * n_cells / sum(n_cells), by = patient]
-  fwrite(don_comp, file.path(pdata_dir, "S1B_GSE149614_donor_compartment_counts.tsv"), sep = "\t")
+meta_all[, celltype := factor(celltype, levels = comp_levels)]
+qc_long <- rbind(
+  meta_all[, .(celltype, metric = "Detected Genes", val = as.numeric(nFeature_RNA))],
+  meta_all[, .(celltype, metric = "Mitochondrial %", val = as.numeric(percent.mt))]
+)
+set.seed(42)
+qc_sub <- qc_long[, .SD[sample(.N, min(.N, 2500L))], by = .(celltype, metric)]
 
-  meta_all[, celltype := factor(celltype, levels = comp_levels)]
-  qc_long <- rbind(
-    meta_all[, .(celltype, metric = "Detected Genes", val = as.numeric(nFeature_RNA))],
-    meta_all[, .(celltype, metric = "Mitochondrial %", val = as.numeric(percent.mt))]
+pS1A_base <- ggplot(qc_sub, aes(x = celltype, y = val, fill = celltype)) +
+  geom_violin(scale = "width", alpha = 0.55, colour = NA, trim = TRUE) +
+  geom_boxplot(width = 0.22, outlier.shape = NA, fill = "white", colour = "#0F172A", linewidth = 0.35) +
+  facet_wrap(~ metric, scales = "free_y", ncol = 1) +
+  scale_fill_manual(values = c("#DC2626", "#2563EB", "#0F766E", "#D97706", "#7C3AED", "#475569"), guide = "none") +
+  labs(x = NULL, y = "Per-Cell QC Metric") +
+  theme_sci_pub(base_size = 8.0, legend_pos = "none") +
+  theme(
+    axis.text.x = element_text(angle = 25, hjust = 1, size = 7.1, face = "bold"),
+    strip.text = element_text(size = 7.5, face = "bold")
   )
-  set.seed(42)
-  qc_sub <- qc_long[, .SD[sample(.N, min(.N, 2500L))], by = .(celltype, metric)]
+pS1A <- style_sci_panel(
+  pS1A_base, "A",
+  sprintf("Atlas QC (%s Cells)", format(nrow(meta_all), big.mark = ",")),
+  subtitle_text = "Detected genes & mitochondrial %",
+  title_size = 8.8, tag_size = 11.5, outer_margin = panel_margin, max_title_chars = 28L
+)
 
-  pS1A_base <- ggplot(qc_sub, aes(x = celltype, y = val, fill = celltype)) +
-    geom_violin(scale = "width", alpha = 0.55, colour = NA, trim = TRUE) +
-    geom_boxplot(width = 0.22, outlier.shape = NA, fill = "white", colour = "#0F172A", linewidth = 0.35) +
-    facet_wrap(~ metric, scales = "free_y", ncol = 1) +
-    scale_fill_manual(values = c("#DC2626", "#2563EB", "#0F766E", "#D97706", "#7C3AED", "#475569"), guide = "none") +
-    labs(x = NULL, y = "Per-Cell QC Metric") +
-    theme_sci_pub(base_size = 8.0, legend_pos = "none") +
-    theme(
-      axis.text.x = element_text(angle = 25, hjust = 1, size = 7.2, face = "bold"),
-      strip.text = element_text(size = 7.6, face = "bold")
-    )
-  pS1A <- style_sci_panel(
-    pS1A_base, "A",
-    sprintf("GSE149614 Atlas QC (%s Cells)", format(nrow(meta_all), big.mark = ",")),
-    subtitle_text = "Detected genes and mitochondrial % (6 compartments)",
-    title_size = 8.6, tag_size = 11.0, outer_margin = panel_margin
+don_comp[, celltype := factor(celltype, levels = comp_levels)]
+pS1B_base <- ggplot(don_comp, aes(x = patient, y = pct, fill = celltype)) +
+  geom_col(width = 0.74, colour = "white", linewidth = 0.2) +
+  scale_fill_manual(values = c("#DC2626", "#2563EB", "#0F766E", "#D97706", "#7C3AED", "#475569"), name = NULL) +
+  labs(x = "HCC Donor", y = "Share of Retained Cells (%)") +
+  theme_sci_pub(base_size = 8.0, legend_pos = "bottom") +
+  theme(
+    axis.text.x = element_text(angle = 30, hjust = 1, size = 7.0, face = "bold"),
+    legend.key.size = unit(2.7, "mm"),
+    legend.text = element_text(size = 6.7)
   )
+pS1B <- style_sci_panel(
+  pS1B_base, "B", "Donor Compartment Mix",
+  subtitle_text = "10 independent HCC patients",
+  title_size = 8.8, tag_size = 11.5, outer_margin = panel_margin, max_title_chars = 28L
+)
 
-  don_comp[, celltype := factor(celltype, levels = comp_levels)]
-  pS1B_base <- ggplot(don_comp, aes(x = patient, y = pct, fill = celltype)) +
-    geom_col(width = 0.74, colour = "white", linewidth = 0.2) +
-    scale_fill_manual(values = c("#DC2626", "#2563EB", "#0F766E", "#D97706", "#7C3AED", "#475569"), name = NULL) +
-    labs(x = "HCC Donor", y = "Share of Retained Cells (%)") +
-    theme_sci_pub(base_size = 8.0, legend_pos = "bottom") +
-    theme(
-      axis.text.x = element_text(angle = 30, hjust = 1, size = 7.1, face = "bold"),
-      legend.key.size = unit(2.8, "mm"),
-      legend.text = element_text(size = 6.8)
-    )
-  pS1B <- style_sci_panel(
-    pS1B_base, "B", "Donor-Level Compartment Composition",
-    subtitle_text = "Balanced representation across 10 independent HCC patients",
-    title_size = 9.0, tag_size = 11.5, outer_margin = panel_margin
-  )
+pS1C_base <- ggplot(umap_tnk, aes(x = umap_1, y = umap_2, colour = patient)) +
+  ggrastr::geom_point_rast(size = 0.18, alpha = 0.72, raster.dpi = 350) +
+  scale_colour_manual(values = pal_don, name = NULL,
+                      guide = guide_legend(ncol = 2, override.aes = list(size = 2.0, alpha = 1))) +
+  labs(x = "UMAP 1", y = "UMAP 2") +
+  theme_sci_pub(base_size = 8.0, legend_pos = "right") +
+  theme(legend.key.size = unit(2.7, "mm"), legend.text = element_text(size = 6.6))
+pS1C <- style_sci_panel(
+  pS1C_base, "C", "T/NK UMAP by Donor",
+  subtitle_text = "Multi-donor Harmony integration",
+  title_size = 8.8, tag_size = 11.5, outer_margin = panel_margin, max_title_chars = 28L
+)
 
-  pS1C_base <- ggplot(umap_tnk, aes(x = umap_1, y = umap_2, colour = patient)) +
-    ggrastr::geom_point_rast(size = 0.18, alpha = 0.72, raster.dpi = 350) +
-    scale_colour_manual(values = pal_don, name = NULL,
-                        guide = guide_legend(ncol = 2, override.aes = list(size = 2.0, alpha = 1))) +
-    labs(x = "UMAP 1", y = "UMAP 2") +
-    theme_sci_pub(base_size = 8.0, legend_pos = "right") +
-    theme(legend.key.size = unit(2.8, "mm"), legend.text = element_text(size = 6.7))
-  pS1C <- style_sci_panel(
-    pS1C_base, "C", "T/NK UMAP Colored by Donor",
-    subtitle_text = "Multi-donor mixing across 25,129 T/NK cells",
-    title_size = 9.0, tag_size = 11.5, outer_margin = panel_margin
-  )
+site_map_s1 <- c("Tumor" = "Primary Tumor", "Normal" = "Adjacent Liver", "PVTT" = "PVTT", "Lymph" = "Lymph Node")
+umap_tnk[, site_lbl := factor(site_map_s1[site], levels = unname(site_map_s1))]
+pS1D_base <- ggplot(umap_tnk, aes(x = umap_1, y = umap_2, colour = site_lbl)) +
+  ggrastr::geom_point_rast(size = 0.18, alpha = 0.72, raster.dpi = 350) +
+  scale_colour_manual(values = c("#DC2626", "#2563EB", "#D97706", "#7C3AED"), name = NULL,
+                      guide = guide_legend(ncol = 1, override.aes = list(size = 2.1, alpha = 1))) +
+  labs(x = "UMAP 1", y = "UMAP 2") +
+  theme_sci_pub(base_size = 8.0, legend_pos = "right") +
+  theme(legend.key.size = unit(2.9, "mm"), legend.text = element_text(size = 6.8))
+pS1D <- style_sci_panel(
+  pS1D_base, "D", "T/NK UMAP by Site",
+  subtitle_text = "Tumor, liver, PVTT & lymph node",
+  title_size = 8.8, tag_size = 11.5, outer_margin = panel_margin, max_title_chars = 28L
+)
 
-  site_map_s1 <- c("Tumor" = "Primary Tumor", "Normal" = "Adjacent Liver", "PVTT" = "PVTT", "Lymph" = "Lymph Node")
-  umap_tnk[, site_lbl := factor(site_map_s1[site], levels = unname(site_map_s1))]
-  pS1D_base <- ggplot(umap_tnk, aes(x = umap_1, y = umap_2, colour = site_lbl)) +
-    ggrastr::geom_point_rast(size = 0.18, alpha = 0.72, raster.dpi = 350) +
-    scale_colour_manual(values = c("#DC2626", "#2563EB", "#D97706", "#7C3AED"), name = NULL,
-                        guide = guide_legend(ncol = 1, override.aes = list(size = 2.1, alpha = 1))) +
-    labs(x = "UMAP 1", y = "UMAP 2") +
-    theme_sci_pub(base_size = 8.0, legend_pos = "right") +
-    theme(legend.key.size = unit(3.0, "mm"), legend.text = element_text(size = 6.9))
-  pS1D <- style_sci_panel(
-    pS1D_base, "D", "T/NK UMAP Colored by Sampling Site",
-    subtitle_text = "4 anatomical sites across tumor, liver, PVTT, and lymph node",
-    title_size = 9.0, tag_size = 11.5, outer_margin = panel_margin
-  )
-
-  figS1 <- ((pS1A | pS1B) / (pS1C | pS1D)) +
-    plot_layout(heights = c(1.12, 1.0)) +
-    plot_annotation(theme = theme(plot.margin = margin(6, 8, 6, 8)))
-  save_supp_fig(figS1, 1, w_in = 7.50, h_in = 8.20)
-} else {
-  cat("[SKIP] S1_Fig.tif already up-to-date; loading cached S4C_GSE149614_TLS_genes_by_compartment.tsv...\n")
-  s4c_dt <- fread(file.path(pdata_dir, "S4C_GSE149614_TLS_genes_by_compartment.tsv"))
-  tls_genes <- unique(s4c_dt$gene)
-}
+figS1 <- assemble_sci_bento(list(pS1A, pS1B, pS1C, pS1D), preset = "asymmetric_quad_4", figure_margin = margin(6, 8, 6, 8))
+save_supp_fig(figS1, 1, w_in = 7.50, h_in = 8.25)
 
 # ==============================================================================
 # S2_Fig: 35-Gene ComplexHeatmap Across 16 T/NK Subsets, Donor Mix & Coreceptors
@@ -249,7 +211,8 @@ pS2A <- style_sci_panel(
   ggplot() + annotation_custom(g_ht_s2) + theme_void(),
   "A", "35-Gene Functional Profile Across All 16 T/NK Subsets",
   subtitle_text = "Defining Tpex-like (Cluster 4) and Tumor_T1-T7 clusters (including CXCL13+ CD8 Tumor_T5)",
-  title_size = 9.1, tag_size = 11.5, wrap_blackbox = TRUE, outer_margin = panel_margin
+  title_size = 9.0, tag_size = 11.5, wrap_blackbox = TRUE,
+  outer_margin = panel_margin, max_title_chars = 60L, max_sub_chars = 85L
 )
 
 don_st <- umap_tnk[, .(n = .N), by = .(cellstate, patient)]
@@ -266,9 +229,9 @@ pS2B_base <- ggplot(don_st, aes(x = pct, y = cellstate, fill = patient)) +
     legend.text = element_text(size = 6.4)
   )
 pS2B <- style_sci_panel(
-  pS2B_base, "B", "Donor Representation per Subset",
-  subtitle_text = "Minor subsets Tumor_T7/NK/NK_dim are single-donor",
-  title_size = 8.9, tag_size = 11.5, outer_margin = panel_margin
+  pS2B_base, "B", "Donor Mix per Subset",
+  subtitle_text = "Minor subsets are single-donor",
+  title_size = 8.8, tag_size = 11.5, outer_margin = panel_margin, max_title_chars = 28L
 )
 
 cl16[, pct_other := pmax(0, 100 - pct_cd8_only - pct_cd4_only)]
@@ -291,12 +254,12 @@ pS2C_base <- ggplot(co_long, aes(x = pct, y = cellstate, fill = grp)) +
     legend.text = element_text(size = 6.5)
   )
 pS2C <- style_sci_panel(
-  pS2C_base, "C", "Transcript-Level Coreceptor Capture",
-  subtitle_text = "3' scRNA-seq coreceptor dropout & helper capture",
-  title_size = 8.6, tag_size = 11.0, outer_margin = panel_margin
+  pS2C_base, "C", "Coreceptor Capture",
+  subtitle_text = "3' scRNA-seq coreceptor dropout",
+  title_size = 8.8, tag_size = 11.5, outer_margin = panel_margin, max_title_chars = 28L
 )
 
-figS2 <- (pS2A / (pS2B | pS2C)) +
+figS2 <- (pS2A / ((pS2B | pS2C) + plot_layout(widths = c(1.12, 1.0)))) +
   plot_layout(heights = c(1.22, 1.0)) +
   plot_annotation(theme = theme(plot.margin = margin(6, 8, 6, 8)))
 save_supp_fig(figS2, 2, w_in = 7.50, h_in = 8.55)
@@ -321,10 +284,9 @@ pS3A_base <- ggplot(pt_finite, aes(x = umap_1, y = umap_2, colour = pseudotime))
   theme(legend.key.height = unit(6, "mm"), legend.key.width = unit(2.6, "mm"),
         legend.title = element_text(size = 6.9, face = "bold"), legend.text = element_text(size = 6.6))
 pS3A <- style_sci_panel(
-  pS3A_base, "A",
-  sprintf("Exploratory Monocle3 Ordering (%s Cells)", format(nrow(pt_finite), big.mark = ",")),
-  subtitle_text = "Root-dependent transcriptional ordering anchored in Tn/Tcm",
-  title_size = 9.0, tag_size = 11.5, outer_margin = panel_margin
+  pS3A_base, "A", "Monocle3 Ordering",
+  subtitle_text = sprintf("%s cells rooted in Tn/Tcm", format(nrow(pt_finite), big.mark = ",")),
+  title_size = 8.8, tag_size = 11.5, outer_margin = panel_margin, max_title_chars = 28L
 )
 
 st_med_pt <- pt_finite[, .(med_pt = median(pseudotime)), by = cellstate][order(med_pt)]
@@ -337,9 +299,9 @@ pS3B_base <- ggplot(pt_finite, aes(x = pseudotime, y = st_ord, fill = cellstate 
   theme_sci_pub(base_size = 8.0, legend_pos = "none") +
   theme(axis.text.y = element_text(size = 6.9, face = "bold"))
 pS3B <- style_sci_panel(
-  pS3B_base, "B", "Pseudotime Distribution Across T Subsets",
-  subtitle_text = "Descriptive transcriptomic continuum (non-lineage-traced)",
-  title_size = 9.0, tag_size = 11.5, outer_margin = panel_margin
+  pS3B_base, "B", "Pseudotime by T Subset",
+  subtitle_text = "Descriptive continuum (non-lineage)",
+  title_size = 8.8, tag_size = 11.5, outer_margin = panel_margin, max_title_chars = 28L
 )
 
 g15_u <- fread(cmd = paste("gzip -dc", shQuote(file.path(pdata_dir, "Fig2D_GSE151530_Tcell_UMAP_and_scores.tsv.gz"))))
@@ -354,16 +316,15 @@ pS3C_base <- ggplot(g15_u, aes(x = UMAP_1, y = UMAP_2, colour = cl_short)) +
   scale_colour_manual(values = pal10, guide = "none") +
   ggrepel::geom_label_repel(
     data = cent15, aes(x = cx, y = cy, label = state_label), inherit.aes = FALSE,
-    size = 2.05, fontface = "bold", fill = scales::alpha("#FFFFFF", 0.85),
+    size = 2.00, fontface = "bold", fill = scales::alpha("#FFFFFF", 0.85),
     colour = "#0F172A", label.size = 0.14, box.padding = 0.16, max.overlaps = Inf, seed = 42
   ) +
   labs(x = "Harmony UMAP 1", y = "Harmony UMAP 2") +
   theme_sci_pub(base_size = 8.0, legend_pos = "none")
 pS3C <- style_sci_panel(
-  pS3C_base, "C",
-  sprintf("GSE151530 HCC T-Cell Atlas (%s Cells)", format(nrow(g15_u), big.mark = ",")),
-  subtitle_text = "25-patient cohort separating C2_Tpex_like_T",
-  title_size = 8.6, tag_size = 11.0, outer_margin = panel_margin
+  pS3C_base, "C", "GSE151530 T-Cell Atlas",
+  subtitle_text = sprintf("%s T cells across 25 patients", format(nrow(g15_u), big.mark = ",")),
+  title_size = 8.8, tag_size = 11.5, outer_margin = panel_margin, max_title_chars = 28L
 )
 
 g15_comp <- fread(file.path(pdata_dir, "GSE151530_HCC_compartment_CXCL13_validation.tsv"))
@@ -381,18 +342,16 @@ pS3D_base <- ggplot(g15_long, aes(x = val, y = Type, fill = metric)) +
   theme(
     legend.direction = "vertical",
     legend.key.size = unit(2.6, "mm"),
-    legend.text = element_text(size = 6.7),
-    axis.text.y = element_text(size = 7.3, face = "bold")
+    legend.text = element_text(size = 6.6),
+    axis.text.y = element_text(size = 7.2, face = "bold")
   )
 pS3D <- style_sci_panel(
-  pS3D_base, "D", "GSE151530 Compartment CXCL13 & Ambient Decay",
-  subtitle_text = sprintf("T cells contribute %.1f%% of CXCL13 UMIs; non-T single-UMIs decay", t_sh15),
-  title_size = 9.0, tag_size = 11.5, outer_margin = panel_margin
+  pS3D_base, "D", "GSE151530 Ambient Decay",
+  subtitle_text = sprintf("T cells carry %.1f%% of CXCL13 UMIs", t_sh15),
+  title_size = 8.8, tag_size = 11.5, outer_margin = panel_margin, max_title_chars = 28L
 )
 
-figS3 <- ((pS3A | pS3B) / (pS3C | pS3D)) +
-  plot_layout(heights = c(1.02, 1.05)) +
-  plot_annotation(theme = theme(plot.margin = margin(6, 8, 6, 8)))
+figS3 <- assemble_sci_bento(list(pS3A, pS3B, pS3C, pS3D), preset = "asymmetric_quad_4", figure_margin = margin(6, 8, 6, 8))
 save_supp_fig(figS3, 3, w_in = 7.50, h_in = 8.35)
 
 # ==============================================================================
@@ -402,8 +361,6 @@ cat("Rendering S4_Fig...\n")
 dbl_smp <- fread(file.path(rev_1116, "results/scRNA/doublet_by_sample.tsv"))
 dbl_st  <- fread(file.path(rev_1116, "results/scRNA/doublet_by_state.tsv"))
 hlp_prx <- fread(file.path(rev_1116, "results/scRNA/cxcl13_cd4_marker_proxy_frozen_cells.tsv"))
-fwrite(dbl_smp, file.path(pdata_dir, "S4A_doublet_by_sample.tsv"), sep = "\t")
-fwrite(dbl_st,  file.path(pdata_dir, "S4B_doublet_by_state.tsv"), sep = "\t")
 
 dbl_smp[, pct_dbl := 100 * fraction_doublet]
 dbl_smp[, sample := factor(sample, levels = dbl_smp[order(pct_dbl), sample])]
@@ -415,11 +372,11 @@ pS4A_base <- ggplot(dbl_smp, aes(x = pct_dbl, y = sample, colour = site)) +
   labs(x = "scDblFinder Candidate Doublets (%)", y = NULL) +
   theme_sci_pub(base_size = 7.8, legend_pos = "bottom") +
   theme(axis.text.y = element_text(size = 6.5, face = "bold"),
-        legend.key.size = unit(2.6, "mm"), legend.text = element_text(size = 6.7))
+        legend.key.size = unit(2.6, "mm"), legend.text = element_text(size = 6.6))
 pS4A <- style_sci_panel(
-  pS4A_base, "A", "Candidate Doublet Rate by Sample",
-  subtitle_text = "Sample-wise scDblFinder call rate across 21 libraries",
-  title_size = 9.0, tag_size = 11.5, outer_margin = panel_margin
+  pS4A_base, "A", "Doublet Rate by Sample",
+  subtitle_text = "scDblFinder across 21 libraries",
+  title_size = 8.8, tag_size = 11.5, outer_margin = panel_margin, max_title_chars = 28L
 )
 
 dbl_st[, pct_dbl := 100 * fraction_doublet]
@@ -431,9 +388,9 @@ pS4B_base <- ggplot(dbl_st, aes(x = pct_dbl, y = cellstate, fill = cellstate == 
   theme_sci_pub(base_size = 7.9, legend_pos = "none") +
   theme(axis.text.y = element_text(size = 6.8, face = "bold"))
 pS4B <- style_sci_panel(
-  pS4B_base, "B", "Candidate Doublet Rate Across 16 T/NK States",
+  pS4B_base, "B", "Doublet Rate by T/NK State",
   subtitle_text = sprintf("Tpex-like doublet rate = %.2f%%", dbl_st[cellstate == "Tpex_like", pct_dbl]),
-  title_size = 9.0, tag_size = 11.5, outer_margin = panel_margin
+  title_size = 8.8, tag_size = 11.5, outer_margin = panel_margin, max_title_chars = 28L
 )
 
 s4c_dt[, celltype := factor(celltype, levels = rev(comp_levels))]
@@ -449,40 +406,38 @@ pS4C_base <- ggplot(s4c_dt, aes(x = gene, y = celltype)) +
   theme_sci_pub(base_size = 8.0, legend_pos = "bottom") +
   theme(
     axis.text.x = element_text(angle = 40, hjust = 1, face = "italic", size = 7.0),
-    axis.text.y = element_text(face = "bold", size = 7.4),
+    axis.text.y = element_text(face = "bold", size = 7.3),
     panel.grid.major = element_blank(),
     legend.key.size = unit(2.6, "mm"),
     legend.text = element_text(size = 6.6)
   )
 pS4C <- style_sci_panel(
-  pS4C_base, "C", "TLS Chemokine, Receptor & B-Cell Genes",
-  subtitle_text = sprintf("CXCR5/MS4A1 in B cells; CD4 helper proxy CXCL13+ = %.1f%% (%d/%d)",
+  pS4C_base, "C", "TLS & B-Cell Marker Profile",
+  subtitle_text = sprintf("CD4 helper proxy CXCL13+ = %.1f%% (%d/%d)",
                           100 * hlp_row$rate_cxcl13[1], hlp_row$n_cxcl13_ge1[1], hlp_row$n_cells[1]),
-  title_size = 9.0, tag_size = 11.5, outer_margin = panel_margin
+  title_size = 8.8, tag_size = 11.5, outer_margin = panel_margin, max_title_chars = 28L
 )
 
 g15_pt <- fread(file.path(pdata_dir, "GSE151530_HCC_patient_level_T_summary.tsv"))
 g15_valid <- g15_pt[n_t_cells >= 25]
 rho_15 <- suppressWarnings(cor.test(g15_valid$pct_tpex_like, g15_valid$pct_cxcl13_pos_t, method = "spearman"))
-pS4D_base <- ggplot(g15_valid, aes(x = pct_tpex_like, y = pct_cxcl13_pos_t, size = n_t_cells)) +
-  geom_point(shape = 21, fill = "#0F766E", colour = "#0F172A", alpha = 0.85, stroke = 0.4) +
-  geom_smooth(method = "lm", se = TRUE, colour = "#334155", fill = "#CBD5E1", linewidth = 0.5, alpha = 0.25, show.legend = FALSE) +
+pS4D_base <- ggplot(g15_valid, aes(x = pct_tpex_like, y = pct_cxcl13_pos_t)) +
+  geom_smooth(method = "lm", formula = y ~ x, se = TRUE, colour = "#334155", fill = "#CBD5E1", linewidth = 0.5, alpha = 0.25) +
+  geom_point(aes(size = n_t_cells), shape = 21, fill = "#0F766E", colour = "#0F172A", alpha = 0.85, stroke = 0.4) +
   scale_size_continuous(range = c(1.8, 4.8), name = "T cells") +
   labs(x = "Patient C2_Tpex_like_T (% of T cells)", y = "Patient CXCL13+ T Cells (% >=1 UMI)") +
   theme_sci_pub(base_size = 8.0, legend_pos = "right") +
   theme(legend.key.size = unit(2.8, "mm"), legend.text = element_text(size = 6.6),
         legend.title = element_text(size = 6.9, face = "bold"))
 pS4D <- style_sci_panel(
-  pS4D_base, "D", "Patient-Level T-Subset Coupling (GSE151530)",
-  subtitle_text = sprintf("Patients with >=25 T cells (n=%d): Spearman rho = %.2f, P = %.3f",
+  pS4D_base, "D", "Patient T-Subset Coupling",
+  subtitle_text = sprintf("GSE151530 (n=%d): rho = %.2f, P = %.3f",
                           nrow(g15_valid), rho_15$estimate, rho_15$p.value),
-  title_size = 9.0, tag_size = 11.5, outer_margin = panel_margin
+  title_size = 8.8, tag_size = 11.5, outer_margin = panel_margin, max_title_chars = 28L
 )
 
-figS4 <- ((pS4A | pS4B) / (pS4C | pS4D)) +
-  plot_layout(heights = c(1.04, 1.0)) +
-  plot_annotation(theme = theme(plot.margin = margin(6, 8, 6, 8)))
-save_supp_fig(figS4, 4, w_in = 7.50, h_in = 8.25)
+figS4 <- assemble_sci_bento(list(pS4A, pS4B, pS4C, pS4D), preset = "asymmetric_quad_4", figure_margin = margin(6, 8, 6, 8))
+save_supp_fig(figS4, 4, w_in = 7.50, h_in = 8.30)
 
 # ==============================================================================
 # S5_Fig: Complete 7-Specimen Visium H&E Spatial Atlas (Including HCC2R & HCC5NR)
@@ -566,13 +521,12 @@ figS5_grid <- Reduce(`/`, row_strips) +
     subtitle = sprintf("All 7 resections (%s in-tissue spots), including lower-UMI specimen HCC2R and non-responder HCC5NR",
                        format(nrow(spots_s5), big.mark = ",")),
     theme = theme(
-      plot.title = element_text(face = "bold", size = 9.6, colour = "#0F172A"),
-      plot.subtitle = element_text(size = 7.6, colour = "#475569"),
+      plot.title = element_text(hjust = 0.5, face = "bold", size = 9.5, colour = "#0F172A"),
+      plot.subtitle = element_text(hjust = 0.5, size = 7.5, colour = "#475569"),
       legend.position = "bottom",
       legend.title = element_text(size = 7.4, face = "bold"),
       legend.text = element_text(size = 7.0),
-      legend.key.width = unit(10, "mm"),
-      legend.key.height = unit(2.6, "mm"),
+      legend.margin = margin(t = 2, b = 2),
       plot.margin = margin(6, 8, 6, 8)
     )
   )
@@ -586,7 +540,6 @@ ici_pts <- fread(file.path(pdata_dir, "Fig6_patient_scores.tsv"))
 ici_eff <- fread(file.path(pdata_dir, "Fig6_response_effects.tsv"))
 ns_qc   <- fread(file.path(pdata_dir, "S6_NanoString_QC.tsv"))
 
-# Panel S6A: GSE140901 RCC vs log2(count+1) and PR_vs_PD vs PR_vs_SD_PD
 g14_sens <- ici_eff[cohort == "GSE140901" & score %in% c("tpex", "cxex", "tls", "cxcl13") &
                     variant %in% c("common_norm", "common_log2_raw")]
 g14_sens[, spec := paste0(
@@ -594,7 +547,7 @@ g14_sens[, spec := paste0(
   " | ",
   ifelse(endpoint == "PR_vs_PD", "PR vs PD (n=14)", "PR vs SD+PD (n=24)")
 )]
-sc_lbl6 <- c("tpex" = "Tpex-like", "cxex" = "CXCL13-exh.", "tls" = "TLS-related", "cxcl13" = "CXCL13 gene")
+sc_lbl6 <- c("tpex" = "Tpex-\nlike", "cxex" = "CXCL13-\nexh.", "tls" = "TLS-\nrelated", "cxcl13" = "CXCL13\ngene")
 g14_sens[, score_lbl := factor(sc_lbl6[score], levels = unname(sc_lbl6))]
 
 pS6A_base <- ggplot(g14_sens, aes(x = score_lbl, y = auc, colour = spec, shape = spec)) +
@@ -610,15 +563,14 @@ pS6A_base <- ggplot(g14_sens, aes(x = score_lbl, y = auc, colour = spec, shape =
     legend.direction = "vertical",
     legend.key.size = unit(2.5, "mm"),
     legend.text = element_text(size = 6.4),
-    axis.text.x = element_text(size = 7.1, face = "bold")
+    axis.text.x = element_text(size = 6.9, face = "bold", lineheight = 0.90)
   )
 pS6A <- style_sci_panel(
-  pS6A_base, "A", "GSE140901 Normalization & SD Sensitivity",
-  subtitle_text = "Stable across RCC housekeeping scaling, raw log2 counts, and SD inclusion",
-  title_size = 8.9, tag_size = 11.5, outer_margin = panel_margin
+  pS6A_base, "A", "GSE140901 Sensitivity",
+  subtitle_text = "RCC vs raw log2 & SD inclusion",
+  title_size = 8.8, tag_size = 11.5, outer_margin = panel_margin, max_title_chars = 28L
 )
 
-# Panel S6B: GSE279750 (n=10) & GSE215011 (n=10) patient-level common-background distributions
 sub_27_21 <- ici_pts[cohort %in% c("GSE279750", "GSE215011") & variant == "common_norm" & endpoint == "published_R_vs_NR"]
 long_27_21 <- melt(sub_27_21, id.vars = c("cohort", "sample_id", "group"),
                    measure.vars = c("tpex", "cxex", "tls"), variable.name = "prog", value.name = "val")
@@ -637,17 +589,16 @@ pS6B_base <- ggplot(long_27_21, aes(x = prog_lbl, y = val, fill = grp_lbl, colou
   theme_sci_pub(base_size = 7.9, legend_pos = "bottom") +
   theme(
     axis.text.x = element_text(angle = 25, hjust = 1, size = 6.9, face = "bold"),
-    strip.text = element_text(size = 7.5, face = "bold"),
+    strip.text = element_text(size = 7.4, face = "bold"),
     legend.key.size = unit(2.6, "mm"),
     legend.text = element_text(size = 6.7)
   )
 pS6B <- style_sci_panel(
-  pS6B_base, "B", "Small Anti-PD-1/L1 Cohorts (n=10 Each)",
-  subtitle_text = "Wide score overlap in GSE279750 and GSE215011",
-  title_size = 8.9, tag_size = 11.5, outer_margin = panel_margin
+  pS6B_base, "B", "Small ICI Cohorts (n=10)",
+  subtitle_text = "GSE215011 & GSE279750 distributions",
+  title_size = 8.8, tag_size = 11.5, outer_margin = panel_margin, max_title_chars = 28L
 )
 
-# Panel S6C: Platform-native vs 695-gene common background & disjoint sensitivity across all 4 cohorts
 bg_cmp <- ici_eff[endpoint %in% c("PR_vs_PD", "published_R_vs_NR") &
                   variant %in% c("common_norm", "platform_norm") &
                   score %in% c("tpex", "cxex", "tpex_disjoint", "cxex_disjoint", "combined_z")]
@@ -668,12 +619,11 @@ pS6C_base <- ggplot(bg_wide, aes(x = platform_norm, y = common_norm, colour = co
   theme(legend.key.size = unit(2.5, "mm"), legend.text = element_text(size = 6.3),
         legend.title = element_text(size = 6.7, face = "bold"))
 pS6C <- style_sci_panel(
-  pS6C_base, "C", "Common vs Native Background Concordance",
-  subtitle_text = sprintf("Cross-cohort AUC concordance (Pearson r = %.3f)", r_bg),
-  title_size = 8.9, tag_size = 11.5, outer_margin = panel_margin
+  pS6C_base, "C", "Background Concordance",
+  subtitle_text = sprintf("Common vs native AUC (r = %.3f)", r_bg),
+  title_size = 8.8, tag_size = 11.5, outer_margin = panel_margin, max_title_chars = 28L
 )
 
-# Panel S6D: GSE140901 NanoString nCounter technical cartridge QC
 ns_long <- rbind(
   ns_qc[, .(sample_id, metric = "FOV Counted Fraction", val = fov_fraction, thr = 0.75)],
   ns_qc[, .(sample_id, metric = "Positive Control Linearity R2", val = pos_linearity_r2, thr = 0.95)],
@@ -683,20 +633,18 @@ pS6D_base <- ggplot(ns_long, aes(x = val, y = metric)) +
   geom_boxplot(width = 0.42, fill = "#E2E8F0", colour = "#0F172A", outlier.shape = NA, linewidth = 0.4) +
   geom_jitter(height = 0.14, size = 1.6, colour = "#0F766E", alpha = 0.85) +
   facet_wrap(~ metric, scales = "free", ncol = 1) +
-  labs(x = "Technical QC Value (n=24 Pretreatment RCC Files)", y = NULL) +
+  labs(x = "Technical QC Metric (n=24 RCC Files)", y = NULL) +
   theme_sci_pub(base_size = 7.8, legend_pos = "none") +
   theme(axis.text.y = element_blank(), axis.ticks.y = element_blank(),
         strip.text = element_text(size = 7.2, face = "bold"))
 pS6D <- style_sci_panel(
-  pS6D_base, "D", "NanoString nCounter Technical QC",
-  subtitle_text = sprintf("Min positive R2 = %.4f; min FOV fraction = %.3f",
+  pS6D_base, "D", "NanoString Cartridge QC",
+  subtitle_text = sprintf("Min R2 = %.4f; min FOV = %.3f",
                           min(ns_qc$pos_linearity_r2), min(ns_qc$fov_fraction)),
-  title_size = 8.9, tag_size = 11.5, outer_margin = panel_margin
+  title_size = 8.8, tag_size = 11.5, outer_margin = panel_margin, max_title_chars = 28L
 )
 
-figS6 <- ((pS6A | pS6B) / (pS6C | pS6D)) +
-  plot_layout(heights = c(1.05, 1.0)) +
-  plot_annotation(theme = theme(plot.margin = margin(6, 8, 6, 8)))
+figS6 <- assemble_sci_bento(list(pS6A, pS6B, pS6C, pS6D), preset = "asymmetric_quad_4", figure_margin = margin(6, 8, 6, 8))
 save_supp_fig(figS6, 6, w_in = 7.50, h_in = 8.35)
 
 # ==============================================================================
@@ -707,15 +655,13 @@ tcga_os <- fread(file.path(pdata_dir, "Fig5_patient_scores_OS.tsv"))
 km_all  <- fread(file.path(pdata_dir, "Fig5_existing_V4_KM_curves_with_CI.tsv"))
 hr_sdiq <- fread(file.path(pdata_dir, "TCGA_Cox_HR_per_SD_and_IQR.tsv"))
 ph_dt   <- fread(file.path(rev_1116, "results/tcga/schoenfeld_ph.tsv"))
-fwrite(ph_dt, file.path(pdata_dir, "S7D_schoenfeld_ph.tsv"), sep = "\t")
 
-# Panel S7A: Raw singscore dispersion explaining why unscaled HR per 1.0 raw unit is extreme
 raw_long <- rbind(
-  tcga_os[, .(prog = "Tpex-like\n(raw)", val = tpex_score)],
-  tcga_os[, .(prog = "CXCL13-exh.\n(raw)", val = cxcl13_score)],
+  tcga_os[, .(prog = "Tpex-\nlike", val = tpex_score)],
+  tcga_os[, .(prog = "CXCL13-\nexh.", val = cxcl13_score)],
   tcga_os[, .(prog = "Composite\n(raw)", val = combined_additive_score)]
 )
-raw_long[, prog := factor(prog, levels = c("Tpex-like\n(raw)", "CXCL13-exh.\n(raw)", "Composite\n(raw)"))]
+raw_long[, prog := factor(prog, levels = c("Tpex-\nlike", "CXCL13-\nexh.", "Composite\n(raw)"))]
 tp_sd_raw <- hr_sdiq[scope == "full_355" & score == "tpex", sd_raw][1]
 tp_iq_raw <- hr_sdiq[scope == "full_355" & score == "tpex", iqr_raw][1]
 
@@ -728,12 +674,11 @@ pS7A_base <- ggplot(raw_long, aes(x = prog, y = val, fill = prog)) +
   theme_sci_pub(base_size = 8.0, legend_pos = "none") +
   theme(axis.text.x = element_text(size = 7.2, face = "bold", lineheight = 0.92))
 pS7A <- style_sci_panel(
-  pS7A_base, "A", "Narrow Raw Score Dispersion",
-  subtitle_text = sprintf("Tpex-like raw SD = %.3f, IQR = %.3f (>7 SD per 1.0 unit)", tp_sd_raw, tp_iq_raw),
-  title_size = 8.5, tag_size = 11.0, outer_margin = panel_margin
+  pS7A_base, "A", "Raw Score Dispersion",
+  subtitle_text = sprintf("Tpex SD = %.3f, IQR = %.3f (>7 SD/unit)", tp_sd_raw, tp_iq_raw),
+  title_size = 8.8, tag_size = 11.5, outer_margin = panel_margin, max_title_chars = 28L
 )
 
-# Panel S7B: Descriptive KM curves for CXCL13-exhaustion and 3-group exploratory composite
 km_cx3 <- km_all[variable %in% c("cxcl13_group", "combined_three_group") & time_days <= 3652.5]
 km_cx3[, time_yr := time_days / 365.25]
 km_cx3[, grp_clean := sub("^.*=", "", group)]
@@ -753,12 +698,11 @@ pS7B_base <- ggplot(km_cx3, aes(x = time_yr, y = survival, colour = grp_clean)) 
   theme(strip.text = element_text(size = 7.1, face = "bold"),
         legend.key.size = unit(2.4, "mm"), legend.text = element_text(size = 6.3))
 pS7B <- style_sci_panel(
-  pS7B_base, "B", "Descriptive Exhaustion & Composite OS",
-  subtitle_text = "Secondary splits in deduplicated primary HCC (N=355)",
-  title_size = 8.5, tag_size = 11.0, outer_margin = panel_margin
+  pS7B_base, "B", "Exhaustion & Composite OS",
+  subtitle_text = "Secondary descriptive splits (N=355)",
+  title_size = 8.8, tag_size = 11.5, outer_margin = panel_margin, max_title_chars = 28L
 )
 
-# Panel S7C: Direct comparison of HR per 1 SD vs HR per 1 IQR (Unadjusted n=355 & Clinical-Adjusted n=331)
 hr_use <- hr_sdiq[(scope == "full_355" & model == "Unadjusted") |
                   (scope == "complete_331" & model == "Adjusted_age_sex_stage")]
 hr_long <- rbind(
@@ -766,11 +710,8 @@ hr_long <- rbind(
   hr_use[, .(model, score, scale_type = "Per 1 IQR", hr = hr_per_iqr, lwr = hr_iqr_lwr, upr = hr_iqr_upr, p_wald)]
 )
 sc_map7 <- c(
-  "tpex" = "Tpex-like",
-  "cxex" = "CXCL13-exh.",
-  "cd8" = "CD8A/CD8B",
-  "tpex_no_cd8" = "Tpex (no CD8)",
-  "combined" = "Composite"
+  "tpex" = "Tpex-like", "cxex" = "CXCL13-exh.",
+  "cd8" = "CD8A/CD8B", "tpex_no_cd8" = "Tpex (no CD8)", "combined" = "Composite"
 )
 hr_long[, score_lbl := factor(sc_map7[score], levels = rev(unname(sc_map7)))]
 hr_long[, mod_lbl := factor(ifelse(model == "Unadjusted", "Unadj. (n=355)", "Adj. (n=331)"),
@@ -789,12 +730,11 @@ pS7C_base <- ggplot(hr_long, aes(x = hr, y = score_lbl, colour = scale_type, sha
         axis.text.y = element_text(size = 7.0, face = "bold"),
         legend.key.size = unit(2.6, "mm"), legend.text = element_text(size = 6.8))
 pS7C <- style_sci_panel(
-  pS7C_base, "C", "Standardized Hazard Ratios (SD vs IQR)",
-  subtitle_text = "Unadjusted vs age/sex/stage-adjusted models",
-  title_size = 8.5, tag_size = 11.0, outer_margin = panel_margin
+  pS7C_base, "C", "Standardized HRs (SD vs IQR)",
+  subtitle_text = "Unadjusted vs clinical-adjusted",
+  title_size = 8.8, tag_size = 11.5, outer_margin = panel_margin, max_title_chars = 28L
 )
 
-# Panel S7D: Schoenfeld proportional-hazards global and covariate test P-values
 ph_glob <- ph_dt[scope == "complete_main" & term == "GLOBAL"]
 ph_glob[, mod_clean := c(
   "clinical" = "Clinical only",
@@ -810,17 +750,16 @@ pS7D_base <- ggplot(ph_glob, aes(x = p, y = mod_clean)) +
   geom_vline(xintercept = 0.05, linetype = "dashed", colour = "#DC2626", linewidth = 0.45) +
   geom_col(width = 0.48, fill = "#CBD5E1", alpha = 0.75) +
   geom_point(size = 2.4, colour = "#0F766E") +
-  scale_x_continuous(limits = c(0, 1.0), breaks = c(0.05, 0.25, 0.50, 0.75, 1.00)) +
-  labs(x = "Global Schoenfeld Residual Test P-value", y = NULL) +
+  scale_x_continuous(limits = c(0, 1.04), breaks = c(0.05, 0.25, 0.50, 0.75, 1.00), labels = c("0.05", "0.25", "0.50", "0.75", "1.0")) +
+  labs(x = "Global Schoenfeld P-value", y = NULL) +
   theme_sci_pub(base_size = 7.9, legend_pos = "none") +
-  theme(axis.text.y = element_text(size = 6.9, face = "bold"))
+  theme(axis.text.y = element_text(size = 6.9, face = "bold"),
+        plot.margin = margin(4, 10, 4, 4))
 pS7D <- style_sci_panel(
-  pS7D_base, "D", "Proportional Hazards Diagnostics (n=331)",
-  subtitle_text = sprintf("All multivariable models satisfy PH assumption (min global P = %.3f)", min(ph_glob$p)),
-  title_size = 8.9, tag_size = 11.5, outer_margin = panel_margin
+  pS7D_base, "D", "Schoenfeld PH Diagnostics",
+  subtitle_text = sprintf("All models satisfy PH (min P = %.3f)", min(ph_glob$p)),
+  title_size = 8.8, tag_size = 11.5, outer_margin = panel_margin, max_title_chars = 28L
 )
 
-figS7 <- ((pS7A | pS7B) / (pS7C | pS7D)) +
-  plot_layout(heights = c(1.02, 1.02)) +
-  plot_annotation(theme = theme(plot.margin = margin(6, 8, 6, 8)))
+figS7 <- assemble_sci_bento(list(pS7A, pS7B, pS7C, pS7D), preset = "asymmetric_quad_4", figure_margin = margin(6, 8, 6, 8))
 save_supp_fig(figS7, 7, w_in = 7.50, h_in = 8.35)
