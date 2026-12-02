@@ -54,6 +54,13 @@ state_levels <- c(
   "Tn_Tcm", "Tcm", "Tpex_like", "Early_Tex", "Terminal_Tex", "Treg", "Cycling_T",
   "Tumor_T1", "Tumor_T2", "Tumor_T3", "Tumor_T4", "Tumor_T5", "Tumor_T6", "Tumor_T7", "NK", "NK_dim"
 )
+disp_state16 <- c(
+  "Tn_Tcm" = "Tn/Tcm", "Tcm" = "Tcm", "Tpex_like" = "Tpex-like",
+  "Early_Tex" = "Early Tex", "Terminal_Tex" = "Terminal Tex", "Treg" = "Treg",
+  "Cycling_T" = "Cycling T", "Tumor_T1" = "Tumor T1", "Tumor_T2" = "Tumor T2",
+  "Tumor_T3" = "Tumor T3", "Tumor_T4" = "Tumor T4", "Tumor_T5" = "Tumor T5",
+  "Tumor_T6" = "Tumor T6", "Tumor_T7" = "Tumor T7", "NK" = "NK", "NK_dim" = "NK dim"
+)
 umap_dt[, cellstate := factor(cellstate, levels = state_levels)]
 
 pal16 <- c(
@@ -65,6 +72,7 @@ pal16 <- c(
 )
 
 cent1 <- umap_dt[, .(cx = median(UMAP1), cy = median(UMAP2), n = .N), by = cellstate]
+cent1[, disp_lbl := disp_state16[as.character(cellstate)]]
 xr <- range(umap_dt$UMAP1); yr <- range(umap_dt$UMAP2)
 dx <- diff(xr); dy <- diff(yr)
 
@@ -73,7 +81,7 @@ p1A_base <- ggplot(umap_dt, aes(x = UMAP1, y = UMAP2, colour = cellstate)) +
   scale_colour_manual(values = pal16, guide = "none") +
   ggrepel::geom_label_repel(
     data = cent1[n >= 120],
-    aes(x = cx, y = cy, label = gsub("_", " ", as.character(cellstate))), inherit.aes = FALSE,
+    aes(x = cx, y = cy, label = disp_lbl), inherit.aes = FALSE,
     size = 2.05, fontface = "bold", fill = scales::alpha("#FFFFFF", 0.85),
     colour = "#0F172A", label.size = 0.14, label.padding = unit(1.1, "pt"),
     box.padding = 0.15, max.overlaps = Inf, seed = 42
@@ -85,7 +93,7 @@ p1A_base <- ggplot(umap_dt, aes(x = UMAP1, y = UMAP2, colour = cellstate)) +
   annotate("text", x = xr[1] + 0.09 * dx, y = yr[1] - 0.045 * dy, label = "UMAP 1", size = 2.15, fontface = "bold") +
   annotate("text", x = xr[1] - 0.05 * dx, y = yr[1] + 0.09 * dy, label = "UMAP 2", size = 2.15, fontface = "bold", angle = 90) +
   coord_cartesian(xlim = c(xr[1] - 0.10 * dx, xr[2] + 0.05 * dx), ylim = c(yr[1] - 0.10 * dy, yr[2] + 0.05 * dy), expand = FALSE) +
-  theme_void() +
+  theme_void(base_family = SCI_FONT_FAMILY) +
   theme(plot.background = element_rect(fill = "white", colour = NA))
 p1A <- style_sci_panel(
   p1A_base, "A",
@@ -101,13 +109,13 @@ sel_genes <- c("CD3D", "CD8A", "CD8B", "CD4", "FOXP3", "MKI67", "NCAM1",
                "PDCD1", "TOX", "TIGIT", "HAVCR2", "CXCL13", "GZMB", "PRF1")
 mk_sub <- mk_dt[gene %in% sel_genes]
 short_state_lbl <- c(
-  "Tn_Tcm" = "Tn_Tcm", "Tcm" = "Tcm (CD8+ GZMK+)", "Tpex_like" = "Tpex-like (Cluster 4)",
-  "Early_Tex" = "Early_Tex (XCL1+)", "Terminal_Tex" = "Terminal_Tex (GZMB+)",
-  "Treg" = "Treg (FOXP3+)", "Cycling_T" = "Cycling_T (MKI67+)",
-  "Tumor_T1" = "Tumor_T1 (Tm/Th mix)", "Tumor_T2" = "Tumor_T2 (IL7R+ CD8)",
-  "Tumor_T3" = "Tumor_T3 (Effector mix)", "Tumor_T4" = "Tumor_T4 (Cytotox Tm)",
-  "Tumor_T5" = "Tumor_T5 (CXCL13+ CD8)", "Tumor_T6" = "Tumor_T6 (Minor)",
-  "Tumor_T7" = "Tumor_T7 (1-donor)", "NK" = "NK (Cytotoxic)", "NK_dim" = "NK_dim (Minor)"
+  "Tn_Tcm" = "Tn/Tcm", "Tcm" = "Tcm (CD8+ GZMK+)", "Tpex_like" = "Tpex-like (Cluster 4)",
+  "Early_Tex" = "Early Tex (XCL1+)", "Terminal_Tex" = "Terminal Tex (GZMB+)",
+  "Treg" = "Treg (FOXP3+)", "Cycling_T" = "Cycling T (MKI67+)",
+  "Tumor_T1" = "Tumor T1 (Tm/Th mix)", "Tumor_T2" = "Tumor T2 (IL7R+ CD8)",
+  "Tumor_T3" = "Tumor T3 (Effector mix)", "Tumor_T4" = "Tumor T4 (Cytotox Tm)",
+  "Tumor_T5" = "Tumor T5 (CXCL13+ CD8)", "Tumor_T6" = "Tumor T6 (Minor)",
+  "Tumor_T7" = "Tumor T7 (1-donor)", "NK" = "NK (Cytotoxic)", "NK_dim" = "NK dim (Minor)"
 )
 mk_sub[, state_disp := factor(short_state_lbl[cellstate], levels = rev(unname(short_state_lbl[state_levels])))]
 mk_sub[, gene := factor(gene, levels = sel_genes)]
@@ -132,7 +140,7 @@ p1B_base <- ggplot(mk_sub, aes(x = gene, y = state_disp)) +
   )
 p1B <- style_sci_panel(
   p1B_base, "B", "Lineage & Exhaustion Profile",
-  subtitle_text = "Tpex-like and Tumor_T1-T7 markers",
+  subtitle_text = "Tpex-like and Tumor T1-T7 markers",
   title_size = 8.9, tag_size = 11.8, outer_margin = panel_margin, max_title_chars = 30L
 )
 
@@ -159,7 +167,7 @@ p1C_base <- ggplot(feat_long, aes(x = UMAP1, y = UMAP2, colour = expr_rel)) +
     breaks = c(0, 0.5, 1.0), labels = sprintf("%.2f", c(0, 0.5, 1.0)),
     name = "Scaled\nlog-expr"
   ) +
-  theme_void(base_size = 8.0) +
+  theme_void(base_size = 8.0, base_family = SCI_FONT_FAMILY) +
   theme(
     strip.text = element_text(face = "bold.italic", size = 7.6, colour = "#0F172A", margin = margin(b = 2, t = 2)),
     legend.position = "right",
@@ -236,8 +244,8 @@ de_tum <- de_dt[scope == "tumor_primary"]
 key_de_genes <- c("TCF7", "CCR7", "IL7R", "SELL", "XCL1", "ICOS", "GZMK", "CD8B", "CD8A", "PDCD1", "TOX", "TIGIT", "HAVCR2")
 grid_de <- CJ(gene = key_de_genes, comparator = c("Tn_Tcm", "Tcm", "Early_Tex", "Terminal_Tex"))
 de_merged <- merge(grid_de, de_tum[, .(gene, comparator, logFC, FDR)], by = c("gene", "comparator"), all.x = TRUE)
-comp_disp_1l <- c("Tn_Tcm" = "vs Tn/Tcm", "Tcm" = "vs Tcm", "Early_Tex" = "vs Early_Tex", "Terminal_Tex" = "vs Term_Tex")
-comp_disp_2l <- c("Tn_Tcm" = "vs\nTn/Tcm", "Tcm" = "vs\nTcm", "Early_Tex" = "vs\nEarly_Tex", "Terminal_Tex" = "vs\nTerm_Tex")
+comp_disp_1l <- c("Tn_Tcm" = "vs Tn/Tcm", "Tcm" = "vs Tcm", "Early_Tex" = "vs Early Tex", "Terminal_Tex" = "vs Term Tex")
+comp_disp_2l <- c("Tn_Tcm" = "vs\nTn/Tcm", "Tcm" = "vs\nTcm", "Early_Tex" = "vs\nEarly Tex", "Terminal_Tex" = "vs\nTerm Tex")
 de_merged[, comp_lbl := factor(comp_disp_1l[comparator], levels = unname(comp_disp_1l))]
 de_merged[, gene := factor(gene, levels = rev(key_de_genes))]
 de_merged[, is_nd := is.na(logFC)]
@@ -289,7 +297,7 @@ p2C_base <- ggplot(bm_use, aes(x = comp_disp, y = auc, fill = bench_disp, colour
   )
 p2C <- style_sci_panel(
   p2C_base, "C", "Holdout Benchmark AUROC",
-  subtitle_text = sprintf("vs Term_Tex AUROC = %.3f (P = %.4f)", au_term_ho, p_term_ho),
+  subtitle_text = sprintf("vs Term Tex AUROC = %.3f (P = %.4f)", au_term_ho, p_term_ho),
   title_size = 8.9, tag_size = 11.8, outer_margin = panel_margin, max_title_chars = 28L
 )
 
@@ -379,11 +387,11 @@ p3A <- style_sci_panel(
 # Panel 3B: T/NK 16-state CXCL13 (>=1 & >=2 UMI) vs canonical receptor CXCR5 detection
 tnk_det <- fread(file.path(pdata_dir, "Fig3_TNK_detection.tsv"))
 tnk_det[, `:=`(pct_cx13_1 = 100 * rate_cxcl13, pct_cx13_2 = 100 * rate_cxcl13_ge2, pct_cxr5 = 100 * rate_cxcr5)]
-ord_st3 <- tnk_det[order(pct_cx13_1), cellstate]
+ord_st3 <- unname(disp_state16[tnk_det[order(pct_cx13_1), cellstate]])
 tnk_det_long <- rbind(
-  tnk_det[, .(cellstate, channel = "CXCL13 (>=1 UMI)", pct = pct_cx13_1)],
-  tnk_det[, .(cellstate, channel = "CXCL13 (>=2 UMI)", pct = pct_cx13_2)],
-  tnk_det[, .(cellstate, channel = "CXCR5 (>=1 UMI)",  pct = pct_cxr5)]
+  tnk_det[, .(cellstate = disp_state16[cellstate], channel = "CXCL13 (>=1 UMI)", pct = pct_cx13_1)],
+  tnk_det[, .(cellstate = disp_state16[cellstate], channel = "CXCL13 (>=2 UMI)", pct = pct_cx13_2)],
+  tnk_det[, .(cellstate = disp_state16[cellstate], channel = "CXCR5 (>=1 UMI)",  pct = pct_cxr5)]
 )
 tnk_det_long[, cellstate := factor(cellstate, levels = ord_st3)]
 tnk_det_long[, channel := factor(channel, levels = c("CXCL13 (>=1 UMI)", "CXCL13 (>=2 UMI)", "CXCR5 (>=1 UMI)"))]
@@ -402,7 +410,7 @@ p3B_base <- ggplot(tnk_det_long, aes(x = pct, y = cellstate, colour = channel, s
   )
 p3B <- style_sci_panel(
   p3B_base, "B", "CXCL13 & CXCR5 Across T/NK",
-  subtitle_text = "Enriched in Tumor_T5, Cycling_T, and Treg",
+  subtitle_text = "Enriched in Tumor T5, Cycling T, and Treg",
   title_size = 8.9, tag_size = 11.8, outer_margin = panel_margin, max_title_chars = 28L
 )
 
@@ -416,19 +424,27 @@ cmp_dbl <- merge(
 r_dbl <- cor(cmp_dbl$pct_all, cmp_dbl$pct_sing, method = "pearson")
 
 lbl_3C <- copy(cmp_dbl[pct_all >= 3.0 | cellstate == "Tpex_like"])
-lbl_3C[, nx3 := fifelse(cellstate == "Tpex_like", 5.2, fifelse(cellstate == "Tumor_T6", -2.2, 0.0))]
-lbl_3C[, ny3 := fifelse(cellstate == "Tpex_like", 0.5, fifelse(cellstate == "Tumor_T6", 2.2, 0.0))]
+lbl_3C[, disp_cs := disp_state16[cellstate]]
+lbl_3C[, nx3 := fifelse(cellstate == "Tpex_like", 5.2,
+                fifelse(cellstate == "Tumor_T5", -5.8,
+                fifelse(cellstate == "Cycling_T", -3.8,
+                fifelse(cellstate == "Tumor_T6", -2.2, 0.0))))]
+lbl_3C[, ny3 := fifelse(cellstate == "Tpex_like", 0.5,
+                fifelse(cellstate == "Tumor_T5", 0.4,
+                fifelse(cellstate == "Cycling_T", -3.2,
+                fifelse(cellstate == "Tumor_T6", 2.2, 0.0))))]
 
 p3C_base <- ggplot(cmp_dbl, aes(x = pct_all, y = pct_sing)) +
   geom_abline(slope = 1, intercept = 0, linetype = "dashed", colour = "#64748B", linewidth = 0.45) +
   geom_point(aes(size = n_all), shape = 21, fill = "#0F766E", colour = "#0F172A", alpha = 0.85, stroke = 0.4) +
   ggrepel::geom_text_repel(
     data = lbl_3C,
-    aes(label = cellstate), size = 2.12, fontface = "bold",
+    aes(label = disp_cs), size = 2.12, fontface = "bold",
     nudge_x = lbl_3C$nx3, nudge_y = lbl_3C$ny3,
-    box.padding = 0.42, point.padding = 0.30, force = 6.0, min.segment.length = 0,
+    box.padding = 0.46, point.padding = 0.36, force = 6.5, min.segment.length = 0,
     segment.size = 0.30, segment.colour = "#475569", max.overlaps = Inf, seed = 42
   ) +
+  coord_cartesian(xlim = c(-0.5, 27.2), ylim = c(-0.5, 28.5)) +
   scale_size_continuous(range = c(1.8, 4.8), guide = "none") +
   labs(x = "All Retained Cells (% CXCL13+)", y = "scDblFinder Singlets (% CXCL13+)") +
   theme_sci_pub(base_size = 8.0, legend_pos = "none") +
@@ -445,9 +461,9 @@ ds_focus <- ds_det[site %in% c("Tumor", "Normal") & cellstate %in% c("Tumor_T5",
 ds_focus[, pct_pos := 100 * rate_cxcl13]
 ds_focus[, site_lbl := factor(ifelse(site == "Tumor", "Primary Tumor", "Adjacent Liver"),
                               levels = c("Primary Tumor", "Adjacent Liver"))]
-ds_focus[, cellstate := factor(cellstate, levels = c("Tumor_T5", "Cycling_T", "Treg", "Tpex_like"))]
+ds_focus[, cellstate_disp := factor(disp_state16[cellstate], levels = c("Tumor T5", "Cycling T", "Treg", "Tpex-like"))]
 
-p3D_base <- ggplot(ds_focus, aes(x = cellstate, y = pct_pos, fill = site_lbl, colour = site_lbl)) +
+p3D_base <- ggplot(ds_focus, aes(x = cellstate_disp, y = pct_pos, fill = site_lbl, colour = site_lbl)) +
   geom_boxplot(position = position_dodge(width = 0.72), width = 0.56, alpha = 0.25, outlier.shape = NA, linewidth = 0.4) +
   geom_point(position = position_jitterdodge(jitter.width = 0.08, dodge.width = 0.72, seed = 42), size = 1.65, alpha = 0.88) +
   scale_fill_manual(values = c("Primary Tumor" = "#DC2626", "Adjacent Liver" = "#2563EB"), name = NULL) +
@@ -464,7 +480,7 @@ p3D <- style_sci_panel(
 
 fig3 <- (
   ((p3A | p3B) + plot_layout(widths = c(1.0, 1.28))) /
-  ((p3C | p3D) + plot_layout(widths = c(1.0, 1.18)))
+  ((free_sci_left(p3C) | p3D) + plot_layout(widths = c(1.0, 1.18)))
 ) + plot_layout(heights = c(1.08, 1.0)) +
   plot_annotation(theme = theme(plot.margin = margin(6, 8, 6, 8)))
 save_plos_fig(fig3, 3, w_in = 7.50, h_in = 8.25)

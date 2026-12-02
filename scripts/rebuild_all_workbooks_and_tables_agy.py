@@ -144,9 +144,15 @@ LABELS = {
     "same_spot": "Within-spot association", "neighbor": "Immediate-neighbor association",
     "PR_vs_PD": "PR versus PD", "PR_vs_SD_PD": "PR versus SD or PD",
     "published_R_vs_NR": "Published responder versus nonresponder groups",
-    "Tpex_like": "Tpex-like", "Tn_Tcm": "Naive/central-memory-like", "Tcm": "Central-memory-like",
-    "Early_Tex": "Early exhaustion", "Terminal_Tex": "Terminal exhaustion",
-    "Cycling_T": "Cycling T", "Tumor": "Primary tumour", "Normal": "Adjacent liver",
+    "Tpex_like": "Tpex-like", "Tn_Tcm": "Tn/Tcm (naive/central-memory-like)", "Tcm": "Tcm (central-memory-like)",
+    "Early_Tex": "Early Tex", "Terminal_Tex": "Terminal Tex",
+    "Cycling_T": "Cycling T", "NK_dim": "NK dim",
+    "C0_IL7R_CD4_Tm": "C0: IL7R CD4 Tm", "C1_CD8_Effector_Tex": "C1: CD8 Effector Tex",
+    "C2_Tpex_like_T": "C2: Tpex-like T", "C3_CXCL13_CD8_Tex": "C3: CXCL13 CD8 Tex",
+    "C4_FOXP3_Treg": "C4: FOXP3 Treg", "C5_Cytotoxic_CD8": "C5: Cytotoxic CD8",
+    "C6_CD4_CD8_Memory_T": "C6: CD4/CD8 Memory T", "C7_IL7R_CD8_Tm": "C7: IL7R CD8 Tm",
+    "C8_Cycling_Exhausted_T": "C8: Cycling Exhausted T", "C9_Minor_Memory_T": "C9: Minor Memory T",
+    "Tumor": "Primary tumour", "Normal": "Adjacent liver",
     "Lymph": "Metastatic lymph node", "PVTT": "Portal vein tumour thrombus",
     "None": "All patients", "UNKNOWN": "Unknown", "ESTIMATED": "Estimated",
     "NA_LT3_DONOR_PAIRS": "Not estimable, fewer than three donor pairs",
@@ -320,7 +326,7 @@ def visible(value: str, field: str):
     if value in LABELS:
         return LABELS[value]
     if value.startswith("Tumor_T"):
-        return value
+        return value.replace("_", " ")
     if value.endswith("_z") and value[:-2] in LABELS:
         return LABELS[value[:-2]] + " per SD"
     if value.startswith("unadjusted_") and value[11:] in LABELS:

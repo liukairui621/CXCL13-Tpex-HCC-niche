@@ -1,6 +1,6 @@
 #!/usr/bin/env Rscript
 # ==============================================================================
-# sci_pub_plot_primitives.R (v1.4 — Same-Row Tag-Title Center Lock, Bento 2D Spanning & Editable Vector PDF Edition)
+# sci_pub_plot_primitives.R (v1.5 — Floating-Point Helvetica/Arial Kerning, Auto Y-Axis Free & Same-Row Header Lock)
 # High-Density CAS Tier-1 / Tier-2-Top Bioinformatics Publication Primitives
 #
 # Eliminates monotonous bare dot-whisker / matplotlib stick plots AND fixes patchwork
@@ -41,8 +41,39 @@ get_sci_palette <- function(name = "npg", n = NULL) {
   grDevices::colorRampPalette(pal)(n)
 }
 
+.sci_init_publication_fonts <- function() {
+  helv <- grDevices::pdfFonts()$Helvetica
+  if (!is.null(helv)) {
+    grDevices::pdfFonts("Liberation Sans" = helv, "Arial" = helv, "Helvetica" = helv)
+  }
+  ps_helv <- grDevices::postscriptFonts()$Helvetica
+  if (!is.null(ps_helv)) {
+    grDevices::postscriptFonts("Liberation Sans" = ps_helv, "Arial" = ps_helv, "Helvetica" = ps_helv)
+  }
+  fam <- "sans"
+  if (requireNamespace("systemfonts", quietly = TRUE)) {
+    fams <- unique(systemfonts::system_fonts()$family)
+    if ("Arial" %in% fams) {
+      fam <- "Arial"
+    } else if ("Helvetica" %in% fams) {
+      fam <- "Helvetica"
+    } else if ("Liberation Sans" %in% fams) {
+      fam <- "Liberation Sans"
+    }
+  }
+  ggplot2::update_geom_defaults("text", list(family = fam))
+  ggplot2::update_geom_defaults("label", list(family = fam))
+  if (requireNamespace("ggrepel", quietly = TRUE)) {
+    ggplot2::update_geom_defaults("text_repel", list(family = fam))
+    ggplot2::update_geom_defaults("label_repel", list(family = fam))
+  }
+  fam
+}
+
+SCI_FONT_FAMILY <- .sci_init_publication_fonts()
+
 theme_sci_pub <- function(base_size = 9.5, legend_pos = "bottom") {
-  theme_classic(base_size = base_size, base_family = "sans") +
+  theme_classic(base_size = base_size, base_family = SCI_FONT_FAMILY) +
     theme(
       axis.line = element_line(colour = "#1F2937", linewidth = 0.45),
       axis.ticks = element_line(colour = "#1F2937", linewidth = 0.4),
@@ -219,7 +250,10 @@ style_sci_panel <- function(
   p_styled
 }
 
-#' Export publication-grade LZW TIFF (600 dpi), PNG preview (300 dpi), and Editable Vector PDF (`cairo_pdf`)
+#' Export publication-grade LZW TIFF (600 dpi), PNG preview (300 dpi), and Editable Vector PDF
+#' Uses native `grDevices::pdf(..., version = "1.4", useDingbats = FALSE)` mapped to `Helvetica`
+#' instead of `cairo_pdf`, eliminating Cairo 72-dpi glyph-hinting kerning jitter (`Te c hnical` / `Nati ve`)
+#' while keeping full-alphabet vector editability in Adobe Illustrator / Acrobat / Inkscape!
 save_sci_figure <- function(
   plot_obj, tiff_path = NULL, width_in = 7.50, height_in = 8.35,
   png_path = NULL, pdf_path = NULL, tiff_dpi = 600, png_dpi = 300
@@ -240,15 +274,47 @@ save_sci_figure <- function(
   }
   if (!is.null(pdf_path) && nzchar(pdf_path)) {
     dir.create(dirname(pdf_path), recursive = TRUE, showWarnings = FALSE)
-    if (capabilities("cairo")) {
-      grDevices::cairo_pdf(pdf_path, width = width_in, height = height_in, bg = "white", fallback_resolution = 400)
-    } else {
-      grDevices::pdf(pdf_path, width = width_in, height = height_in, bg = "white", useDingbats = FALSE)
-    }
+    grDevices::pdf(pdf_path, width = width_in, height = height_in, bg = "white",
+                   version = "1.4", useDingbats = FALSE, family = "Helvetica")
     print(plot_obj)
     grDevices::dev.off()
   }
   invisible(TRUE)
+}
+
+#' Release a numeric-axis panel's left plot & label boundary when stacked above/below a wide
+#' categorical-label panel (prevents the `Figure 3C` y-axis title chasm while keeping `Row 3` tag/title locked!)
+free_sci_left <- function(p, type = "panel") {
+  if (exists("free", envir = asNamespace("patchwork"), inherits = FALSE)) {
+    return(patchwork::free(p, type = type, side = "l"))
+  }
+  p
+}
+
+.sci_y_tick_max_chars <- function(p) {
+  if (!inherits(p, "gg") || inherits(p, "patchwork")) return(NA_integer_)
+  tryCatch({
+    b <- ggplot2::ggplot_build(p)
+    lbls <- b$layout$panel_params[[1]]$y$get_labels()
+    lbls <- as.character(lbls[!is.na(lbls)])
+    if (length(lbls) == 0L) return(0L)
+    lines <- unlist(strsplit(lbls, "\n", fixed = TRUE))
+    if (length(lines) == 0L) return(0L)
+    max(nchar(lines), na.rm = TRUE)
+  }, error = function(e) NA_integer_)
+}
+
+.sci_balance_vertical_left_axes <- function(p_top, p_bot) {
+  w_top <- .sci_y_tick_max_chars(p_top)
+  w_bot <- .sci_y_tick_max_chars(p_bot)
+  if (!is.na(w_top) && !is.na(w_bot)) {
+    if (w_top >= 8L && w_bot > 0L && w_bot <= 5L) {
+      p_bot <- free_sci_left(p_bot, type = "panel")
+    } else if (w_bot >= 8L && w_top > 0L && w_top <= 5L) {
+      p_top <- free_sci_left(p_top, type = "panel")
+    }
+  }
+  list(top = p_top, bot = p_bot)
 }
 
 #' 2D Spanning Bento Mosaic Composer (Eliminates mechanical equal-height shelf stacking!)
@@ -276,14 +342,19 @@ assemble_sci_bento <- function(panels, preset = "auto", collect_guides = FALSE, 
     )
   }
 
+  if (identical(preset, "asymmetric_quad_4") && n >= 4L) {
+    col1 <- .sci_balance_vertical_left_axes(panels[[1]], panels[[3]])
+    panels[[1]] <- col1$top; panels[[3]] <- col1$bot
+  }
+
   composed <- switch(
     preset,
-    pair_asymmetric = (panels[[1]] | panels[[2]]) + plot_layout(widths = c(1.32, 1.0)),
+    pair_asymmetric = patchwork::wrap_plots(list(panels[[1]], panels[[2]]), nrow = 1, widths = c(1.32, 1.0)),
     hero_left_3 = (panels[[1]] | (panels[[2]] / panels[[3]])) + plot_layout(widths = c(1.22, 1.0)),
     hero_right_3 = ((panels[[1]] / panels[[2]]) | panels[[3]]) + plot_layout(widths = c(1.0, 1.22)),
     asymmetric_quad_4 = (
-      ((panels[[1]] | panels[[2]]) + plot_layout(widths = c(1.0, 1.42))) /
-      ((panels[[3]] | panels[[4]]) + plot_layout(widths = c(1.22, 1.0)))
+      patchwork::wrap_plots(list(panels[[1]], panels[[2]]), nrow = 1, widths = c(1.0, 1.42)) /
+      patchwork::wrap_plots(list(panels[[3]], panels[[4]]), nrow = 1, widths = c(1.22, 1.0))
     ) + plot_layout(heights = c(1.06, 1.0)),
     hero_left_4 = (
       ((panels[[1]] | (panels[[2]] / panels[[3]])) + plot_layout(widths = c(1.18, 1.0))) /

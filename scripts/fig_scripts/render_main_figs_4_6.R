@@ -76,7 +76,7 @@ make_visium_he_subpanel <- function(spots_sec, sec_id, score_col, title_txt) {
     ) +
     coord_fixed(xlim = c(x1, x2), ylim = c(h_px - y_bot_img, h_px - y_top_img), expand = FALSE) +
     labs(title = title_txt) +
-    theme_void(base_size = 7.4) +
+    theme_void(base_size = 7.4, base_family = SCI_FONT_FAMILY) +
     theme(
       plot.title = element_text(hjust = 0.5, face = "bold", size = 6.9, lineheight = 0.94, colour = "#0F172A", margin = margin(b = 2)),
       legend.position = "bottom",
@@ -104,7 +104,7 @@ s_n3 <- make_visium_he_subpanel(spots_all[section == "HCC6NR"], "HCC6NR", "tls_d
 grid_4A <- (s_r1 | s_r2 | s_r3) / (s_n1 | s_n2 | s_n3)
 g_4A <- patchwork::patchworkGrob(grid_4A)
 p4A <- style_sci_panel(
-  ggplot() + annotation_custom(g_4A) + theme_void(), "A",
+  ggplot() + annotation_custom(g_4A) + theme_void(base_family = SCI_FONT_FAMILY), "A",
   "In Situ H&E Overlays of Disjoint Programs (GSE238264)",
   subtitle_text = "Post-neoadjuvant cabozantinib + nivolumab resections (all 7 sections in S5 Fig)",
   title_size = 9.0, tag_size = 11.8, wrap_blackbox = TRUE,
@@ -544,7 +544,7 @@ p6D <- style_sci_panel(
 )
 
 fig6 <- (
-  ((p6A | p6B) + plot_layout(widths = c(1.0, 1.15))) /
+  ((free_sci_left(p6A) | p6B) + plot_layout(widths = c(1.0, 1.15))) /
   ((p6C | p6D) + plot_layout(widths = c(1.12, 1.08)))
 ) + plot_layout(heights = c(1.04, 1.06)) +
   plot_annotation(theme = theme(plot.margin = margin(6, 8, 6, 8)))

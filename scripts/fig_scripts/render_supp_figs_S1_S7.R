@@ -49,6 +49,27 @@ save_supp_fig <- function(plot_obj, num, w_in = 7.50, h_in = 8.35) {
 
 panel_margin <- margin(t = 10, r = 10, b = 11, l = 9)
 
+disp_state16 <- c(
+  "Tn_Tcm" = "Tn/Tcm", "Tcm" = "Tcm", "Tpex_like" = "Tpex-like",
+  "Early_Tex" = "Early Tex", "Terminal_Tex" = "Terminal Tex", "Treg" = "Treg",
+  "Cycling_T" = "Cycling T", "Tumor_T1" = "Tumor T1", "Tumor_T2" = "Tumor T2",
+  "Tumor_T3" = "Tumor T3", "Tumor_T4" = "Tumor T4", "Tumor_T5" = "Tumor T5",
+  "Tumor_T6" = "Tumor T6", "Tumor_T7" = "Tumor T7", "NK" = "NK", "NK_dim" = "NK dim"
+)
+
+disp_g15_state <- c(
+  "C0_IL7R_CD4_Tm"         = "C0: IL7R CD4 Tm",
+  "C1_CD8_Effector_Tex"    = "C1: CD8 Effector Tex",
+  "C2_Tpex_like_T"         = "C2: Tpex-like T",
+  "C3_CXCL13_CD8_Tex"      = "C3: CXCL13 CD8 Tex",
+  "C4_FOXP3_Treg"          = "C4: FOXP3 Treg",
+  "C5_Cytotoxic_CD8"       = "C5: Cytotoxic CD8",
+  "C6_CD4_CD8_Memory_T"    = "C6: CD4/CD8 Memory T",
+  "C7_IL7R_CD8_Tm"         = "C7: IL7R CD8 Tm",
+  "C8_Cycling_Exhausted_T" = "C8: Cycling Exhausted T",
+  "C9_Minor_Memory_T"      = "C9: Minor Memory T"
+)
+
 # ==============================================================================
 # S1_Fig: GSE149614 Single-Cell Atlas QC, Compartment Composition & Donor/Site UMAP
 # ==============================================================================
@@ -171,22 +192,23 @@ gene_cols <- c(
 )
 gene_cols <- intersect(gene_cols, colnames(mat_wide))
 z_mat <- as.matrix(mat_wide[, ..gene_cols])
-rownames(z_mat) <- as.character(mat_wide$cellstate)
+raw_rn_s2 <- as.character(mat_wide$cellstate)
+rownames(z_mat) <- unname(disp_state16[raw_rn_s2])
 z_mat <- pmax(pmin(z_mat, 2.5), -2.5)
 
-grp_cat <- fifelse(rownames(z_mat) == "Tpex_like", "Tpex-like",
-           fifelse(grepl("^Tumor_T", rownames(z_mat)), "Tumor_T1-T7",
-           fifelse(grepl("^NK", rownames(z_mat)), "NK Subsets", "Canonical T")))
+grp_cat <- fifelse(raw_rn_s2 == "Tpex_like", "Tpex-like",
+           fifelse(grepl("^Tumor_T", raw_rn_s2), "Tumor T1-T7",
+           fifelse(grepl("^NK", raw_rn_s2), "NK Subsets", "Canonical T")))
 
 col_fun_s2 <- circlize::colorRamp2(c(-2.2, 0, 2.2), c("#2166AC", "#F8FAFC", "#B2182B"))
 row_ha_s2 <- ComplexHeatmap::rowAnnotation(
   Category = grp_cat,
   col = list(Category = c("Tpex-like" = "#DC2626", "Canonical T" = "#2563EB",
-                          "Tumor_T1-T7" = "#0F766E", "NK Subsets" = "#64748B")),
+                          "Tumor T1-T7" = "#0F766E", "NK Subsets" = "#64748B")),
   show_annotation_name = FALSE,
   simple_anno_size = unit(2.8, "mm"),
-  annotation_legend_param = list(title_gp = gpar(fontsize = 7, fontface = "bold"),
-                                 labels_gp = gpar(fontsize = 6.5))
+  annotation_legend_param = list(title_gp = gpar(fontsize = 7, fontface = "bold", fontfamily = SCI_FONT_FAMILY),
+                                 labels_gp = gpar(fontsize = 6.5, fontfamily = SCI_FONT_FAMILY))
 )
 ht_s2 <- ComplexHeatmap::Heatmap(
   z_mat,
@@ -197,28 +219,30 @@ ht_s2 <- ComplexHeatmap::Heatmap(
   left_annotation = row_ha_s2,
   rect_gp = gpar(col = "white", lwd = 0.4),
   row_names_side = "left",
-  row_names_gp = gpar(fontsize = 6.8, fontface = "bold"),
-  column_names_gp = gpar(fontsize = 6.4, fontface = "italic"),
+  row_names_gp = gpar(fontsize = 6.8, fontface = "bold", fontfamily = SCI_FONT_FAMILY),
+  column_names_gp = gpar(fontsize = 6.4, fontface = "italic", fontfamily = SCI_FONT_FAMILY),
   column_names_rot = 45,
-  heatmap_legend_param = list(direction = "horizontal", title_gp = gpar(fontsize = 7, fontface = "bold"),
-                              labels_gp = gpar(fontsize = 6.5), grid_height = unit(2.4, "mm"))
+  heatmap_legend_param = list(direction = "horizontal",
+                              title_gp = gpar(fontsize = 7, fontface = "bold", fontfamily = SCI_FONT_FAMILY),
+                              labels_gp = gpar(fontsize = 6.5, fontfamily = SCI_FONT_FAMILY),
+                              grid_height = unit(2.4, "mm"))
 )
 g_ht_s2 <- grid::grid.grabExpr(ComplexHeatmap::draw(
   ht_s2, heatmap_legend_side = "bottom", annotation_legend_side = "right",
   padding = unit(c(2, 3, 2, 3), "mm")
 ))
 pS2A <- style_sci_panel(
-  ggplot() + annotation_custom(g_ht_s2) + theme_void(),
+  ggplot() + annotation_custom(g_ht_s2) + theme_void(base_family = SCI_FONT_FAMILY),
   "A", "35-Gene Functional Profile Across All 16 T/NK Subsets",
-  subtitle_text = "Defining Tpex-like (Cluster 4) and Tumor_T1-T7 clusters (including CXCL13+ CD8 Tumor_T5)",
+  subtitle_text = "Defining Tpex-like (Cluster 4) and Tumor T1-T7 clusters (including CXCL13+ CD8 Tumor T5)",
   title_size = 9.0, tag_size = 11.5, wrap_blackbox = TRUE,
   outer_margin = panel_margin, max_title_chars = 60L, max_sub_chars = 85L
 )
 
 don_st <- umap_tnk[, .(n = .N), by = .(cellstate, patient)]
 don_st[, pct := 100 * n / sum(n), by = cellstate]
-don_st[, cellstate := factor(cellstate, levels = rev(state_ord))]
-pS2B_base <- ggplot(don_st, aes(x = pct, y = cellstate, fill = patient)) +
+don_st[, cellstate_disp := factor(disp_state16[cellstate], levels = rev(unname(disp_state16[state_ord])))]
+pS2B_base <- ggplot(don_st, aes(x = pct, y = cellstate_disp, fill = patient)) +
   geom_col(width = 0.74, colour = "white", linewidth = 0.15) +
   scale_fill_manual(values = pal_don, name = NULL, guide = guide_legend(ncol = 2)) +
   labs(x = "Donor Share Within Cluster (%)", y = NULL) +
@@ -240,9 +264,9 @@ co_long <- rbind(
   cl16[, .(cellstate, grp = "CD4+ CD8A/B-", pct = pct_cd4_only)],
   cl16[, .(cellstate, grp = "Dual or Coreceptor Dropout", pct = pct_other)]
 )
-co_long[, cellstate := factor(cellstate, levels = rev(state_ord))]
+co_long[, cellstate_disp := factor(disp_state16[cellstate], levels = rev(unname(disp_state16[state_ord])))]
 co_long[, grp := factor(grp, levels = c("CD8A/B+ CD4-", "CD4+ CD8A/B-", "Dual or Coreceptor Dropout"))]
-pS2C_base <- ggplot(co_long, aes(x = pct, y = cellstate, fill = grp)) +
+pS2C_base <- ggplot(co_long, aes(x = pct, y = cellstate_disp, fill = grp)) +
   geom_col(width = 0.74, colour = "white", linewidth = 0.15) +
   scale_fill_manual(values = c("#0F766E", "#D97706", "#CBD5E1"), name = NULL) +
   labs(x = "Cells Within Cluster (%)", y = NULL) +
@@ -290,7 +314,7 @@ pS3A <- style_sci_panel(
 )
 
 st_med_pt <- pt_finite[, .(med_pt = median(pseudotime)), by = cellstate][order(med_pt)]
-pt_finite[, st_ord := factor(cellstate, levels = st_med_pt$cellstate)]
+pt_finite[, st_ord := factor(disp_state16[cellstate], levels = unname(disp_state16[st_med_pt$cellstate]))]
 pS3B_base <- ggplot(pt_finite, aes(x = pseudotime, y = st_ord, fill = cellstate == "Tpex_like")) +
   geom_violin(scale = "width", alpha = 0.65, colour = NA, trim = TRUE) +
   geom_boxplot(width = 0.25, outlier.shape = NA, fill = "white", colour = "#0F172A", linewidth = 0.35) +
@@ -307,6 +331,7 @@ pS3B <- style_sci_panel(
 g15_u <- fread(cmd = paste("gzip -dc", shQuote(file.path(pdata_dir, "Fig2D_GSE151530_Tcell_UMAP_and_scores.tsv.gz"))))
 g15_u[, cl_short := sub("_.*$", "", state_label)]
 cent15 <- g15_u[, .(cx = median(UMAP_1), cy = median(UMAP_2)), by = .(cl_short, state_label)]
+cent15[, disp_lbl := fifelse(!is.na(disp_g15_state[state_label]), disp_g15_state[state_label], gsub("_", " ", state_label))]
 pal10 <- c("#2563EB", "#D97706", "#DC2626", "#7E22CE", "#0F766E",
            "#475569", "#0284C7", "#65A30D", "#DB2777", "#94A3B8")
 names(pal10) <- paste0("C", 0:9)
@@ -315,7 +340,7 @@ pS3C_base <- ggplot(g15_u, aes(x = UMAP_1, y = UMAP_2, colour = cl_short)) +
   ggrastr::geom_point_rast(size = 0.20, alpha = 0.72, raster.dpi = 350) +
   scale_colour_manual(values = pal10, guide = "none") +
   ggrepel::geom_label_repel(
-    data = cent15, aes(x = cx, y = cy, label = state_label), inherit.aes = FALSE,
+    data = cent15, aes(x = cx, y = cy, label = disp_lbl), inherit.aes = FALSE,
     size = 2.00, fontface = "bold", fill = scales::alpha("#FFFFFF", 0.85),
     colour = "#0F172A", label.size = 0.14, box.padding = 0.16, max.overlaps = Inf, seed = 42
   ) +
@@ -328,6 +353,7 @@ pS3C <- style_sci_panel(
 )
 
 g15_comp <- fread(file.path(pdata_dir, "GSE151530_HCC_compartment_CXCL13_validation.tsv"))
+g15_comp[, Type := fifelse(Type == "unclassified", "Unclassified", as.character(Type))]
 g15_comp[, Type := factor(Type, levels = g15_comp[order(share_total_cxcl13_umi), Type])]
 g15_long <- rbind(
   g15_comp[, .(Type, metric = "Share of Total CXCL13 UMIs (%)", val = share_total_cxcl13_umi)],
@@ -380,8 +406,8 @@ pS4A <- style_sci_panel(
 )
 
 dbl_st[, pct_dbl := 100 * fraction_doublet]
-dbl_st[, cellstate := factor(cellstate, levels = dbl_st[order(pct_dbl), cellstate])]
-pS4B_base <- ggplot(dbl_st, aes(x = pct_dbl, y = cellstate, fill = cellstate == "Tpex_like")) +
+dbl_st[, cellstate_disp := factor(disp_state16[cellstate], levels = unname(disp_state16[dbl_st[order(pct_dbl), cellstate]]))]
+pS4B_base <- ggplot(dbl_st, aes(x = pct_dbl, y = cellstate_disp, fill = cellstate == "Tpex_like")) +
   geom_col(width = 0.68, alpha = 0.88) +
   scale_fill_manual(values = c("TRUE" = "#DC2626", "FALSE" = "#475569"), guide = "none") +
   labs(x = "scDblFinder Candidate Doublets (%)", y = NULL) +
@@ -425,7 +451,7 @@ pS4D_base <- ggplot(g15_valid, aes(x = pct_tpex_like, y = pct_cxcl13_pos_t)) +
   geom_smooth(method = "lm", formula = y ~ x, se = TRUE, colour = "#334155", fill = "#CBD5E1", linewidth = 0.5, alpha = 0.25) +
   geom_point(aes(size = n_t_cells), shape = 21, fill = "#0F766E", colour = "#0F172A", alpha = 0.85, stroke = 0.4) +
   scale_size_continuous(range = c(1.8, 4.8), name = "T cells") +
-  labs(x = "Patient C2_Tpex_like_T (% of T cells)", y = "Patient CXCL13+ T Cells (% >=1 UMI)") +
+  labs(x = "Patient C2: Tpex-like T (% of T cells)", y = "Patient CXCL13+ T Cells (% >=1 UMI)") +
   theme_sci_pub(base_size = 8.0, legend_pos = "right") +
   theme(legend.key.size = unit(2.8, "mm"), legend.text = element_text(size = 6.6),
         legend.title = element_text(size = 6.9, face = "bold"))
@@ -490,7 +516,7 @@ make_s5_tile <- function(sec_id, score_col, show_col_hdr = FALSE, show_row_lbl =
                              barwidth = unit(38, "mm"), barheight = unit(2.6, "mm"))
     ) +
     coord_fixed(xlim = c(x1, x2), ylim = c(h_px - y_bot_img, h_px - y_top_img), expand = FALSE) +
-    theme_void(base_size = 7.0) +
+    theme_void(base_size = 7.0, base_family = SCI_FONT_FAMILY) +
     theme(plot.margin = margin(1, 3, 1, 3))
 
   if (show_col_hdr) {
@@ -606,7 +632,16 @@ bg_wide <- dcast(bg_cmp, cohort + score ~ variant, value.var = "auc")
 bg_wide <- bg_wide[!is.na(common_norm) & !is.na(platform_norm)]
 r_bg <- cor(bg_wide$platform_norm, bg_wide$common_norm, method = "pearson")
 
-pS6C_base <- ggplot(bg_wide, aes(x = platform_norm, y = common_norm, colour = cohort, shape = score)) +
+prog_disp_s6 <- c(
+  "combined_z"    = "Composite (Z)",
+  "cxex"          = "CXCL13-exh.",
+  "cxex_disjoint" = "CXCL13-exh. (disjoint)",
+  "tpex"          = "Tpex-like",
+  "tpex_disjoint" = "Tpex-like (disjoint)"
+)
+bg_wide[, prog_disp := factor(prog_disp_s6[score], levels = unname(prog_disp_s6))]
+
+pS6C_base <- ggplot(bg_wide, aes(x = platform_norm, y = common_norm, colour = cohort, shape = prog_disp)) +
   geom_abline(slope = 1, intercept = 0, linetype = "dashed", colour = "#64748B", linewidth = 0.45) +
   geom_hline(yintercept = 0.50, linetype = "dotted", colour = "#CBD5E1") +
   geom_vline(xintercept = 0.50, linetype = "dotted", colour = "#CBD5E1") +
@@ -740,7 +775,7 @@ ph_glob[, mod_clean := c(
   "clinical" = "Clinical only",
   "clinical_Tpex" = "Clinical + Tpex-like",
   "clinical_CD8" = "Clinical + CD8A/B",
-  "clinical_CD8_TpexNoCD8" = "Clinical + CD8 + Tpex(noCD8)",
+  "clinical_CD8_TpexNoCD8" = "Clinical + CD8 + Tpex (no CD8)",
   "clinical_Tpex_spline" = "Clinical + Tpex spline"
 )[model]]
 ph_glob <- ph_glob[!is.na(mod_clean)]

@@ -179,102 +179,102 @@ spatial	Pathological response and leave-one-patient-out analyses	omit HCC7NR / C
 spatial	Pathological response and leave-one-patient-out analyses	omit HCC7NR / Sum of full programs	0.133333333333	0.261988304093	0.362335216572
 spatial	Pathological response and leave-one-patient-out analyses	omit HCC7NR / Sum of programs after removing shared genes	0.266666666667	0.403603603604	0.513066666667
 spatial	Pathological response and leave-one-patient-out analyses	omit HCC7NR / Mean of standardized component scores	0.8	0.923711340206	0.962563388348
-scRNA	Marker panel sensitivity analyses	Primary tumour donor pairs / Naive/central-memory-like / Progenitor marker panel	0.375	0.558139534884	0.648830935252
-scRNA	Marker panel sensitivity analyses	Primary tumour donor pairs / Naive/central-memory-like / Naive marker panel	0.25	0.48	0.498962655602
-scRNA	Marker panel sensitivity analyses	Primary tumour donor pairs / Naive/central-memory-like / Memory marker panel	0.25	0.48	0.498962655602
-scRNA	Marker panel sensitivity analyses	Primary tumour donor pairs / Naive/central-memory-like / Terminal-exhaustion marker panel	0.125	0.48	0.362335216572
-scRNA	Tumour donor-paired marker comparisons	Primary tumour donor pairs / Naive/central-memory-like / Progenitor panel with annotation markers removed	0.125	0.615384615385	0.362335216572
-scRNA	Tumour donor-paired marker comparisons	Primary tumour donor pairs / Naive/central-memory-like / Naive panel with annotation markers removed	0.625	0.714285714286	0.831892174478
-scRNA	Tumour donor-paired marker comparisons	Primary tumour donor pairs / Naive/central-memory-like / Memory panel with annotation markers removed	0.25	0.615384615385	0.498962655602
-scRNA	Tumour donor-paired marker comparisons	Primary tumour donor pairs / Naive/central-memory-like / Terminal-exhaustion panel with annotation markers removed	0.5	0.615384615385	0.713649851632
-scRNA	Marker panel sensitivity analyses	Primary tumour donor pairs / Central-memory-like / Progenitor marker panel	0.5	0.558139534884	0.713649851632
-scRNA	Marker panel sensitivity analyses	Primary tumour donor pairs / Central-memory-like / Naive marker panel	0.625	0.666666666667	0.831892174478
-scRNA	Marker panel sensitivity analyses	Primary tumour donor pairs / Central-memory-like / Memory marker panel	0.375	0.558139534884	0.648830935252
-scRNA	Marker panel sensitivity analyses	Primary tumour donor pairs / Central-memory-like / Terminal-exhaustion marker panel	0.5	0.558139534884	0.713649851632
-scRNA	Tumour donor-paired marker comparisons	Primary tumour donor pairs / Central-memory-like / Progenitor panel with annotation markers removed	0.25	0.615384615385	0.498962655602
-scRNA	Tumour donor-paired marker comparisons	Primary tumour donor pairs / Central-memory-like / Naive panel with annotation markers removed	0.375	0.615384615385	0.648830935252
-scRNA	Tumour donor-paired marker comparisons	Primary tumour donor pairs / Central-memory-like / Memory panel with annotation markers removed	0.375	0.615384615385	0.648830935252
-scRNA	Tumour donor-paired marker comparisons	Primary tumour donor pairs / Central-memory-like / Terminal-exhaustion panel with annotation markers removed	0.375	0.615384615385	0.648830935252
-scRNA	Marker panel sensitivity analyses	Primary tumour donor pairs / Early exhaustion / Progenitor marker panel	0.25	0.48	0.498962655602
-scRNA	Marker panel sensitivity analyses	Primary tumour donor pairs / Early exhaustion / Naive marker panel	0.25	0.48	0.498962655602
-scRNA	Marker panel sensitivity analyses	Primary tumour donor pairs / Early exhaustion / Memory marker panel	0.25	0.48	0.498962655602
-scRNA	Marker panel sensitivity analyses	Primary tumour donor pairs / Early exhaustion / Terminal-exhaustion marker panel	0.5	0.558139534884	0.713649851632
-scRNA	Tumour donor-paired marker comparisons	Primary tumour donor pairs / Early exhaustion / Progenitor panel with annotation markers removed	0.25	0.615384615385	0.498962655602
-scRNA	Tumour donor-paired marker comparisons	Primary tumour donor pairs / Early exhaustion / Naive panel with annotation markers removed	0.5	0.615384615385	0.713649851632
-scRNA	Tumour donor-paired marker comparisons	Primary tumour donor pairs / Early exhaustion / Memory panel with annotation markers removed	1	1	1
-scRNA	Tumour donor-paired marker comparisons	Primary tumour donor pairs / Early exhaustion / Terminal-exhaustion panel with annotation markers removed	0.5	0.615384615385	0.713649851632
-scRNA	Marker panel sensitivity analyses	Primary tumour donor pairs / Terminal exhaustion / Progenitor marker panel	0.375	0.558139534884	0.648830935252
-scRNA	Marker panel sensitivity analyses	Primary tumour donor pairs / Terminal exhaustion / Naive marker panel	0.125	0.48	0.362335216572
-scRNA	Marker panel sensitivity analyses	Primary tumour donor pairs / Terminal exhaustion / Memory marker panel	0.125	0.48	0.362335216572
-scRNA	Marker panel sensitivity analyses	Primary tumour donor pairs / Terminal exhaustion / Terminal-exhaustion marker panel	0.125	0.48	0.362335216572
-scRNA	Tumour donor-paired marker comparisons	Primary tumour donor pairs / Terminal exhaustion / Progenitor panel with annotation markers removed	0.5	0.615384615385	0.713649851632
-scRNA	Tumour donor-paired marker comparisons	Primary tumour donor pairs / Terminal exhaustion / Naive panel with annotation markers removed	0.375	0.615384615385	0.648830935252
-scRNA	Tumour donor-paired marker comparisons	Primary tumour donor pairs / Terminal exhaustion / Memory panel with annotation markers removed	0.125	0.615384615385	0.362335216572
-scRNA	Tumour donor-paired marker comparisons	Primary tumour donor pairs / Terminal exhaustion / Terminal-exhaustion panel with annotation markers removed	1	1	1
-scRNA	Marker panel sensitivity analyses	Primary tumour CD8-compatible subset / Naive/central-memory-like / Progenitor marker panel	NA	NA	NA
-scRNA	Marker panel sensitivity analyses	Primary tumour CD8-compatible subset / Naive/central-memory-like / Naive marker panel	NA	NA	NA
-scRNA	Marker panel sensitivity analyses	Primary tumour CD8-compatible subset / Naive/central-memory-like / Memory marker panel	NA	NA	NA
-scRNA	Marker panel sensitivity analyses	Primary tumour CD8-compatible subset / Naive/central-memory-like / Terminal-exhaustion marker panel	NA	NA	NA
-scRNA	Marker panel sensitivity analyses	Primary tumour CD8-compatible subset / Naive/central-memory-like / Progenitor panel with annotation markers removed	NA	NA	NA
-scRNA	Marker panel sensitivity analyses	Primary tumour CD8-compatible subset / Naive/central-memory-like / Naive panel with annotation markers removed	NA	NA	NA
-scRNA	Marker panel sensitivity analyses	Primary tumour CD8-compatible subset / Naive/central-memory-like / Memory panel with annotation markers removed	NA	NA	NA
-scRNA	Marker panel sensitivity analyses	Primary tumour CD8-compatible subset / Naive/central-memory-like / Terminal-exhaustion panel with annotation markers removed	NA	NA	NA
-scRNA	Marker panel sensitivity analyses	Primary tumour CD8-compatible subset / Central-memory-like / Progenitor marker panel	NA	NA	NA
-scRNA	Marker panel sensitivity analyses	Primary tumour CD8-compatible subset / Central-memory-like / Naive marker panel	NA	NA	NA
-scRNA	Marker panel sensitivity analyses	Primary tumour CD8-compatible subset / Central-memory-like / Memory marker panel	NA	NA	NA
-scRNA	Marker panel sensitivity analyses	Primary tumour CD8-compatible subset / Central-memory-like / Terminal-exhaustion marker panel	NA	NA	NA
-scRNA	Marker panel sensitivity analyses	Primary tumour CD8-compatible subset / Central-memory-like / Progenitor panel with annotation markers removed	NA	NA	NA
-scRNA	Marker panel sensitivity analyses	Primary tumour CD8-compatible subset / Central-memory-like / Naive panel with annotation markers removed	NA	NA	NA
-scRNA	Marker panel sensitivity analyses	Primary tumour CD8-compatible subset / Central-memory-like / Memory panel with annotation markers removed	NA	NA	NA
-scRNA	Marker panel sensitivity analyses	Primary tumour CD8-compatible subset / Central-memory-like / Terminal-exhaustion panel with annotation markers removed	NA	NA	NA
-scRNA	Marker panel sensitivity analyses	Primary tumour CD8-compatible subset / Early exhaustion / Progenitor marker panel	NA	NA	NA
-scRNA	Marker panel sensitivity analyses	Primary tumour CD8-compatible subset / Early exhaustion / Naive marker panel	NA	NA	NA
-scRNA	Marker panel sensitivity analyses	Primary tumour CD8-compatible subset / Early exhaustion / Memory marker panel	NA	NA	NA
-scRNA	Marker panel sensitivity analyses	Primary tumour CD8-compatible subset / Early exhaustion / Terminal-exhaustion marker panel	NA	NA	NA
-scRNA	Marker panel sensitivity analyses	Primary tumour CD8-compatible subset / Early exhaustion / Progenitor panel with annotation markers removed	NA	NA	NA
-scRNA	Marker panel sensitivity analyses	Primary tumour CD8-compatible subset / Early exhaustion / Naive panel with annotation markers removed	NA	NA	NA
-scRNA	Marker panel sensitivity analyses	Primary tumour CD8-compatible subset / Early exhaustion / Memory panel with annotation markers removed	NA	NA	NA
-scRNA	Marker panel sensitivity analyses	Primary tumour CD8-compatible subset / Early exhaustion / Terminal-exhaustion panel with annotation markers removed	NA	NA	NA
-scRNA	Marker panel sensitivity analyses	Primary tumour CD8-compatible subset / Terminal exhaustion / Progenitor marker panel	NA	NA	NA
-scRNA	Marker panel sensitivity analyses	Primary tumour CD8-compatible subset / Terminal exhaustion / Naive marker panel	NA	NA	NA
-scRNA	Marker panel sensitivity analyses	Primary tumour CD8-compatible subset / Terminal exhaustion / Memory marker panel	NA	NA	NA
-scRNA	Marker panel sensitivity analyses	Primary tumour CD8-compatible subset / Terminal exhaustion / Terminal-exhaustion marker panel	NA	NA	NA
-scRNA	Marker panel sensitivity analyses	Primary tumour CD8-compatible subset / Terminal exhaustion / Progenitor panel with annotation markers removed	NA	NA	NA
-scRNA	Marker panel sensitivity analyses	Primary tumour CD8-compatible subset / Terminal exhaustion / Naive panel with annotation markers removed	NA	NA	NA
-scRNA	Marker panel sensitivity analyses	Primary tumour CD8-compatible subset / Terminal exhaustion / Memory panel with annotation markers removed	NA	NA	NA
-scRNA	Marker panel sensitivity analyses	Primary tumour CD8-compatible subset / Terminal exhaustion / Terminal-exhaustion panel with annotation markers removed	NA	NA	NA
-scRNA	Marker panel sensitivity analyses	Primary tumour after candidate doublet exclusion / Naive/central-memory-like / Progenitor marker panel	0.25	0.48	0.498962655602
-scRNA	Marker panel sensitivity analyses	Primary tumour after candidate doublet exclusion / Naive/central-memory-like / Naive marker panel	0.25	0.48	0.498962655602
-scRNA	Marker panel sensitivity analyses	Primary tumour after candidate doublet exclusion / Naive/central-memory-like / Memory marker panel	0.25	0.48	0.498962655602
-scRNA	Marker panel sensitivity analyses	Primary tumour after candidate doublet exclusion / Naive/central-memory-like / Terminal-exhaustion marker panel	0.125	0.48	0.362335216572
-scRNA	Marker panel sensitivity analyses	Primary tumour after candidate doublet exclusion / Naive/central-memory-like / Progenitor panel with annotation markers removed	0.125	0.48	0.362335216572
-scRNA	Marker panel sensitivity analyses	Primary tumour after candidate doublet exclusion / Naive/central-memory-like / Naive panel with annotation markers removed	0.625	0.666666666667	0.831892174478
-scRNA	Marker panel sensitivity analyses	Primary tumour after candidate doublet exclusion / Naive/central-memory-like / Memory panel with annotation markers removed	0.25	0.48	0.498962655602
-scRNA	Marker panel sensitivity analyses	Primary tumour after candidate doublet exclusion / Naive/central-memory-like / Terminal-exhaustion panel with annotation markers removed	0.5	0.558139534884	0.713649851632
-scRNA	Marker panel sensitivity analyses	Primary tumour after candidate doublet exclusion / Central-memory-like / Progenitor marker panel	0.5	0.558139534884	0.713649851632
-scRNA	Marker panel sensitivity analyses	Primary tumour after candidate doublet exclusion / Central-memory-like / Naive marker panel	0.75	0.782608695652	0.949988112574
-scRNA	Marker panel sensitivity analyses	Primary tumour after candidate doublet exclusion / Central-memory-like / Memory marker panel	0.25	0.48	0.498962655602
-scRNA	Marker panel sensitivity analyses	Primary tumour after candidate doublet exclusion / Central-memory-like / Terminal-exhaustion marker panel	0.5	0.558139534884	0.713649851632
-scRNA	Marker panel sensitivity analyses	Primary tumour after candidate doublet exclusion / Central-memory-like / Progenitor panel with annotation markers removed	0.25	0.48	0.498962655602
-scRNA	Marker panel sensitivity analyses	Primary tumour after candidate doublet exclusion / Central-memory-like / Naive panel with annotation markers removed	0.5	0.558139534884	0.713649851632
-scRNA	Marker panel sensitivity analyses	Primary tumour after candidate doublet exclusion / Central-memory-like / Memory panel with annotation markers removed	0.375	0.558139534884	0.648830935252
-scRNA	Marker panel sensitivity analyses	Primary tumour after candidate doublet exclusion / Central-memory-like / Terminal-exhaustion panel with annotation markers removed	0.375	0.558139534884	0.648830935252
-scRNA	Marker panel sensitivity analyses	Primary tumour after candidate doublet exclusion / Early exhaustion / Progenitor marker panel	0.25	0.48	0.498962655602
-scRNA	Marker panel sensitivity analyses	Primary tumour after candidate doublet exclusion / Early exhaustion / Naive marker panel	0.25	0.48	0.498962655602
-scRNA	Marker panel sensitivity analyses	Primary tumour after candidate doublet exclusion / Early exhaustion / Memory marker panel	0.25	0.48	0.498962655602
-scRNA	Marker panel sensitivity analyses	Primary tumour after candidate doublet exclusion / Early exhaustion / Terminal-exhaustion marker panel	0.5	0.558139534884	0.713649851632
-scRNA	Marker panel sensitivity analyses	Primary tumour after candidate doublet exclusion / Early exhaustion / Progenitor panel with annotation markers removed	0.25	0.48	0.498962655602
-scRNA	Marker panel sensitivity analyses	Primary tumour after candidate doublet exclusion / Early exhaustion / Naive panel with annotation markers removed	0.5	0.558139534884	0.713649851632
-scRNA	Marker panel sensitivity analyses	Primary tumour after candidate doublet exclusion / Early exhaustion / Memory panel with annotation markers removed	1	1	1
-scRNA	Marker panel sensitivity analyses	Primary tumour after candidate doublet exclusion / Early exhaustion / Terminal-exhaustion panel with annotation markers removed	0.5	0.558139534884	0.713649851632
-scRNA	Marker panel sensitivity analyses	Primary tumour after candidate doublet exclusion / Terminal exhaustion / Progenitor marker panel	0.375	0.558139534884	0.648830935252
-scRNA	Marker panel sensitivity analyses	Primary tumour after candidate doublet exclusion / Terminal exhaustion / Naive marker panel	0.125	0.48	0.362335216572
-scRNA	Marker panel sensitivity analyses	Primary tumour after candidate doublet exclusion / Terminal exhaustion / Memory marker panel	0.125	0.48	0.362335216572
-scRNA	Marker panel sensitivity analyses	Primary tumour after candidate doublet exclusion / Terminal exhaustion / Terminal-exhaustion marker panel	0.125	0.48	0.362335216572
-scRNA	Marker panel sensitivity analyses	Primary tumour after candidate doublet exclusion / Terminal exhaustion / Progenitor panel with annotation markers removed	0.5	0.558139534884	0.713649851632
-scRNA	Marker panel sensitivity analyses	Primary tumour after candidate doublet exclusion / Terminal exhaustion / Naive panel with annotation markers removed	0.375	0.558139534884	0.648830935252
-scRNA	Marker panel sensitivity analyses	Primary tumour after candidate doublet exclusion / Terminal exhaustion / Memory panel with annotation markers removed	0.125	0.48	0.362335216572
-scRNA	Marker panel sensitivity analyses	Primary tumour after candidate doublet exclusion / Terminal exhaustion / Terminal-exhaustion panel with annotation markers removed	1	1	1
+scRNA	Marker panel sensitivity analyses	Primary tumour donor pairs / Tn/Tcm (naive/central-memory-like) / Progenitor marker panel	0.375	0.558139534884	0.648830935252
+scRNA	Marker panel sensitivity analyses	Primary tumour donor pairs / Tn/Tcm (naive/central-memory-like) / Naive marker panel	0.25	0.48	0.498962655602
+scRNA	Marker panel sensitivity analyses	Primary tumour donor pairs / Tn/Tcm (naive/central-memory-like) / Memory marker panel	0.25	0.48	0.498962655602
+scRNA	Marker panel sensitivity analyses	Primary tumour donor pairs / Tn/Tcm (naive/central-memory-like) / Terminal-exhaustion marker panel	0.125	0.48	0.362335216572
+scRNA	Tumour donor-paired marker comparisons	Primary tumour donor pairs / Tn/Tcm (naive/central-memory-like) / Progenitor panel with annotation markers removed	0.125	0.615384615385	0.362335216572
+scRNA	Tumour donor-paired marker comparisons	Primary tumour donor pairs / Tn/Tcm (naive/central-memory-like) / Naive panel with annotation markers removed	0.625	0.714285714286	0.831892174478
+scRNA	Tumour donor-paired marker comparisons	Primary tumour donor pairs / Tn/Tcm (naive/central-memory-like) / Memory panel with annotation markers removed	0.25	0.615384615385	0.498962655602
+scRNA	Tumour donor-paired marker comparisons	Primary tumour donor pairs / Tn/Tcm (naive/central-memory-like) / Terminal-exhaustion panel with annotation markers removed	0.5	0.615384615385	0.713649851632
+scRNA	Marker panel sensitivity analyses	Primary tumour donor pairs / Tcm (central-memory-like) / Progenitor marker panel	0.5	0.558139534884	0.713649851632
+scRNA	Marker panel sensitivity analyses	Primary tumour donor pairs / Tcm (central-memory-like) / Naive marker panel	0.625	0.666666666667	0.831892174478
+scRNA	Marker panel sensitivity analyses	Primary tumour donor pairs / Tcm (central-memory-like) / Memory marker panel	0.375	0.558139534884	0.648830935252
+scRNA	Marker panel sensitivity analyses	Primary tumour donor pairs / Tcm (central-memory-like) / Terminal-exhaustion marker panel	0.5	0.558139534884	0.713649851632
+scRNA	Tumour donor-paired marker comparisons	Primary tumour donor pairs / Tcm (central-memory-like) / Progenitor panel with annotation markers removed	0.25	0.615384615385	0.498962655602
+scRNA	Tumour donor-paired marker comparisons	Primary tumour donor pairs / Tcm (central-memory-like) / Naive panel with annotation markers removed	0.375	0.615384615385	0.648830935252
+scRNA	Tumour donor-paired marker comparisons	Primary tumour donor pairs / Tcm (central-memory-like) / Memory panel with annotation markers removed	0.375	0.615384615385	0.648830935252
+scRNA	Tumour donor-paired marker comparisons	Primary tumour donor pairs / Tcm (central-memory-like) / Terminal-exhaustion panel with annotation markers removed	0.375	0.615384615385	0.648830935252
+scRNA	Marker panel sensitivity analyses	Primary tumour donor pairs / Early Tex / Progenitor marker panel	0.25	0.48	0.498962655602
+scRNA	Marker panel sensitivity analyses	Primary tumour donor pairs / Early Tex / Naive marker panel	0.25	0.48	0.498962655602
+scRNA	Marker panel sensitivity analyses	Primary tumour donor pairs / Early Tex / Memory marker panel	0.25	0.48	0.498962655602
+scRNA	Marker panel sensitivity analyses	Primary tumour donor pairs / Early Tex / Terminal-exhaustion marker panel	0.5	0.558139534884	0.713649851632
+scRNA	Tumour donor-paired marker comparisons	Primary tumour donor pairs / Early Tex / Progenitor panel with annotation markers removed	0.25	0.615384615385	0.498962655602
+scRNA	Tumour donor-paired marker comparisons	Primary tumour donor pairs / Early Tex / Naive panel with annotation markers removed	0.5	0.615384615385	0.713649851632
+scRNA	Tumour donor-paired marker comparisons	Primary tumour donor pairs / Early Tex / Memory panel with annotation markers removed	1	1	1
+scRNA	Tumour donor-paired marker comparisons	Primary tumour donor pairs / Early Tex / Terminal-exhaustion panel with annotation markers removed	0.5	0.615384615385	0.713649851632
+scRNA	Marker panel sensitivity analyses	Primary tumour donor pairs / Terminal Tex / Progenitor marker panel	0.375	0.558139534884	0.648830935252
+scRNA	Marker panel sensitivity analyses	Primary tumour donor pairs / Terminal Tex / Naive marker panel	0.125	0.48	0.362335216572
+scRNA	Marker panel sensitivity analyses	Primary tumour donor pairs / Terminal Tex / Memory marker panel	0.125	0.48	0.362335216572
+scRNA	Marker panel sensitivity analyses	Primary tumour donor pairs / Terminal Tex / Terminal-exhaustion marker panel	0.125	0.48	0.362335216572
+scRNA	Tumour donor-paired marker comparisons	Primary tumour donor pairs / Terminal Tex / Progenitor panel with annotation markers removed	0.5	0.615384615385	0.713649851632
+scRNA	Tumour donor-paired marker comparisons	Primary tumour donor pairs / Terminal Tex / Naive panel with annotation markers removed	0.375	0.615384615385	0.648830935252
+scRNA	Tumour donor-paired marker comparisons	Primary tumour donor pairs / Terminal Tex / Memory panel with annotation markers removed	0.125	0.615384615385	0.362335216572
+scRNA	Tumour donor-paired marker comparisons	Primary tumour donor pairs / Terminal Tex / Terminal-exhaustion panel with annotation markers removed	1	1	1
+scRNA	Marker panel sensitivity analyses	Primary tumour CD8-compatible subset / Tn/Tcm (naive/central-memory-like) / Progenitor marker panel	NA	NA	NA
+scRNA	Marker panel sensitivity analyses	Primary tumour CD8-compatible subset / Tn/Tcm (naive/central-memory-like) / Naive marker panel	NA	NA	NA
+scRNA	Marker panel sensitivity analyses	Primary tumour CD8-compatible subset / Tn/Tcm (naive/central-memory-like) / Memory marker panel	NA	NA	NA
+scRNA	Marker panel sensitivity analyses	Primary tumour CD8-compatible subset / Tn/Tcm (naive/central-memory-like) / Terminal-exhaustion marker panel	NA	NA	NA
+scRNA	Marker panel sensitivity analyses	Primary tumour CD8-compatible subset / Tn/Tcm (naive/central-memory-like) / Progenitor panel with annotation markers removed	NA	NA	NA
+scRNA	Marker panel sensitivity analyses	Primary tumour CD8-compatible subset / Tn/Tcm (naive/central-memory-like) / Naive panel with annotation markers removed	NA	NA	NA
+scRNA	Marker panel sensitivity analyses	Primary tumour CD8-compatible subset / Tn/Tcm (naive/central-memory-like) / Memory panel with annotation markers removed	NA	NA	NA
+scRNA	Marker panel sensitivity analyses	Primary tumour CD8-compatible subset / Tn/Tcm (naive/central-memory-like) / Terminal-exhaustion panel with annotation markers removed	NA	NA	NA
+scRNA	Marker panel sensitivity analyses	Primary tumour CD8-compatible subset / Tcm (central-memory-like) / Progenitor marker panel	NA	NA	NA
+scRNA	Marker panel sensitivity analyses	Primary tumour CD8-compatible subset / Tcm (central-memory-like) / Naive marker panel	NA	NA	NA
+scRNA	Marker panel sensitivity analyses	Primary tumour CD8-compatible subset / Tcm (central-memory-like) / Memory marker panel	NA	NA	NA
+scRNA	Marker panel sensitivity analyses	Primary tumour CD8-compatible subset / Tcm (central-memory-like) / Terminal-exhaustion marker panel	NA	NA	NA
+scRNA	Marker panel sensitivity analyses	Primary tumour CD8-compatible subset / Tcm (central-memory-like) / Progenitor panel with annotation markers removed	NA	NA	NA
+scRNA	Marker panel sensitivity analyses	Primary tumour CD8-compatible subset / Tcm (central-memory-like) / Naive panel with annotation markers removed	NA	NA	NA
+scRNA	Marker panel sensitivity analyses	Primary tumour CD8-compatible subset / Tcm (central-memory-like) / Memory panel with annotation markers removed	NA	NA	NA
+scRNA	Marker panel sensitivity analyses	Primary tumour CD8-compatible subset / Tcm (central-memory-like) / Terminal-exhaustion panel with annotation markers removed	NA	NA	NA
+scRNA	Marker panel sensitivity analyses	Primary tumour CD8-compatible subset / Early Tex / Progenitor marker panel	NA	NA	NA
+scRNA	Marker panel sensitivity analyses	Primary tumour CD8-compatible subset / Early Tex / Naive marker panel	NA	NA	NA
+scRNA	Marker panel sensitivity analyses	Primary tumour CD8-compatible subset / Early Tex / Memory marker panel	NA	NA	NA
+scRNA	Marker panel sensitivity analyses	Primary tumour CD8-compatible subset / Early Tex / Terminal-exhaustion marker panel	NA	NA	NA
+scRNA	Marker panel sensitivity analyses	Primary tumour CD8-compatible subset / Early Tex / Progenitor panel with annotation markers removed	NA	NA	NA
+scRNA	Marker panel sensitivity analyses	Primary tumour CD8-compatible subset / Early Tex / Naive panel with annotation markers removed	NA	NA	NA
+scRNA	Marker panel sensitivity analyses	Primary tumour CD8-compatible subset / Early Tex / Memory panel with annotation markers removed	NA	NA	NA
+scRNA	Marker panel sensitivity analyses	Primary tumour CD8-compatible subset / Early Tex / Terminal-exhaustion panel with annotation markers removed	NA	NA	NA
+scRNA	Marker panel sensitivity analyses	Primary tumour CD8-compatible subset / Terminal Tex / Progenitor marker panel	NA	NA	NA
+scRNA	Marker panel sensitivity analyses	Primary tumour CD8-compatible subset / Terminal Tex / Naive marker panel	NA	NA	NA
+scRNA	Marker panel sensitivity analyses	Primary tumour CD8-compatible subset / Terminal Tex / Memory marker panel	NA	NA	NA
+scRNA	Marker panel sensitivity analyses	Primary tumour CD8-compatible subset / Terminal Tex / Terminal-exhaustion marker panel	NA	NA	NA
+scRNA	Marker panel sensitivity analyses	Primary tumour CD8-compatible subset / Terminal Tex / Progenitor panel with annotation markers removed	NA	NA	NA
+scRNA	Marker panel sensitivity analyses	Primary tumour CD8-compatible subset / Terminal Tex / Naive panel with annotation markers removed	NA	NA	NA
+scRNA	Marker panel sensitivity analyses	Primary tumour CD8-compatible subset / Terminal Tex / Memory panel with annotation markers removed	NA	NA	NA
+scRNA	Marker panel sensitivity analyses	Primary tumour CD8-compatible subset / Terminal Tex / Terminal-exhaustion panel with annotation markers removed	NA	NA	NA
+scRNA	Marker panel sensitivity analyses	Primary tumour after candidate doublet exclusion / Tn/Tcm (naive/central-memory-like) / Progenitor marker panel	0.25	0.48	0.498962655602
+scRNA	Marker panel sensitivity analyses	Primary tumour after candidate doublet exclusion / Tn/Tcm (naive/central-memory-like) / Naive marker panel	0.25	0.48	0.498962655602
+scRNA	Marker panel sensitivity analyses	Primary tumour after candidate doublet exclusion / Tn/Tcm (naive/central-memory-like) / Memory marker panel	0.25	0.48	0.498962655602
+scRNA	Marker panel sensitivity analyses	Primary tumour after candidate doublet exclusion / Tn/Tcm (naive/central-memory-like) / Terminal-exhaustion marker panel	0.125	0.48	0.362335216572
+scRNA	Marker panel sensitivity analyses	Primary tumour after candidate doublet exclusion / Tn/Tcm (naive/central-memory-like) / Progenitor panel with annotation markers removed	0.125	0.48	0.362335216572
+scRNA	Marker panel sensitivity analyses	Primary tumour after candidate doublet exclusion / Tn/Tcm (naive/central-memory-like) / Naive panel with annotation markers removed	0.625	0.666666666667	0.831892174478
+scRNA	Marker panel sensitivity analyses	Primary tumour after candidate doublet exclusion / Tn/Tcm (naive/central-memory-like) / Memory panel with annotation markers removed	0.25	0.48	0.498962655602
+scRNA	Marker panel sensitivity analyses	Primary tumour after candidate doublet exclusion / Tn/Tcm (naive/central-memory-like) / Terminal-exhaustion panel with annotation markers removed	0.5	0.558139534884	0.713649851632
+scRNA	Marker panel sensitivity analyses	Primary tumour after candidate doublet exclusion / Tcm (central-memory-like) / Progenitor marker panel	0.5	0.558139534884	0.713649851632
+scRNA	Marker panel sensitivity analyses	Primary tumour after candidate doublet exclusion / Tcm (central-memory-like) / Naive marker panel	0.75	0.782608695652	0.949988112574
+scRNA	Marker panel sensitivity analyses	Primary tumour after candidate doublet exclusion / Tcm (central-memory-like) / Memory marker panel	0.25	0.48	0.498962655602
+scRNA	Marker panel sensitivity analyses	Primary tumour after candidate doublet exclusion / Tcm (central-memory-like) / Terminal-exhaustion marker panel	0.5	0.558139534884	0.713649851632
+scRNA	Marker panel sensitivity analyses	Primary tumour after candidate doublet exclusion / Tcm (central-memory-like) / Progenitor panel with annotation markers removed	0.25	0.48	0.498962655602
+scRNA	Marker panel sensitivity analyses	Primary tumour after candidate doublet exclusion / Tcm (central-memory-like) / Naive panel with annotation markers removed	0.5	0.558139534884	0.713649851632
+scRNA	Marker panel sensitivity analyses	Primary tumour after candidate doublet exclusion / Tcm (central-memory-like) / Memory panel with annotation markers removed	0.375	0.558139534884	0.648830935252
+scRNA	Marker panel sensitivity analyses	Primary tumour after candidate doublet exclusion / Tcm (central-memory-like) / Terminal-exhaustion panel with annotation markers removed	0.375	0.558139534884	0.648830935252
+scRNA	Marker panel sensitivity analyses	Primary tumour after candidate doublet exclusion / Early Tex / Progenitor marker panel	0.25	0.48	0.498962655602
+scRNA	Marker panel sensitivity analyses	Primary tumour after candidate doublet exclusion / Early Tex / Naive marker panel	0.25	0.48	0.498962655602
+scRNA	Marker panel sensitivity analyses	Primary tumour after candidate doublet exclusion / Early Tex / Memory marker panel	0.25	0.48	0.498962655602
+scRNA	Marker panel sensitivity analyses	Primary tumour after candidate doublet exclusion / Early Tex / Terminal-exhaustion marker panel	0.5	0.558139534884	0.713649851632
+scRNA	Marker panel sensitivity analyses	Primary tumour after candidate doublet exclusion / Early Tex / Progenitor panel with annotation markers removed	0.25	0.48	0.498962655602
+scRNA	Marker panel sensitivity analyses	Primary tumour after candidate doublet exclusion / Early Tex / Naive panel with annotation markers removed	0.5	0.558139534884	0.713649851632
+scRNA	Marker panel sensitivity analyses	Primary tumour after candidate doublet exclusion / Early Tex / Memory panel with annotation markers removed	1	1	1
+scRNA	Marker panel sensitivity analyses	Primary tumour after candidate doublet exclusion / Early Tex / Terminal-exhaustion panel with annotation markers removed	0.5	0.558139534884	0.713649851632
+scRNA	Marker panel sensitivity analyses	Primary tumour after candidate doublet exclusion / Terminal Tex / Progenitor marker panel	0.375	0.558139534884	0.648830935252
+scRNA	Marker panel sensitivity analyses	Primary tumour after candidate doublet exclusion / Terminal Tex / Naive marker panel	0.125	0.48	0.362335216572
+scRNA	Marker panel sensitivity analyses	Primary tumour after candidate doublet exclusion / Terminal Tex / Memory marker panel	0.125	0.48	0.362335216572
+scRNA	Marker panel sensitivity analyses	Primary tumour after candidate doublet exclusion / Terminal Tex / Terminal-exhaustion marker panel	0.125	0.48	0.362335216572
+scRNA	Marker panel sensitivity analyses	Primary tumour after candidate doublet exclusion / Terminal Tex / Progenitor panel with annotation markers removed	0.5	0.558139534884	0.713649851632
+scRNA	Marker panel sensitivity analyses	Primary tumour after candidate doublet exclusion / Terminal Tex / Naive panel with annotation markers removed	0.375	0.558139534884	0.648830935252
+scRNA	Marker panel sensitivity analyses	Primary tumour after candidate doublet exclusion / Terminal Tex / Memory panel with annotation markers removed	0.125	0.48	0.362335216572
+scRNA	Marker panel sensitivity analyses	Primary tumour after candidate doublet exclusion / Terminal Tex / Terminal-exhaustion panel with annotation markers removed	1	1	1
 tcga	Three primary nested Cox comparisons	Complete cases for age, sex and stage / Add CD8A/CD8B to clinical variables	0.0133033465954	0.0399100397862	0.125260416667
 tcga	Three primary nested Cox comparisons	Complete cases for age, sex and stage / Add linear Tpex-like to clinical variables	0.447076330063	0.447076330063	0.681943185533
 tcga	Three primary nested Cox comparisons	Complete cases for age, sex and stage / Add CD8-depleted Tpex-like to clinical variables and CD8A/CD8B	0.357032782904	0.447076330063	0.6431938898

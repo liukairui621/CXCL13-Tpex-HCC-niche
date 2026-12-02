@@ -1,134 +1,134 @@
 Analysis population	Comparator	Donor	Tpex cells	Comparator cells	Included
-Primary tumour donor pairs	Naive/central-memory-like	HCC01	166	72	Yes
-Primary tumour donor pairs	Naive/central-memory-like	HCC02	1	0	No
-Primary tumour donor pairs	Naive/central-memory-like	HCC05	8	0	No
-Primary tumour donor pairs	Naive/central-memory-like	HCC06	473	441	Yes
-Primary tumour donor pairs	Naive/central-memory-like	HCC07	35	6	No
-Primary tumour donor pairs	Naive/central-memory-like	HCC08	230	3	No
-Primary tumour donor pairs	Naive/central-memory-like	HCC09	75	65	Yes
-Primary tumour donor pairs	Naive/central-memory-like	HCC10	283	18	Yes
-Primary tumour donor pairs	Central-memory-like	HCC01	166	16	Yes
-Primary tumour donor pairs	Central-memory-like	HCC02	1	15	No
-Primary tumour donor pairs	Central-memory-like	HCC05	8	0	No
-Primary tumour donor pairs	Central-memory-like	HCC06	473	119	Yes
-Primary tumour donor pairs	Central-memory-like	HCC07	35	2	No
-Primary tumour donor pairs	Central-memory-like	HCC08	230	3	No
-Primary tumour donor pairs	Central-memory-like	HCC09	75	124	Yes
-Primary tumour donor pairs	Central-memory-like	HCC10	283	18	Yes
-Primary tumour donor pairs	Early exhaustion	HCC01	166	141	Yes
-Primary tumour donor pairs	Early exhaustion	HCC02	1	0	No
-Primary tumour donor pairs	Early exhaustion	HCC05	8	0	No
-Primary tumour donor pairs	Early exhaustion	HCC06	473	18	Yes
-Primary tumour donor pairs	Early exhaustion	HCC07	35	0	No
-Primary tumour donor pairs	Early exhaustion	HCC08	230	0	No
-Primary tumour donor pairs	Early exhaustion	HCC09	75	18	Yes
-Primary tumour donor pairs	Early exhaustion	HCC10	283	5	No
-Primary tumour donor pairs	Terminal exhaustion	HCC01	166	155	Yes
-Primary tumour donor pairs	Terminal exhaustion	HCC02	1	0	No
-Primary tumour donor pairs	Terminal exhaustion	HCC05	8	0	No
-Primary tumour donor pairs	Terminal exhaustion	HCC06	473	28	Yes
-Primary tumour donor pairs	Terminal exhaustion	HCC07	35	0	No
-Primary tumour donor pairs	Terminal exhaustion	HCC08	230	4	No
-Primary tumour donor pairs	Terminal exhaustion	HCC09	75	24	Yes
-Primary tumour donor pairs	Terminal exhaustion	HCC10	283	25	Yes
-All sampled sites, aggregated by donor	Naive/central-memory-like	HCC01	166	72	Yes
-All sampled sites, aggregated by donor	Naive/central-memory-like	HCC02	1	0	No
-All sampled sites, aggregated by donor	Naive/central-memory-like	HCC03	121	77	Yes
-All sampled sites, aggregated by donor	Naive/central-memory-like	HCC04	464	307	Yes
-All sampled sites, aggregated by donor	Naive/central-memory-like	HCC05	413	1016	Yes
-All sampled sites, aggregated by donor	Naive/central-memory-like	HCC06	615	1185	Yes
-All sampled sites, aggregated by donor	Naive/central-memory-like	HCC07	183	832	Yes
-All sampled sites, aggregated by donor	Naive/central-memory-like	HCC08	346	1203	Yes
-All sampled sites, aggregated by donor	Naive/central-memory-like	HCC09	90	453	Yes
-All sampled sites, aggregated by donor	Naive/central-memory-like	HCC10	329	756	Yes
-All sampled sites, aggregated by donor	Central-memory-like	HCC01	166	16	Yes
-All sampled sites, aggregated by donor	Central-memory-like	HCC02	1	15	No
-All sampled sites, aggregated by donor	Central-memory-like	HCC03	121	31	Yes
-All sampled sites, aggregated by donor	Central-memory-like	HCC04	464	145	Yes
-All sampled sites, aggregated by donor	Central-memory-like	HCC05	413	858	Yes
-All sampled sites, aggregated by donor	Central-memory-like	HCC06	615	969	Yes
-All sampled sites, aggregated by donor	Central-memory-like	HCC07	183	615	Yes
-All sampled sites, aggregated by donor	Central-memory-like	HCC08	346	1339	Yes
-All sampled sites, aggregated by donor	Central-memory-like	HCC09	90	250	Yes
-All sampled sites, aggregated by donor	Central-memory-like	HCC10	329	763	Yes
-All sampled sites, aggregated by donor	Early exhaustion	HCC01	166	141	Yes
-All sampled sites, aggregated by donor	Early exhaustion	HCC02	1	0	No
-All sampled sites, aggregated by donor	Early exhaustion	HCC03	121	52	Yes
-All sampled sites, aggregated by donor	Early exhaustion	HCC04	464	75	Yes
-All sampled sites, aggregated by donor	Early exhaustion	HCC05	413	234	Yes
-All sampled sites, aggregated by donor	Early exhaustion	HCC06	615	463	Yes
-All sampled sites, aggregated by donor	Early exhaustion	HCC07	183	426	Yes
-All sampled sites, aggregated by donor	Early exhaustion	HCC08	346	698	Yes
-All sampled sites, aggregated by donor	Early exhaustion	HCC09	90	304	Yes
-All sampled sites, aggregated by donor	Early exhaustion	HCC10	329	338	Yes
-All sampled sites, aggregated by donor	Terminal exhaustion	HCC01	166	155	Yes
-All sampled sites, aggregated by donor	Terminal exhaustion	HCC02	1	0	No
-All sampled sites, aggregated by donor	Terminal exhaustion	HCC03	121	15	Yes
-All sampled sites, aggregated by donor	Terminal exhaustion	HCC04	464	158	Yes
-All sampled sites, aggregated by donor	Terminal exhaustion	HCC05	413	527	Yes
-All sampled sites, aggregated by donor	Terminal exhaustion	HCC06	615	327	Yes
-All sampled sites, aggregated by donor	Terminal exhaustion	HCC07	183	392	Yes
-All sampled sites, aggregated by donor	Terminal exhaustion	HCC08	346	605	Yes
-All sampled sites, aggregated by donor	Terminal exhaustion	HCC09	90	89	Yes
-All sampled sites, aggregated by donor	Terminal exhaustion	HCC10	329	551	Yes
-Primary tumour CD8-compatible subset	Naive/central-memory-like	HCC01	23	24	Yes
-Primary tumour CD8-compatible subset	Naive/central-memory-like	HCC05	4	0	No
-Primary tumour CD8-compatible subset	Naive/central-memory-like	HCC06	49	26	Yes
-Primary tumour CD8-compatible subset	Naive/central-memory-like	HCC07	4	1	No
-Primary tumour CD8-compatible subset	Naive/central-memory-like	HCC08	43	0	No
-Primary tumour CD8-compatible subset	Naive/central-memory-like	HCC09	14	2	No
-Primary tumour CD8-compatible subset	Naive/central-memory-like	HCC10	52	2	No
-Primary tumour CD8-compatible subset	Central-memory-like	HCC01	23	5	No
-Primary tumour CD8-compatible subset	Central-memory-like	HCC02	0	11	No
-Primary tumour CD8-compatible subset	Central-memory-like	HCC05	4	0	No
-Primary tumour CD8-compatible subset	Central-memory-like	HCC06	49	11	Yes
-Primary tumour CD8-compatible subset	Central-memory-like	HCC07	4	0	No
-Primary tumour CD8-compatible subset	Central-memory-like	HCC08	43	0	No
-Primary tumour CD8-compatible subset	Central-memory-like	HCC09	14	14	Yes
-Primary tumour CD8-compatible subset	Central-memory-like	HCC10	52	6	No
-Primary tumour CD8-compatible subset	Early exhaustion	HCC01	23	9	No
-Primary tumour CD8-compatible subset	Early exhaustion	HCC05	4	0	No
-Primary tumour CD8-compatible subset	Early exhaustion	HCC06	49	0	No
-Primary tumour CD8-compatible subset	Early exhaustion	HCC07	4	0	No
-Primary tumour CD8-compatible subset	Early exhaustion	HCC08	43	0	No
-Primary tumour CD8-compatible subset	Early exhaustion	HCC09	14	1	No
-Primary tumour CD8-compatible subset	Early exhaustion	HCC10	52	0	No
-Primary tumour CD8-compatible subset	Terminal exhaustion	HCC01	23	24	Yes
-Primary tumour CD8-compatible subset	Terminal exhaustion	HCC05	4	0	No
-Primary tumour CD8-compatible subset	Terminal exhaustion	HCC06	49	7	No
-Primary tumour CD8-compatible subset	Terminal exhaustion	HCC07	4	0	No
-Primary tumour CD8-compatible subset	Terminal exhaustion	HCC08	43	2	No
-Primary tumour CD8-compatible subset	Terminal exhaustion	HCC09	14	5	No
-Primary tumour CD8-compatible subset	Terminal exhaustion	HCC10	52	1	No
-Primary tumour after candidate doublet exclusion	Naive/central-memory-like	HCC01	165	72	Yes
-Primary tumour after candidate doublet exclusion	Naive/central-memory-like	HCC02	1	0	No
-Primary tumour after candidate doublet exclusion	Naive/central-memory-like	HCC05	8	0	No
-Primary tumour after candidate doublet exclusion	Naive/central-memory-like	HCC06	457	438	Yes
-Primary tumour after candidate doublet exclusion	Naive/central-memory-like	HCC07	35	6	No
-Primary tumour after candidate doublet exclusion	Naive/central-memory-like	HCC08	230	3	No
-Primary tumour after candidate doublet exclusion	Naive/central-memory-like	HCC09	74	65	Yes
-Primary tumour after candidate doublet exclusion	Naive/central-memory-like	HCC10	282	18	Yes
-Primary tumour after candidate doublet exclusion	Central-memory-like	HCC01	165	16	Yes
-Primary tumour after candidate doublet exclusion	Central-memory-like	HCC02	1	15	No
-Primary tumour after candidate doublet exclusion	Central-memory-like	HCC05	8	0	No
-Primary tumour after candidate doublet exclusion	Central-memory-like	HCC06	457	119	Yes
-Primary tumour after candidate doublet exclusion	Central-memory-like	HCC07	35	2	No
-Primary tumour after candidate doublet exclusion	Central-memory-like	HCC08	230	3	No
-Primary tumour after candidate doublet exclusion	Central-memory-like	HCC09	74	124	Yes
-Primary tumour after candidate doublet exclusion	Central-memory-like	HCC10	282	18	Yes
-Primary tumour after candidate doublet exclusion	Early exhaustion	HCC01	165	141	Yes
-Primary tumour after candidate doublet exclusion	Early exhaustion	HCC02	1	0	No
-Primary tumour after candidate doublet exclusion	Early exhaustion	HCC05	8	0	No
-Primary tumour after candidate doublet exclusion	Early exhaustion	HCC06	457	18	Yes
-Primary tumour after candidate doublet exclusion	Early exhaustion	HCC07	35	0	No
-Primary tumour after candidate doublet exclusion	Early exhaustion	HCC08	230	0	No
-Primary tumour after candidate doublet exclusion	Early exhaustion	HCC09	74	18	Yes
-Primary tumour after candidate doublet exclusion	Early exhaustion	HCC10	282	5	No
-Primary tumour after candidate doublet exclusion	Terminal exhaustion	HCC01	165	155	Yes
-Primary tumour after candidate doublet exclusion	Terminal exhaustion	HCC02	1	0	No
-Primary tumour after candidate doublet exclusion	Terminal exhaustion	HCC05	8	0	No
-Primary tumour after candidate doublet exclusion	Terminal exhaustion	HCC06	457	28	Yes
-Primary tumour after candidate doublet exclusion	Terminal exhaustion	HCC07	35	0	No
-Primary tumour after candidate doublet exclusion	Terminal exhaustion	HCC08	230	4	No
-Primary tumour after candidate doublet exclusion	Terminal exhaustion	HCC09	74	24	Yes
-Primary tumour after candidate doublet exclusion	Terminal exhaustion	HCC10	282	25	Yes
+Primary tumour donor pairs	Tn/Tcm (naive/central-memory-like)	HCC01	166	72	Yes
+Primary tumour donor pairs	Tn/Tcm (naive/central-memory-like)	HCC02	1	0	No
+Primary tumour donor pairs	Tn/Tcm (naive/central-memory-like)	HCC05	8	0	No
+Primary tumour donor pairs	Tn/Tcm (naive/central-memory-like)	HCC06	473	441	Yes
+Primary tumour donor pairs	Tn/Tcm (naive/central-memory-like)	HCC07	35	6	No
+Primary tumour donor pairs	Tn/Tcm (naive/central-memory-like)	HCC08	230	3	No
+Primary tumour donor pairs	Tn/Tcm (naive/central-memory-like)	HCC09	75	65	Yes
+Primary tumour donor pairs	Tn/Tcm (naive/central-memory-like)	HCC10	283	18	Yes
+Primary tumour donor pairs	Tcm (central-memory-like)	HCC01	166	16	Yes
+Primary tumour donor pairs	Tcm (central-memory-like)	HCC02	1	15	No
+Primary tumour donor pairs	Tcm (central-memory-like)	HCC05	8	0	No
+Primary tumour donor pairs	Tcm (central-memory-like)	HCC06	473	119	Yes
+Primary tumour donor pairs	Tcm (central-memory-like)	HCC07	35	2	No
+Primary tumour donor pairs	Tcm (central-memory-like)	HCC08	230	3	No
+Primary tumour donor pairs	Tcm (central-memory-like)	HCC09	75	124	Yes
+Primary tumour donor pairs	Tcm (central-memory-like)	HCC10	283	18	Yes
+Primary tumour donor pairs	Early Tex	HCC01	166	141	Yes
+Primary tumour donor pairs	Early Tex	HCC02	1	0	No
+Primary tumour donor pairs	Early Tex	HCC05	8	0	No
+Primary tumour donor pairs	Early Tex	HCC06	473	18	Yes
+Primary tumour donor pairs	Early Tex	HCC07	35	0	No
+Primary tumour donor pairs	Early Tex	HCC08	230	0	No
+Primary tumour donor pairs	Early Tex	HCC09	75	18	Yes
+Primary tumour donor pairs	Early Tex	HCC10	283	5	No
+Primary tumour donor pairs	Terminal Tex	HCC01	166	155	Yes
+Primary tumour donor pairs	Terminal Tex	HCC02	1	0	No
+Primary tumour donor pairs	Terminal Tex	HCC05	8	0	No
+Primary tumour donor pairs	Terminal Tex	HCC06	473	28	Yes
+Primary tumour donor pairs	Terminal Tex	HCC07	35	0	No
+Primary tumour donor pairs	Terminal Tex	HCC08	230	4	No
+Primary tumour donor pairs	Terminal Tex	HCC09	75	24	Yes
+Primary tumour donor pairs	Terminal Tex	HCC10	283	25	Yes
+All sampled sites, aggregated by donor	Tn/Tcm (naive/central-memory-like)	HCC01	166	72	Yes
+All sampled sites, aggregated by donor	Tn/Tcm (naive/central-memory-like)	HCC02	1	0	No
+All sampled sites, aggregated by donor	Tn/Tcm (naive/central-memory-like)	HCC03	121	77	Yes
+All sampled sites, aggregated by donor	Tn/Tcm (naive/central-memory-like)	HCC04	464	307	Yes
+All sampled sites, aggregated by donor	Tn/Tcm (naive/central-memory-like)	HCC05	413	1016	Yes
+All sampled sites, aggregated by donor	Tn/Tcm (naive/central-memory-like)	HCC06	615	1185	Yes
+All sampled sites, aggregated by donor	Tn/Tcm (naive/central-memory-like)	HCC07	183	832	Yes
+All sampled sites, aggregated by donor	Tn/Tcm (naive/central-memory-like)	HCC08	346	1203	Yes
+All sampled sites, aggregated by donor	Tn/Tcm (naive/central-memory-like)	HCC09	90	453	Yes
+All sampled sites, aggregated by donor	Tn/Tcm (naive/central-memory-like)	HCC10	329	756	Yes
+All sampled sites, aggregated by donor	Tcm (central-memory-like)	HCC01	166	16	Yes
+All sampled sites, aggregated by donor	Tcm (central-memory-like)	HCC02	1	15	No
+All sampled sites, aggregated by donor	Tcm (central-memory-like)	HCC03	121	31	Yes
+All sampled sites, aggregated by donor	Tcm (central-memory-like)	HCC04	464	145	Yes
+All sampled sites, aggregated by donor	Tcm (central-memory-like)	HCC05	413	858	Yes
+All sampled sites, aggregated by donor	Tcm (central-memory-like)	HCC06	615	969	Yes
+All sampled sites, aggregated by donor	Tcm (central-memory-like)	HCC07	183	615	Yes
+All sampled sites, aggregated by donor	Tcm (central-memory-like)	HCC08	346	1339	Yes
+All sampled sites, aggregated by donor	Tcm (central-memory-like)	HCC09	90	250	Yes
+All sampled sites, aggregated by donor	Tcm (central-memory-like)	HCC10	329	763	Yes
+All sampled sites, aggregated by donor	Early Tex	HCC01	166	141	Yes
+All sampled sites, aggregated by donor	Early Tex	HCC02	1	0	No
+All sampled sites, aggregated by donor	Early Tex	HCC03	121	52	Yes
+All sampled sites, aggregated by donor	Early Tex	HCC04	464	75	Yes
+All sampled sites, aggregated by donor	Early Tex	HCC05	413	234	Yes
+All sampled sites, aggregated by donor	Early Tex	HCC06	615	463	Yes
+All sampled sites, aggregated by donor	Early Tex	HCC07	183	426	Yes
+All sampled sites, aggregated by donor	Early Tex	HCC08	346	698	Yes
+All sampled sites, aggregated by donor	Early Tex	HCC09	90	304	Yes
+All sampled sites, aggregated by donor	Early Tex	HCC10	329	338	Yes
+All sampled sites, aggregated by donor	Terminal Tex	HCC01	166	155	Yes
+All sampled sites, aggregated by donor	Terminal Tex	HCC02	1	0	No
+All sampled sites, aggregated by donor	Terminal Tex	HCC03	121	15	Yes
+All sampled sites, aggregated by donor	Terminal Tex	HCC04	464	158	Yes
+All sampled sites, aggregated by donor	Terminal Tex	HCC05	413	527	Yes
+All sampled sites, aggregated by donor	Terminal Tex	HCC06	615	327	Yes
+All sampled sites, aggregated by donor	Terminal Tex	HCC07	183	392	Yes
+All sampled sites, aggregated by donor	Terminal Tex	HCC08	346	605	Yes
+All sampled sites, aggregated by donor	Terminal Tex	HCC09	90	89	Yes
+All sampled sites, aggregated by donor	Terminal Tex	HCC10	329	551	Yes
+Primary tumour CD8-compatible subset	Tn/Tcm (naive/central-memory-like)	HCC01	23	24	Yes
+Primary tumour CD8-compatible subset	Tn/Tcm (naive/central-memory-like)	HCC05	4	0	No
+Primary tumour CD8-compatible subset	Tn/Tcm (naive/central-memory-like)	HCC06	49	26	Yes
+Primary tumour CD8-compatible subset	Tn/Tcm (naive/central-memory-like)	HCC07	4	1	No
+Primary tumour CD8-compatible subset	Tn/Tcm (naive/central-memory-like)	HCC08	43	0	No
+Primary tumour CD8-compatible subset	Tn/Tcm (naive/central-memory-like)	HCC09	14	2	No
+Primary tumour CD8-compatible subset	Tn/Tcm (naive/central-memory-like)	HCC10	52	2	No
+Primary tumour CD8-compatible subset	Tcm (central-memory-like)	HCC01	23	5	No
+Primary tumour CD8-compatible subset	Tcm (central-memory-like)	HCC02	0	11	No
+Primary tumour CD8-compatible subset	Tcm (central-memory-like)	HCC05	4	0	No
+Primary tumour CD8-compatible subset	Tcm (central-memory-like)	HCC06	49	11	Yes
+Primary tumour CD8-compatible subset	Tcm (central-memory-like)	HCC07	4	0	No
+Primary tumour CD8-compatible subset	Tcm (central-memory-like)	HCC08	43	0	No
+Primary tumour CD8-compatible subset	Tcm (central-memory-like)	HCC09	14	14	Yes
+Primary tumour CD8-compatible subset	Tcm (central-memory-like)	HCC10	52	6	No
+Primary tumour CD8-compatible subset	Early Tex	HCC01	23	9	No
+Primary tumour CD8-compatible subset	Early Tex	HCC05	4	0	No
+Primary tumour CD8-compatible subset	Early Tex	HCC06	49	0	No
+Primary tumour CD8-compatible subset	Early Tex	HCC07	4	0	No
+Primary tumour CD8-compatible subset	Early Tex	HCC08	43	0	No
+Primary tumour CD8-compatible subset	Early Tex	HCC09	14	1	No
+Primary tumour CD8-compatible subset	Early Tex	HCC10	52	0	No
+Primary tumour CD8-compatible subset	Terminal Tex	HCC01	23	24	Yes
+Primary tumour CD8-compatible subset	Terminal Tex	HCC05	4	0	No
+Primary tumour CD8-compatible subset	Terminal Tex	HCC06	49	7	No
+Primary tumour CD8-compatible subset	Terminal Tex	HCC07	4	0	No
+Primary tumour CD8-compatible subset	Terminal Tex	HCC08	43	2	No
+Primary tumour CD8-compatible subset	Terminal Tex	HCC09	14	5	No
+Primary tumour CD8-compatible subset	Terminal Tex	HCC10	52	1	No
+Primary tumour after candidate doublet exclusion	Tn/Tcm (naive/central-memory-like)	HCC01	165	72	Yes
+Primary tumour after candidate doublet exclusion	Tn/Tcm (naive/central-memory-like)	HCC02	1	0	No
+Primary tumour after candidate doublet exclusion	Tn/Tcm (naive/central-memory-like)	HCC05	8	0	No
+Primary tumour after candidate doublet exclusion	Tn/Tcm (naive/central-memory-like)	HCC06	457	438	Yes
+Primary tumour after candidate doublet exclusion	Tn/Tcm (naive/central-memory-like)	HCC07	35	6	No
+Primary tumour after candidate doublet exclusion	Tn/Tcm (naive/central-memory-like)	HCC08	230	3	No
+Primary tumour after candidate doublet exclusion	Tn/Tcm (naive/central-memory-like)	HCC09	74	65	Yes
+Primary tumour after candidate doublet exclusion	Tn/Tcm (naive/central-memory-like)	HCC10	282	18	Yes
+Primary tumour after candidate doublet exclusion	Tcm (central-memory-like)	HCC01	165	16	Yes
+Primary tumour after candidate doublet exclusion	Tcm (central-memory-like)	HCC02	1	15	No
+Primary tumour after candidate doublet exclusion	Tcm (central-memory-like)	HCC05	8	0	No
+Primary tumour after candidate doublet exclusion	Tcm (central-memory-like)	HCC06	457	119	Yes
+Primary tumour after candidate doublet exclusion	Tcm (central-memory-like)	HCC07	35	2	No
+Primary tumour after candidate doublet exclusion	Tcm (central-memory-like)	HCC08	230	3	No
+Primary tumour after candidate doublet exclusion	Tcm (central-memory-like)	HCC09	74	124	Yes
+Primary tumour after candidate doublet exclusion	Tcm (central-memory-like)	HCC10	282	18	Yes
+Primary tumour after candidate doublet exclusion	Early Tex	HCC01	165	141	Yes
+Primary tumour after candidate doublet exclusion	Early Tex	HCC02	1	0	No
+Primary tumour after candidate doublet exclusion	Early Tex	HCC05	8	0	No
+Primary tumour after candidate doublet exclusion	Early Tex	HCC06	457	18	Yes
+Primary tumour after candidate doublet exclusion	Early Tex	HCC07	35	0	No
+Primary tumour after candidate doublet exclusion	Early Tex	HCC08	230	0	No
+Primary tumour after candidate doublet exclusion	Early Tex	HCC09	74	18	Yes
+Primary tumour after candidate doublet exclusion	Early Tex	HCC10	282	5	No
+Primary tumour after candidate doublet exclusion	Terminal Tex	HCC01	165	155	Yes
+Primary tumour after candidate doublet exclusion	Terminal Tex	HCC02	1	0	No
+Primary tumour after candidate doublet exclusion	Terminal Tex	HCC05	8	0	No
+Primary tumour after candidate doublet exclusion	Terminal Tex	HCC06	457	28	Yes
+Primary tumour after candidate doublet exclusion	Terminal Tex	HCC07	35	0	No
+Primary tumour after candidate doublet exclusion	Terminal Tex	HCC08	230	4	No
+Primary tumour after candidate doublet exclusion	Terminal Tex	HCC09	74	24	Yes
+Primary tumour after candidate doublet exclusion	Terminal Tex	HCC10	282	25	Yes
